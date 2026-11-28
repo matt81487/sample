@@ -174,3 +174,9 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 - v557: FIXED k_tp50 Q44 (Betty). Course convention per TWEN key: IGNORE the breaching employer's rehire offer; a declined comparable OUTSIDE offer = LA; no emotional distress. (Round 20 had wrongly keyed the rehire offer as reducing damages.) Migration fixKTP50Betty replaces the stored question.
 - Bucket convention reminder (user asked, Northstar): LV = replacement's salary only; signing bonus, recruiter, ads = OL.
 - Con Law essay plan (user returns to work Mon; exam Thu): Sat = 8 outline drills (one per theme), Sun = 8 mixed drills + 2 full essays, Mon-Wed = 2 drills/night. Drill 1 (justiciability, pipeline) issued; awaiting user's outline.
+
+## v558 (round 21)
+- Added k_twv50 (Contracts 50 MC #16: TWEN problems from the whole semester, longer and harder; damages-heavy plus Midterm I and third parties).
+- Added cp_fin21 (Civ Pro 60 in final-exam format; long patterns Q3-9 at 523 words and Q31-36 at 513 words; Erie only Q19 and Q48).
+- Added cl_pmx65 (Con Law 65 MC + 3 essays on less-tested reader material; essays HOOK, UP-DOWN-ACROSS, TOO EARLY-TOO LATE-EXCEPTIONS).
+- Next createdAt offset: +2049. Essay drill: Drill 1 (pipeline justiciability) still waiting on the user's answer; Drill 2 is the Commerce Clause.
