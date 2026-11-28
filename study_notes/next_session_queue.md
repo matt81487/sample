@@ -183,3 +183,6 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 
 ## v559
 - Fixed k_twv50 Q46-47 (Dibo): the $70k increase was for the whole finished job, and the explanation called "80k - 60k" the cost avoided. Now Dibo's own work adds $20k; Musa = $3k offset (D); Dibo = min(25k, 20k) - 3k = $17k (C). Migration fixKTWV50Dibo.
+
+## v560
+- Added a "Con Law Mnemonics" tab (static screen, not a class, so threeTabs() leaves it alone). Data: CL_MNEMONICS in qsets.js, built from study_notes/con_law_mnemonics_data.py (30 topics).
