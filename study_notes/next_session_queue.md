@@ -180,3 +180,6 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 - Added cp_fin21 (Civ Pro 60 in final-exam format; long patterns Q3-9 at 523 words and Q31-36 at 513 words; Erie only Q19 and Q48).
 - Added cl_pmx65 (Con Law 65 MC + 3 essays on less-tested reader material; essays HOOK, UP-DOWN-ACROSS, TOO EARLY-TOO LATE-EXCEPTIONS).
 - Next createdAt offset: +2049. Essay drill: Drill 1 (pipeline justiciability) still waiting on the user's answer; Drill 2 is the Commerce Clause.
+
+## v559
+- Fixed k_twv50 Q46-47 (Dibo): the $70k increase was for the whole finished job, and the explanation called "80k - 60k" the cost avoided. Now Dibo's own work adds $20k; Musa = $3k offset (D); Dibo = min(25k, 20k) - 3k = $17k (C). Migration fixKTWV50Dibo.
