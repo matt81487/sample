@@ -186,3 +186,7 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 
 ## v560
 - Added a "Con Law Mnemonics" tab (static screen, not a class, so threeTabs() leaves it alone). Data: CL_MNEMONICS in qsets.js, built from study_notes/con_law_mnemonics_data.py (30 topics).
+
+## v561 (round 22)
+- Added k_r22n (Contracts 50 MC #17) and cl_r22n (Con Law 65 MC + essays LEAP, BUCK, NIP-K). Built from f22_k.py / f22_cl.py with build_f22.py (SEED=2222). Next createdAt offset: +2051.
+- Con Law cases checked against the course reader; Rucho, Cooper v. Aaron, Clinton v. Jones and Martin v. Hunter are NOT in the reader, so avoid them.
