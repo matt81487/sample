@@ -190,3 +190,7 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 ## v561 (round 22)
 - Added k_r22n (Contracts 50 MC #17) and cl_r22n (Con Law 65 MC + essays LEAP, BUCK, NIP-K). Built from f22_k.py / f22_cl.py with build_f22.py (SEED=2222). Next createdAt offset: +2051.
 - Con Law cases checked against the course reader; Rucho, Cooper v. Aaron, Clinton v. Jones and Martin v. Hunter are NOT in the reader, so avoid them.
+
+## v562 (round 23)
+- Added k_r23n (Contracts 50 #18), cp_r23n (Civ Pro 60 #23; patterns Q3-9, Q31-37; Erie Q22 Hanna, Q50 Byrd), cl_r23n (Con Law 65 MC #23). Built with build_f23.py SEED=2323; correct-answer lengths fixed via f23_newc.py (keyed by topic, so topics must be unique). Next createdAt offset: +2054.
+- Recent misses: K (Drako expectation, AC Builders total, 2-712 cover); CP (Temple, Hanna, improper venue).
