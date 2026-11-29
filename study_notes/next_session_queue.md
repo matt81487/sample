@@ -209,4 +209,5 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 - Length-fitting tool: scratchpad fit26.py + c26*.py pick variants inside each range.
 
 ## v566
+- STANDING RULE: 2+ Dibo-style questions in every Contracts test (see dibo_professor_method.md).
 - Professor posted his Dibo answer: see study_notes/dibo_professor_method.md. ALL future breaching-contractor restitution questions must use it (Musa gets $0; Dibo $8K). Rewrote k_twv50 Q46-47, k_r22n Q30, k_r26x Q17, k_tp50 Q40 (migration fixDiboProf). Older sets (k_z30i, k_a30j..k_i30r, k_f2, k_fx12-14, k_fx19, inline Dibo (long) cards) still use earlier methods.

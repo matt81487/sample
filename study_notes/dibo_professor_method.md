@@ -11,3 +11,11 @@ Dibo facts: price $60K; Dibo's work worth $20K (market rate); replacement (Musta
 4. Owner's counterclaim: $0 (losses already deducted inside the restitution figures).
 
 Notes: if the replacement costs less than the benchmark, no excess is deducted (not a credit). Use the completed-work value increase for new wealth (not just the breacher's portion).
+
+## Standing rule (user request)
+Every future Contracts test includes 2 or more Dibo-style breaching-contractor restitution questions, computed only with the method above. Vary them:
+- new wealth lesser vs. cost avoided lesser;
+- replacement under the benchmark (no excess) vs. over it;
+- owner owed money (price − replacement − delay < 0, or prepayments exceeding the restitution figure);
+- distractors: breacher's own costs, value increase from the breacher's portion only, whole price.
+Format like the TWEN problem: two questions (owner's award, breacher's award), or split into four steps.
