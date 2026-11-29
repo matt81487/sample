@@ -202,3 +202,8 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 ## v564 (round 25)
 - Added cl_r25o (Con Law 65 MC + essays OPRAH, D·P·M·X, CHAT+WAYS), built from the Ford outline cross-checked to the reader. Outline topics NOT in the current reader (skip): Doe v. Bush, US v. DeWitt, Beacon Products, McGovern-Hatfield, Holtzman, Ways & Means v. Treasury, Wayfair, Brutus 3. Next createdAt offset: +2056.
 - Essay drill in progress: gave the user a Youngstown (MAX/TWILIGHT/LOWEST) hypo; grade on substance, not recall or prose.
+
+## v565 (round 26)
+- Added k_r26x (Contracts 50 #19), cp_r26x (Civ Pro mock final #26 mirroring Spring 2021 + 2020 with the professor's explanations), cl_r26x (Con Law 65 + MARBLE, GWLMRN, YCZM essays; retests 20 misses). Next createdAt offset: +2059.
+- Prof views (Spring 2021 key): impleader OK for insurer and co-user misuse; impleader never compulsory; state interest = plaintiff from state or tort there (not mere forum); choice-of-law clause bears on interest and purposeful availment; general jx = purposeful availment over a range of areas.
+- Length-fitting tool: scratchpad fit26.py + c26*.py pick variants inside each range.
