@@ -211,3 +211,8 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 ## v566
 - STANDING RULE: 2+ Dibo-style questions in every Contracts test (see dibo_professor_method.md).
 - Professor posted his Dibo answer: see study_notes/dibo_professor_method.md. ALL future breaching-contractor restitution questions must use it (Musa gets $0; Dibo $8K). Rewrote k_twv50 Q46-47, k_r22n Q30, k_r26x Q17, k_tp50 Q40 (migration fixDiboProf). Older sets (k_z30i, k_a30j..k_i30r, k_f2, k_fx12-14, k_fx19, inline Dibo (long) cards) still use earlier methods.
+
+## v567 (round 27)
+- K_R27N "Contracts: 50 MC #20": 4 Dibo-method questions (Kemp/Nadia: NW $15K, CA $35K, Kemp gets $15K, Nadia $0; variant where the owner is owed $3K), plus retests of Laceni, J&Y, Corbin and assignment notice.
+- CL_R27N "Con Law: 65 MC + 3 essays #27": repeat misses retested twice each (Hughes, Black/Youngstown, WPR/Chadha, Gundy dissent, Proclamation 4311); single retests of textual commitment, Gibbons, Philadelphia v. NJ and the Free Enterprise remedy. Essays: COURTS·LEGS·COPS+LAC, TEXT·TIME·14, CLAIM.
+- createdAt offsets used through +2060. Last boot line: clr27n.
