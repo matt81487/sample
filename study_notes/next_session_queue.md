@@ -194,3 +194,7 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 ## v562 (round 23)
 - Added k_r23n (Contracts 50 #18), cp_r23n (Civ Pro 60 #23; patterns Q3-9, Q31-37; Erie Q22 Hanna, Q50 Byrd), cl_r23n (Con Law 65 MC #23). Built with build_f23.py SEED=2323; correct-answer lengths fixed via f23_newc.py (keyed by topic, so topics must be unique). Next createdAt offset: +2054.
 - Recent misses: K (Drako expectation, AC Builders total, 2-712 cover); CP (Temple, Hanna, improper venue).
+
+## v563 (round 24)
+- Added cp_r24f: Civ Pro mock final mirroring Fall 2025 (same order/format), facts flipped. Long patterns Q18-24 (520 words) and Q46-52 (519). Follows the professor's keys: plaintiff's home = state interest; supplemental jx not at removal; forum clause cannot override long-arm (so Q53 uses a fullest-extent long-arm); service on company depends on the server's role (Q57); purposeful availment counts any intentional act (vacation, driving).
+- Next createdAt offset: +2055.
