@@ -198,3 +198,7 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 ## v563 (round 24)
 - Added cp_r24f: Civ Pro mock final mirroring Fall 2025 (same order/format), facts flipped. Long patterns Q18-24 (520 words) and Q46-52 (519). Follows the professor's keys: plaintiff's home = state interest; supplemental jx not at removal; forum clause cannot override long-arm (so Q53 uses a fullest-extent long-arm); service on company depends on the server's role (Q57); purposeful availment counts any intentional act (vacation, driving).
 - Next createdAt offset: +2055.
+
+## v564 (round 25)
+- Added cl_r25o (Con Law 65 MC + essays OPRAH, D·P·M·X, CHAT+WAYS), built from the Ford outline cross-checked to the reader. Outline topics NOT in the current reader (skip): Doe v. Bush, US v. DeWitt, Beacon Products, McGovern-Hatfield, Holtzman, Ways & Means v. Treasury, Wayfair, Brutus 3. Next createdAt offset: +2056.
+- Essay drill in progress: gave the user a Youngstown (MAX/TWILIGHT/LOWEST) hypo; grade on substance, not recall or prose.
