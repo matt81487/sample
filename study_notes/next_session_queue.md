@@ -207,3 +207,6 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 - Added k_r26x (Contracts 50 #19), cp_r26x (Civ Pro mock final #26 mirroring Spring 2021 + 2020 with the professor's explanations), cl_r26x (Con Law 65 + MARBLE, GWLMRN, YCZM essays; retests 20 misses). Next createdAt offset: +2059.
 - Prof views (Spring 2021 key): impleader OK for insurer and co-user misuse; impleader never compulsory; state interest = plaintiff from state or tort there (not mere forum); choice-of-law clause bears on interest and purposeful availment; general jx = purposeful availment over a range of areas.
 - Length-fitting tool: scratchpad fit26.py + c26*.py pick variants inside each range.
+
+## v566
+- Professor posted his Dibo answer: see study_notes/dibo_professor_method.md. ALL future breaching-contractor restitution questions must use it (Musa gets $0; Dibo $8K). Rewrote k_twv50 Q46-47, k_r22n Q30, k_r26x Q17, k_tp50 Q40 (migration fixDiboProf). Older sets (k_z30i, k_a30j..k_i30r, k_f2, k_fx12-14, k_fx19, inline Dibo (long) cards) still use earlier methods.
