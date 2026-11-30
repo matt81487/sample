@@ -222,3 +222,12 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
   - Dibo method x6. Tomas/Priya: NW $42K, CA $22K, Tomas $22K, $12K after the $10K deposit. Greta/Hal: replacement under the benchmark, CA $11K, Hal recovers $9K of his $20K prepayment.
 - CL_R28L "Con Law: 65 MC + 3 essays #28": chronic misses tested a third way. Essays: ICR + NO-GG, D·P·M·X, WAR-P.
 - createdAt offsets used through +2062. Last boot line: clr28l.
+
+## v569 (round 29)
+- K_R29M "Contracts: 50 MC #22": follows contracts_final_materials/FINAL_EXAM_BLUEPRINT.md.
+  - 11 E.Q.-style damages patterns, about 200–265 words each, with traps and one question per component.
+  - 19 Midterm I–style doctrine questions.
+  - Dibo method on Rafe/Sela, where new wealth is the lesser figure ($15K).
+- CP_R29M "Civ Pro mock final #29": 60 questions, 5 choices. Long patterns at Q1–7 (526 words) and Q41–47 (515 words). Erie x2. Answers balanced 12 per letter.
+- CL_R29M "Con Law #29": 65 applied-scenario MC. Essays: MAX·TWILIGHT·LOWEST, CHAT + WAYS, LEAP.
+- createdAt offsets used through +2065. Last boot line: clr29m.
