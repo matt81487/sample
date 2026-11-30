@@ -216,3 +216,9 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 - K_R27N "Contracts: 50 MC #20": 4 Dibo-method questions (Kemp/Nadia: NW $15K, CA $35K, Kemp gets $15K, Nadia $0; variant where the owner is owed $3K), plus retests of Laceni, J&Y, Corbin and assignment notice.
 - CL_R27N "Con Law: 65 MC + 3 essays #27": repeat misses retested twice each (Hughes, Black/Youngstown, WPR/Chadha, Gundy dissent, Proclamation 4311); single retests of textual commitment, Gibbons, Philadelphia v. NJ and the Free Enterprise remedy. Essays: COURTS·LEGS·COPS+LAC, TEXT·TIME·14, CLAIM.
 - createdAt offsets used through +2060. Last boot line: clr27n.
+
+## v568 (round 28)
+- K_R28L "Contracts: 50 MC #21": long TWEN-style fact patterns. Each shared pattern is repeated in full in every question. The user asked for longer Contracts questions going forward.
+  - Dibo method x6. Tomas/Priya: NW $42K, CA $22K, Tomas $22K, $12K after the $10K deposit. Greta/Hal: replacement under the benchmark, CA $11K, Hal recovers $9K of his $20K prepayment.
+- CL_R28L "Con Law: 65 MC + 3 essays #28": chronic misses tested a third way. Essays: ICR + NO-GG, D·P·M·X, WAR-P.
+- createdAt offsets used through +2062. Last boot line: clr28l.
