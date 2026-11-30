@@ -243,3 +243,10 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 - K_R30N "Contracts: 50 MC #23": 10 E.Q.-style patterns (26 Q) and 24 Midterm I–style doctrine questions. Dibo method on Nico/Lorena, where the owner is owed $2,000.
 - CL_R30N "Con Law #30": 65 MC using new reader cases. Essays: NIP-K, M·H·F·S·S, BUCK.
 - createdAt offsets used through +2068. Last boot line: clr30n.
+
+## v571 (round 31)
+- K_R31P "Contracts: 50 MC #24": 11 E.Q.-style patterns (27 Q) and 23 doctrine questions. Dibo method on Harlan/Rialto, where new wealth is the lesser figure and the Society recovers the $6K by which its prepayment exceeded Harlan's figure.
+- CP_R31P "Civ Pro mock final #31": follows the Fall 2025 final question by question, with new facts. Long patterns at Q18–24 (Dr. Ortiz telemedicine, 506 words) and Q55–60 (Robin Hale knives, 516 words). Erie x3.
+- CL_R31P "Con Law #31": 65 MC at practice-midterm difficulty. Essays are the practice midterm's short-answer topics: FENCE, Heart vs. Ink + PIE-JT, 3 R's.
+- Con_Law_Essay_Cases.xlsx: added a Memory Drill tab (image hooks plus a 30-second spoken answer), a Blank Recall tab, and ★ practice-midterm rows in Essay Finder.
+- createdAt offsets used through +2071. Last boot line: clr31p.
