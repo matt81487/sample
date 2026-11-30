@@ -231,3 +231,15 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 - CP_R29M "Civ Pro mock final #29": 60 questions, 5 choices. Long patterns at Q1–7 (526 words) and Q41–47 (515 words). Erie x2. Answers balanced 12 per letter.
 - CL_R29M "Con Law #29": 65 applied-scenario MC. Essays: MAX·TWILIGHT·LOWEST, CHAT + WAYS, LEAP.
 - createdAt offsets used through +2065. Last boot line: clr29m.
+
+## v570 (round 30)
+- CP_R30N: five 500+ word patterns x 7 questions (35 total), each a new fact family:
+  - Marisol/Fornax: SMJ and alienage.
+  - Tavon/Brightwell: removal.
+  - Gideon: PJ with a resident plaintiff whose claim is unrelated.
+  - ArtSafe: joinder chain.
+  - Harlan/Quill: venue, service, waiver and Van Dusen.
+  - Answers balanced 7 per letter.
+- K_R30N "Contracts: 50 MC #23": 10 E.Q.-style patterns (26 Q) and 24 Midterm I–style doctrine questions. Dibo method on Nico/Lorena, where the owner is owed $2,000.
+- CL_R30N "Con Law #30": 65 MC using new reader cases. Essays: NIP-K, M·H·F·S·S, BUCK.
+- createdAt offsets used through +2068. Last boot line: clr30n.
