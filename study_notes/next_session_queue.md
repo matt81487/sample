@@ -255,3 +255,14 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 - v572: fixGragliaModel migration. It rewrites every Graglia essay model answer to match the actual article (FIRE · TIE · FRAUD, then 3 R's but M-N-C). Article text saved at study_notes/graglia_case_studies_1995.txt.
 - v573: CL_R32Q "Con Law #32", 65 MC at practice-midterm difficulty, including 3 questions on the Graglia article. Essays: CLAIM (practice bonus Q27), MARBLE, D·P·M·X. createdAt +2072. Last boot line: clr32q.
 - v574: CL_R33R "Con Law #33", 65 MC including 3 on the Graglia article. Essays: Calder applied, Graglia (FIRE·TIE·FRAUD, then 3 R's), Youngstown applied (border funds). createdAt +2073. Last boot line: clr33r.
+
+## v575 (round 34)
+- K_R34S "Contracts #25": weighted toward outline areas tested less recently:
+  - interpretation slides, conditions, Benson Farm, R154, Record Deal
+  - unique-goods specific performance, incidental and creditor beneficiaries
+  - Amina v. Musa, Wartzman, Broke, Osteen, Dusold, Electric
+  - essential vs. incidental reliance, liquidated-damages cap, David & Goliath, the R353 funeral exception
+  - Dibo method on Lia/Omar: negative new wealth, both parties $0
+- CP_R34S: long patterns at Q1–7 (Harbor/ColdChain joinder chain, 512 words) and Q41–46 (Bright Path venue/removal/forum clause, 503 words). Weighted toward joinder, venue, Rule 12, removal procedure and notice.
+- CL_R34S: 65 core-recall MC. Essays: BUCK, CHAT + WAYS, WHO · EARLY · LATE · WHAT.
+- createdAt offsets used through +2076. Last boot line: clr34s.
