@@ -370,7 +370,7 @@ T(C,'Formalism vs. functionalism','Rules vs. Reality',
  "The Court uses functional frameworks but often reaches formal results.",
  [('Rules','Formalism: text, clear lines, accountability. Youngstown majority (Black), Chadha majority, Slaughter majority.'),
   ('Reality','Functionalism: practice, flexibility, how government works. Jackson\'s concurrence, the Chadha dissent (White), the Slaughter dissent.')],
- [('INS v. Chadha (1983)','See war powers entry.','Formal: bicameralism and presentment, despite 300 legislative vetoes.'),
+ [('INS v. Chadha (1983)','See war powers entry.','Formal: bicameralism and presentment, despite 295 veto procedures in nearly 200 statutes.'),
   ('Youngstown (1952)','See Youngstown entry.','Black\'s formal majority vs. Jackson\'s functional framework.')],
  "Pick a side, but acknowledge the Court often mixes them.")
 
@@ -378,7 +378,7 @@ T(C,'History and practice in constitutional interpretation','Yes, No, Both, Uncl
  "How much weight should historical practice get in constitutional interpretation?",
  "Practice sometimes settles meaning, sometimes doesn't, and the Court is inconsistent about when.",
  [('Yes','McCulloch (the bank settled by practice); Dames & Moore (acquiescence).'),
-  ('No','Chadha (300 legislative vetoes didn\'t make them valid).'),
+  ('No','Chadha (295 veto procedures in nearly 200 statutes didn\'t make them valid).'),
   ('Both','Slaughter (relies on 1789 practice, rejects 140 years of independent agencies).'),
   ('Unclear','Hans and Alden vs. Guthrie (the founding record on immunity was divided).')],
  [('McCulloch v. Maryland (1819)','See LEAP entry.','Practice can liquidate meaning.'),
