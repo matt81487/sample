@@ -250,3 +250,7 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 - CL_R31P "Con Law #31": 65 MC at practice-midterm difficulty. Essays are the practice midterm's short-answer topics: FENCE, Heart vs. Ink + PIE-JT, 3 R's.
 - Con_Law_Essay_Cases.xlsx: added a Memory Drill tab (image hooks plus a 30-second spoken answer), a Blank Recall tab, and ★ practice-midterm rows in Essay Finder.
 - createdAt offsets used through +2071. Last boot line: clr31p.
+
+## v572–573
+- v572: fixGragliaModel migration. It rewrites every Graglia essay model answer to match the actual article (FIRE · TIE · FRAUD, then 3 R's but M-N-C). Article text saved at study_notes/graglia_case_studies_1995.txt.
+- v573: CL_R32Q "Con Law #32", 65 MC at practice-midterm difficulty, including 3 questions on the Graglia article. Essays: CLAIM (practice bonus Q27), MARBLE, D·P·M·X. createdAt +2072. Last boot line: clr32q.
