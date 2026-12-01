@@ -266,3 +266,4 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 - CP_R34S: long patterns at Q1–7 (Harbor/ColdChain joinder chain, 512 words) and Q41–46 (Bright Path venue/removal/forum clause, 503 words). Weighted toward joinder, venue, Rule 12, removal procedure and notice.
 - CL_R34S: 65 core-recall MC. Essays: BUCK, CHAT + WAYS, WHO · EARLY · LATE · WHAT.
 - createdAt offsets used through +2076. Last boot line: clr34s.
+- v576: fixCpR34SAmount migration. The Harbor pattern now states that Harbor seeks the same $1.3M from Ruiz and Kompressor; Q5 and Q6 had relied on an unstated amount.
