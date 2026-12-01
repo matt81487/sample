@@ -276,3 +276,11 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
   - Ridgeway v. Northline: removal, counterclaims, impleader, Van Dusen, venue waiver.
 - CL_R35T "Con Law #35": practice-midterm-length MC from the reader and the uploaded materials. Essays: LATB, Yes/No/Both/Unclear, State action + 3 R's.
 - createdAt offsets used through +2079. Last boot line: clr35t.
+
+## v578 (review transcript)
+- Civ Pro final-review transcript (12/1) processed. Standing rules are in `study_notes/civ_pro_final_review_notes.md`. Future CP sets must test these points, as HYPOS ONLY (the user asked for no "what did the professor say" questions).
+- Outline: about 50 cells got additions tagged "★ REVIEW 12/1".
+  - Row 27 corrected: tag satisfies due process only; the long-arm must still apply.
+  - Added a "How to use" note on exam weighting.
+- CP_R36H: 30 standalone hypos covering the review points, 6 answers per letter, no tells.
+- createdAt offsets used through +2080. Last boot line: cpr36h (after clr35t).
