@@ -76,3 +76,16 @@ Midterm I/II rules from slides (use in Midterm I portions):
 - Gas Station II: regulation banning gas sales → frustration of purpose AND supervening illegality (answer "A & B"); snack sales are incidental, not the primary purpose. Contrast Gas Station I (mere unprofitability ≠ frustration).
 - The Restaurant (R241/R242): one-day no-show, prompt apology and offer to cure, no harm, completion still possible → not material/total breach; owner's termination was wrongful (answer A: IMB prevails because it timely offered to cure).
 - Raymond v. Lisa: willful abandonment at 80-85% (critical items unfinished, left for a better job) defeats substantial performance; owner may withhold and recover cost of completion; contractor at most restitution for reasonable value (unjust enrichment). Joan's Carpet: R226 implied condition of timely notice.
+
+## Standing rule (user, 12/1): include a Crabby's problem in every Contracts set
+- Land contract, buyer repudiates:
+  - Loss of bargain = contract price − market value at the time of breach.
+  - An arm's-length resale within a reasonable time is evidence of that market value (Crabby's: 11½ months OK). Barry v. Jackson doubts a resale more than a year out, especially after a market shift.
+  - Plus other losses: taxes, utilities and mortgage interest until a reasonably timed resale.
+  - Credit any earnest money the seller kept.
+- Seller repudiates: market value − contract price at breach, plus the deposit back (American rule). The English rule limits a good-faith seller's liability to the deposit.
+- Goods, plain formulas only:
+  - 2-708(1): market price at the time and place for tender.
+  - 2-706: resale price (commercially reasonable resale).
+  - 2-713: market price when the buyer learned of the breach.
+  - 2-712: cover price.

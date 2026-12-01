@@ -294,3 +294,14 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 - CL_R37 "Con Law #37": 65 MC drawn from the whole reader, including the less-drilled cases (Hein, Sierra Club, SBA List, SFFA standing, Douglas v. NPS, Protho/Chavarria, Phomma, Hodel, Russell, West Lynn, Camps Newfound, Brown-Forman, Foster v. Neilson, Edmond, VOPA). Essays: MARBLE, D·P·M·X, CLAIM.
 - createdAt offsets used through +2082. Last boot line: clr37.
 - In-chat essay practice: graded out of 5 on key points, not mnemonic recall.
+
+## v580 (round 38)
+- K_R38 "Contracts #28": first Crabby's set:
+  - buyer repudiates on land, resale within a reasonable time, carrying costs, earnest money;
+  - a resale too remote in time;
+  - seller repudiates (American rule);
+  - UCC 2-708(1), 2-706 and 2-713.
+  - Also: Dibo pattern with the replacement UNDER the benchmark; vacancy rule; Columbia Builders; Oak Ridge; 22 doctrine questions.
+- CL_R38 "Con Law #38": fresh hypos. Essays: MAX·TWILIGHT·LOWEST (drought water order), G·W·L·M·R·N, Y·C·Z·M + WAR-P.
+- CP_R38: two patterns, Kiln (PJ, venue, removal) and Cold storage (joinder chain, 1367(b) intervenor, impleading an insurer), plus 46 standalone. One Erie question in a pattern and one standalone.
+- createdAt offsets used through +2085. Last boot line: cpr38. qsets.js is 9.4MB (limit 16MB).
