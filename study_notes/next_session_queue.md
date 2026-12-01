@@ -267,3 +267,12 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 - CL_R34S: 65 core-recall MC. Essays: BUCK, CHAT + WAYS, WHO · EARLY · LATE · WHAT.
 - createdAt offsets used through +2076. Last boot line: clr34s.
 - v576: fixCpR34SAmount migration. The Harbor pattern now states that Harbor seeks the same $1.3M from Ruiz and Kompressor; Q5 and Q6 had relied on an unstated amount.
+
+## v577 (round 35)
+- K_R35T "Contracts #26": midterm blueprint. Dibo method on Pell/Alma: the replacement equals the benchmark, cost avoided ($17K) is the lesser figure, and Alma owes $12K after her deposit. Grace: a declined comparable outside offer counts as LA (Betty).
+- CP_R35T: three patterns of 508–513 words, 7 questions each:
+  - Prairie Mutual: interpleader, Rule 19, intervention.
+  - Okafor Outdoors: online purposeful availment, tag, Pennoyer.
+  - Ridgeway v. Northline: removal, counterclaims, impleader, Van Dusen, venue waiver.
+- CL_R35T "Con Law #35": practice-midterm-length MC from the reader and the uploaded materials. Essays: LATB, Yes/No/Both/Unclear, State action + 3 R's.
+- createdAt offsets used through +2079. Last boot line: clr35t.
