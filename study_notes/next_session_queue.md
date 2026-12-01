@@ -284,3 +284,13 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
   - Added a "How to use" note on exam weighting.
 - CP_R36H: 30 standalone hypos covering the review points, 6 answers per letter, no tells.
 - createdAt offsets used through +2080. Last boot line: cpr36h (after clr35t).
+
+## v579 (round 37)
+- K_R37 "Contracts #27" (50 Q): 23 damages/restitution questions from 11 patterns, plus 27 Midterm I-style doctrine questions.
+  - Dibo method, two patterns:
+    - Juniper: the replacement exceeds the benchmark; the contractor recovers $12K.
+    - Ridgeback: the prepayment exceeds the figure; the owner recovers $20K.
+  - Pinecrest: vacancy rule with a negative result. "Zero ($0) damages" is a text choice.
+- CL_R37 "Con Law #37": 65 MC drawn from the whole reader, including the less-drilled cases (Hein, Sierra Club, SBA List, SFFA standing, Douglas v. NPS, Protho/Chavarria, Phomma, Hodel, Russell, West Lynn, Camps Newfound, Brown-Forman, Foster v. Neilson, Edmond, VOPA). Essays: MARBLE, D·P·M·X, CLAIM.
+- createdAt offsets used through +2082. Last boot line: clr37.
+- In-chat essay practice: graded out of 5 on key points, not mnemonic recall.
