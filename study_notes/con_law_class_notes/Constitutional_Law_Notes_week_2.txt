@@ -1,0 +1,148 @@
+Constitutional Law Notes 09/03/26
+Hold acts of the legislator unconstitutional.
+Court asserts the power and exercises the power in Marbury.
+Marbury nevertheless raises interesting questions how court operators.
+Marbury and Madison illustrates is conceived of as a political court.
+Constitution is superior is superior to legislation.
+Court strained to go out of their way to engage in judicial review.
+Congress has some ability to manage to alter appellate jurisdiction.
+Congress does not have control over the original jurisdiction.
+Congress was trying to expand it’s jurisdiction for writ of mandamus.
+Irredell and Bull hold it unconstitutional in a clear case only.
+To establish the authority of the court to engage in judicial review.
+Courts have power of judicial review.
+Numerous tensions between the different political branches.
+Haven’t resulted in stripping courts of their judicial review.
+Jurisdiction stripping- scope of congress’s power to limit court’s jurisdiction.
+Exceptions clause-McCardle Case-Question: congress has authority to strip the supreme court of its jurisdiction. Aftermath of the civil war. 
+Pg. 47-49 reader for McCardle- critical of reconstruction policy-arrested for this.
+If you want to challenge your visit to the jail. File a writ of habeus corpous- ask judge why you’re being detained. Prevent executive branch overages.
+Habeas corpus act of 1867-pg. 50- not so limited as sec. 14. State-inclusive too(look this up). Expand federal court jurisdiction to those that are restrained by the states as well.
+McCardle feels like he’s being illegally detained. Goes to the federal court.
+Congress, after the argument, repeals Habeas Corpus Act of 1867. Repealed by what’s on pg. 52. Section 2 is targeting HC Act of 1867.
+Veto’d by Johnson.
+Congress overrides the veto of the president.
+Members of congress are worried about what the supreme court will do with the McCardle case. 
+The concern of the members of congress are worried the supreme court will shut down the whole approach to reconstruction.
+Supreme court has vehicle beyond what’s in McCardle’s complaint.
+You can’t have military rule-reconstruction. Worried that this would be shut down.
+Court has to decide how to respond to the repealing statute. And what to do with that
+Court says congress took away its jurisdiction. 
+We don’t have jurisdiction of this case.
+Pg.. 53 [1] The first question necessarily is that of jurisdiction; for, if the act of March, 1868, takes away the jurisdiction
+defined by the act of February, 1867, it is useless, if not improper, to enter into any discussion of other questions.
+Narrow interpretation of the exceptions clause- McCardle was wrong and should be overruled. Or say it was consistent with McCardle.
+Beczause of congress didn’t take courts jurisdiction through all possible means. 
+Court only allowed this stripping because there was another avenue available
+1789-gave jurisdiction
+1867-gave jurisdiction
+1868-repealed 1867
+But left 1789 on the books.
+Broad interpretation-congress has full authority.
+Congress might misuse this. Taking aways cases in that category at will.
+Congress has full authority to manage the SC appellate docket.
+Supreme court needs to be able to hear an appeal.
+What do we do with Yerder? Yerder seeks review but does so under 1789 statute. Was there an implication of the repeal of 1868 also repealed 1789 in addition to 1867. No, it only says it’s repealing 1867, not 1789. 1789 stays on the books.
+3.) This appellate jurisdiction is subject to such exceptions, and must be exercised under such regulations as
+Congress, in the exercise of its discretion, has made or may see fit to make.
+(4.) Congress not only has not excepted writs of habeas corpus and mandamus from this appellate jurisdiction, but
+has expressly provided for the exercise of this jurisdiction by means of these writs.
+Yerger confirms 1789 is still in effect. And that was critical to the outcome in McCardle. People infer from it that conclusion.
+These two cases, McCardle and Yerder-key cases for trying to understand the exceptions clause.
+Congress did strip the court of jurisdiction. Going forward is that one of the tools Congress has to manage SC and restrict its jurisdiction in some areas.
+Watch the macneil/lehrer report in full, if I can understand it, we’re in good shape. 
+Is exceptions clause ambiguous?
+JUSTICIABILITY- Help us decide what counts as a case or controvery within the scope of federal judicial power.
+What counts as a case under article 3-section 2
+Justiciability- the quality, state, or condition of being appropriate or suitable for adjudication by a court.
+If not justiciable-courts can’t resolve it.
+Westlaw- black letter law-can look it up there.
+Justiciability doctrines
+Prohibition against advisory opinions
+Standing
+The political question doctrine-Marbury v. Madison
+Ripeness
+Mootness
+All about separation of powers-keeping court in proper place in the overall system.
+Extrajudicially-can’t decide outside a case or controversy. No advisory role for the Supreme Court.
+Federal courts do not offer advisory opinions.
+Marbury- first 2/3rds are dicta(advisory).
+Jay Court-John Jay
+Standing- The law of Art III standing is built on a single basic idea-the idea of separation of powers.
+If Professor Davis(p. 75) is right, what do we do with the standing inconsistencies to come?
+If a precedent of this court has direct application in a case, yet appears to rest on reasons rejected in some other line of decisions, T
+He Court oif Appeals should follow the case which directly controls, leaving to this Court the prerogrative of overruling its own decisions. Have to follow the principles of the older case.pg.25
+Massachusetts v. Mellon- 
+In order to make the argument that something is unconstitutional. You have to be the right person to bring the case.
+It’s about who may bring the suit. 
+p. 58
+Moore’s Federal Practice(Lexis)-read this.It’s a treatise. 
+Lujan case- Sun of solar system-anchor case that everything else derives from.
+10th amendment- The powers not delegated to the US by the constitution, nor prohibited by it to the states, are reserved to the states respectively, or to the people.
+If not with the federal government then it sits with the state.
+Mass said this is something they’re supposed to do not the Federal government. 
+Miss Frothingham- using my tax dollars on an unconstitutional program.
+Looking for plaintiffs that have suffered an injury that can be redressed.
+Mass hasn’t been injured because the program isn’t mandatory.
+Pg. 60- this is a political argument. State government can urge the senators to vote against it.
+We have no power per se to review and annul acts of Congress
+on the ground that they are unconstitutional. That question may be considered only when the justification for some
+direct injury suffered or threatened, presenting a justiciable issue, is made to rest upon such an act. Pg. 61(have to suffer an injury to have standing).
+Taxpayers without direct injury do not have standing.
+Although the barrier Frothingham erected against federal taxpayer suits has never been breached, the decision has
+been the source of some confusion and the object of considerable criticism. The confusion has developed as
+commentators have tried to determine whether Frothingham establishes a constitutional bar to taxpayer suits or
+whether the Court was simply imposing a rule of self-restraint which was not constitutionally compelled.6 The
+Was it a constitutional rule or a prudential rule of self-restraint?
+If the latter can change. Not required by the constitution. 
+Frothinham is about policy considerations of constitutional rules.
+We need a NEXUS TEST. P. 64-
+I’m a taxpayer, and taxing and spending power is being used incorrectly. 2) Specific limitation that this spending violates must be pointed out. This is for the establishment clause only(he said this)
+Nexus test doesn’t matter according to Ford. 
+***Flast v. Cohen- If like Flast, you can have standing, if not you don’t. Taxpayer saying that expenditure was appropriated by congress and I say it violates the establishment clause. Ford says this . Powell prediction on p.72. See Powell**-THIS IS IMPORTANT, AND NULLIFIES THE NEXUST TEST. FLAST IS THE IMPORTANT LITMUS TEST CASE. CONGRESSIONAL APPROPRIATION. WE NEED TO KNOW FLAST. FLAST NEXUS TEST IS MISLDEADING.
+Sierra Club v Morton-Mineral King Valley-sierra valley mountain.
+What law or laws did the federal officials involved (e.g. Secretary of the Interior Morton) allegedly break?
+Laws were violated according to Sierra Club. Wants it to stay in its natural state and not turned into a commercial park.
+They’re claiming aesthetic injury.
+Injury in fact- is the term we need to use now.
+Does an aesthetic injury constitute an injury in fact.
+Must have an injury in fact and an injury in law. Must be redressable.
+In Section 3 pg. 68
+We do not question that this type of harm may amount to an “injury in fact”
+sufficient to lay the basis for standing under § 10 of the APA. Aesthetic and environmental well-being, like
+economic well-being, are important ingredients of the quality of life in our society,
+Aesthetic injury can be an injury in fact, but Sierra Club didn’t have standing. 
+We need an affidavit of members of the Sierra Club that is injured because I USE IT. I go to Mineral King and Hike. One or two affidavits of members of the Sierra Club to represent the mission of the Sierra Club. They have injury in fact and pursue the claim about the violations of federal law as to how the project is developed.
+3 important points from the Sierra Club Case.
+Injury in fact is the definition or terminology we use.
+Aesthetic injuries count
+Organizational standing needs to have a member that is among the injured and that would make the club injured.
+United States v. Richardson
+What sort of injury did Richardson claim?
+Informational injury- injured by the lack of information.
+Section 9- No money shall be drawn from the treasury, but in consequence of appropriations made by law, and a regular statement and account of the receipts and expenditures of all public money shall be published from time to time.
+Does it pass the Flast nexus test- LOOK THIS UP. FLAST NEXUS TEST.
+Generalized grievance aren’t supposed to be allowed, but an exception from the Flast case. Now we have to do the nexus test.
+No standing. It’s part of the political process.
+Nobody has a particularized injury.
+Justice Powell
+MR. JUSTICE POWELL, concurring.
+I join the opinion of the Court because I am in accord with most of its analysis, particularly insofar as it relies on
+traditional barriers against federal taxpayer or citizen standing. And I agree that Flast v. Cohen, 392 U.S. 83 (1968),
+which set the boundaries for the arguments of the parties before us, is the most directly relevant precedent and quite
+correctly absorbs a major portion of the Court’s attention.
+Pg. 72
+I would not overrule Flast on its facts, because it is
+now settled that federal taxpayer standing exists in Establishment Clause cases. I would not, however, perpetuate
+the doctrinal confusion inherent in the Flast two-part “nexus” test. That test is not a reliable indicator of when a
+federal taxpayer has standing
+If your case is like Flast- federal taxpayer standing exists in Establishment Clause cases.
+Look at pg. 72 powell that’s how the rule works.
+City of LA v. Lyons
+The claim for damages? The claim for injunctive relief?
+He wants damages for the injury already happened . Forward relief in the form of injunction so it doesn’t happen again.
+No doubt on the backward looking damages, but it’s all about the forward looking relief.
+Lujan-actual injury. Needs to be imminent. 
+What’s problem with seeking future oriented relief- it may or may not happen.
+What’s level of certainty-how confident do we need to be that he would suffer the injury again.
+Just speaking about the injunctive relief.

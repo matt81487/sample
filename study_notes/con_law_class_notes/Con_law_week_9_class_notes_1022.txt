@@ -1,0 +1,253 @@
+Week 9 Class Notes 10/21/26
+The dormant commerce clause- commerce clause article section 8 grant of power to congress.
+Peculiar feature-not just grant of power, negative implication, implication that congress power is not exercised, dormant.
+Local rules can violate dormant commerce clause even when congress hasn’t acted on it.
+Somewhat controversial. Courts strike down unconstitutional state or local legislation, even if it doesn’t conflict with an act of congress.
+As we saw in Gibbons v. Ogden.
+Where is the dorman commece clause? Article I section 8 commerce clause.
+Brown-Forman Distillers Corp. v NY State-generally speaking analyzing state and local commerce under two tiered approach-direct or non-discriminatory-generally be struck down, not foregone conclusion though. Maine v. Taylor is the counter example. Discrimination there passes the test. So there are exceptions.
+Other category-indirect effects category-Pike case. 
+Some justices question other justices view under Pike Balance.
+Indirect-burden on commerce exceed the local benefit. Difficult to do this analysis.
+Some of the justices think there are some cases where you can’t do this.
+Dean Milk Co v City of Madison-local regulation that court held unconstituional. Outright discrimination against milk outside defined radius around center of Madison.
+If in Illinois too far away. Ordinance challenged by Illinois milk producer. Wanted to sell in Madison.
+Court said Madison regulations were unconstitutional.
+Wasn’t necessarily the motivation of health motivations. 
+You can send your inspectors to Illinois. Reasonable alternative. Illinois producer can pay for the extra burden of this.
+Sometimes there may not be a nondiscriminatory alternative.
+Outright protectionism- also not allowed.
+Pike v. Bruch Church-second tier of analysis. Cost benefit analysis.
+Reeves Inc v. Stake- exception that allows what otherwise wouldn’t be allowed. States to engage in discrimination in interstate commerce.
+Indirect-cost benefit 
+Direct-strictly reviewed.
+If can’t pass the test held unconstitutional.
+Exception-if congress has allowed this to pass.
+Congress may not have the ability to review everything. District courts may help and review the burden and strike down the nondiscriminatory or overly burdensome regulation.
+Congress wouldn’t be able to respond to all these local ordinances. 
+When congress acts they have full discrminatory.
+If congress says you can do it, then you can do it.
+1st exception-congressional approval, unmistakably clear.
+2nd exception- Reeves Case(SD)privelege in-state buyers to buy cement before out of state buyers. Because state was acting as market participant.
+Costs are going to fall on taxpayers on SD. If it fails they’re on the hook. They get benefits.
+Public education is another example. Tuition for in state v. out of state. Acting as market participants. 
+Market regulators- routine thing states would do. Different than market participant.
+White v. Massachusetts Council of Construction- discussed in reading. Mayor of Boston executive order, construction projects funded by city funds should be performed by half of Boston residents .
+Initially found to be unconstitutional. But then Boston gets to do this because boston is acting as a market participant-providing city funds which will be spent and be consumed by Boston taxpayers.
+South Central Timber Development case-fractured opinion. 
+What has Alaska done and is it authorized by congress.
+Some of the processing of the timber had to be done in Alaska. It’s good work for the local timber industry. Special interest hand out. 
+Local processors like this when work is sent their way. This rule requires that.
+Where do we find the obligation on the part of the buyer?
+Code provision in the contract for the buyer. 
+The notice of sale, the
+prospectus, and the proposed contract for the sale all provided, pursuant to 11 Alaska Admin. Code § 76.130 (1974),
+that “[primary] manufacture within the State of Alaska will be required as a special provision of the contract.”
+It’s only if you buy our timber. State land timber.
+Seems like a market participant. Sold you something I own, and put some requirements in the contract. BUT has congress approved? If they have that’s the end.
+Court says congress has to EXPRESSLY state what the state is doing is allowed. It has to be unmistakably clear.
+Court says here it is not unmistakably clear that Alaska can do this.
+Even if congress has set a rule for federal land. Congress has not said state land can be run in this way.
+No congressional approval on this.
+The fact that the state policy in this case appears to be consistent with federal policy -- or even that state policy
+furthers the goals we might believe that Congress had in mind -- is an insufficient indicium of congressional intent.
+It’s an inference that Alaska has attempted to draw about rules specifically for federal land.
+Part III of the opinion. 4 votes. Plurality opinion.
+Reeves would be a case that South-Central would invoke. Would want to say they’re a market participant. Even though state is usually a market regulator.
+May give them tax breaks, subsidies, send business their way.
+But this is more market regulation and are subject to strict test under market regulator like in Madison case and Maine, and Boston-building things in the city with Boston construction workers.
+Plurality here says this is problematic. When you restrict downstream transactions that’s odd to do as market participant. 
+Alaska is trying to get around tough rule, and put itself as market participant by putting it in contract. 
+Plurality-not in
+We held that if the Commerce Clause forbids a State to require work to be done within the State for the purpose of
+promoting employment, then, a fortiori, it forbids a State to impose such a requirement to enhance the reputation of
+its producers. Because of the protectionist nature of Alaska’s local-processing requirement and the burden on
+commerce resulting therefrom, we conclude that it falls within the rule of virtual per se invalidity of laws that
+“[block] the flow of interstate commerce at a State’s borders.
+South-Central-This is not evenhanded. Outright preferences to do something in state. Plurarlity said not analagous to market participant.
+So strict rule applies. Outright protectionism is struck down.
+Brown-Forman case(1986)
+Maine v. Taylor(1986)-state passes strict test. Maine involves outright discrimination. Bans importation of live bait.
+Strict-outright discrimination
+Indirect effect-evenhanded Bowman test.
+Not always crystal clear if we’re in one category or another.
+If not in strict category-cost benefit analysis, but we don’t know how.
+Hard to apply balancing test in a principle way.
+Pike case- have to find analagous cases, but hard to do because they say it’s quantitative, but it’s really qualitative and hard to uniformly measure. Measuring whether it’s discriminatory.
+Somebody is being prosecuted for importing Maine baitfish-this is a federal criminal case. 
+Taylor violated a state law, Maine revised statutes, title 12, § 7613 (1981). Why was the this case in federal court?
+You imported fisher wildlife-violated Maine state law, so they’re going to make that a federal crime. So fed crime for violating Maine state law.
+Defendant says the law is unconstitutional. 
+Lacey act requires a valid state law that you’ve violated.
+The defendant said this is outright discrimination-court usually strikes down without further inquiry. Lacey Act would go away if it’s struck down.
+Why was the federal Lacey Act raising a dormant commerce clause issue? Does the Lacey Act authorze Maine to discrminate? How much weight does a senate report deserve.
+It is desirable to extend protection to species of wildlife not now covered by the Lacey Act, and to plants
+which are presently not covered at all. States and foreign government are encouraged to protect a broad variety
+of species. Legal mechanisms should be supportive of those governments.” S. Rep. No. 97-123, pp. 3-4 (1981
+Maine says it’s ok they discriminated because there was a report by the senate.
+Purpose is to prevent baitfish to infect local baitfish with parasites.
+Congresss wants to extend protection to wildlife in senate report. And Maine is invoking it.
+This doesn’t count as Maine given authority by legislature. Not unmistakably clear. Also, another problem with relying on the senate report as a source of the clarity to authorize state discrimination—senate report isn’t binding in the sense the language of a statute would be. Members of congress vote on the statute and not on the report.
+What to do with legislative history when trying to interpret a statute?
+Starts a debate after this case in 86.’ Not quite as developed-legislative history-floor speech, committee report.
+Risky to treat these things as binding.
+What weight should we give to legislative history?
+Report isn’t seen as compelling in this case by court.
+Need unmistakably clear authorization and Maine doesn’t have that.
+Brown-Forman-two tests, which one do we apply. 
+Two tests-lighter and stricter test for discrimination.
+Discrimination-strict discrimination on out of state bait fish.
+Brown-Forman-said we usually sttike down these laws without further inquiry. But only generally.
+Burden on state that statute 1) serves a legitimate local purpose and 2) no nondiscriminatory alternative. 
+Protectionism is not an allowed reason. Will get struck down.
+Local purpose in this Maine. Case- Arguing this is an environmental regulation. Preventing parasites to get into their local ecosystem. Can it be done by an alternative?
+Supreme Court says we need to defer to the findings of the trial court on question like this.
+District Court found there was a legitimate local purpose.
+Even if constitutional question supreme court will still defer to district court’s findings.
+A line rules of evidence does make-distinction between adjudicative facts and legislative fact.
+Legitimate local purpose of environmental protection-what was found in Maine baitfish case.
+Not a case where a lobbying from baitfish sellers got the law passed. Didn’t happen like that.
+Is there an available nondiscriminatory means to protect in-state bait fish from parasites. They didn’t have a method of doing this. The P’s said they could develop a procedure to inspect parasites. But the alternative has to be available NOW, and there isn’t one now.
+No sampling procedure.
+Economic protectionism does not work, but environmental protection can work, and it worked here.
+Only a few years matters-1937 is when things change-huge shift in con law one discussion. Also 1868. Ratification of the 14th amendment. 1995 Lopez case. Have we returned to the pre 1937 approach.
+Some saw 95’ as a big shift, but some were skeptical about the real shift that it represented.
+1868 sets up slow acting change. Ratification of the 14th amendment.
+Is Stevens right (one dissenter in Maine)? Maine is only state that does this. He said Maine should have burden to prove the problem here.
+If
+Maine wishes to rely on its interest in ecological preservation, it must show that interest, and the infeasibility of
+other alternatives, with far greater specificity. Otherwise, it must further that asserted interest in a manner far less
+offensive to the notions of comity and cooperation that underlie the Commerce Clause.
+Stevens thinks bigger burden should be on Maine. He wants to protect free interstate commerce.
+Original approach to bill of rights was restrcition on fed gov not state court. 
+Then it’s ratification of the 14th amendment- through due process clause and applies it to the states.
+Commer clause-promote free trade.
+Vehicle striking down these restrictions is a 14th amendment argument, not commerce clause.
+Exceptions allow you to discriminate. Market participant or congress has allowed it.
+West Lynn Creamery, inc. v Healy-Mass collects money from all milk dealers including out of state if you sell to milk retailer. What do they do with the money. Give it to Mass dairy farmers. This is the tax. Subsidy only goes in state. Is this allowed under the commerce clause.
+Balancing case-evenhanded discrimination. Court doesn’t treat it this way. No Pike balancing.
+Equivalent to a tariff-court sees it this way. This is protectionism—not allowed internally. Unitary national market. 
+, it violates the principle of the unitary national market by handicapping out-of-
+state competitors, thus artificially encouraging in-state production even when the same goods could be produced at
+lower cost in other States.
+Because of their distorting effects on the geography
+It’s ok for states to tax—here it’s evenhanded, but also ok to provide a subsidy or at least maybe it is.
+Can states directly subsidize in-state business? A pure subsidy funded out of general revenue ordinarily imposes no
+burden on interstate commerce, but merely assists local business, BUT BUT the exact opposite is said below. Confusing.
+We have never squarely confronted the constitutionality of subsidies, and we need not do so now. We have, however, noted
+that “direct subsidization of domestic industry does not ordinarily run afoul” of the negative Commerce Clause.
+p..404 about subsidies—haven’t been addressed:We have “never squarely confronted the constitutionality of subsidies,” id., at
+199, n.15, and we need not address these questions today
+The court said you can’t COMBINE taxes and subsidies. Not allowed.
+2/3rds of taxes were coming from out of state.
+Why would subsidy be ok? 
+Distinction court makes-if money comes from general funds then you can expect political process to provide some restriction on legislature as opposed to coming from out of state sellers.
+However, when a
+nondiscriminatory tax is coupled with a subsidy to one of the groups hurt by the tax, a State’s political processes can
+no longer be relied upon to prevent legislative abuse, because one of the in-state interests which would otherwise
+lobby against the tax has been mollified by the subsidy.
+Scalia skeptical about expansion of congress commerce clause, empowering judges to strike down regulation. Scalia said it calls into question a lot of things we thought were permissible. He doesn’t think it should go any further in terms of questioning a straight subsidy
+: (1) a discriminatory tax upon the industry, imposing a higher liability on out-of-state members
+than on their in-state competitors; (2) a tax upon the industry that is nondiscriminatory in its assessment, but that has
+an “exemption” or “credit” for in-state members; (3) a nondiscriminatory tax upon the industry, the revenues from
+which are placed into a segregated fund, which fund is disbursed as “rebates” or “subsidies” to in-state members of
+the industry (the situation at issue in this case); and (4) with or without nondiscriminatory taxation of the industry, a
+subsidy for the in-state members of the industry, funded from the State’s general revenues
+If you have tax going into segregated fund, then pays out to in-state interest, getting subsidy from out of state taxes- THAT’S LIKE A TARIFF AND YOU CAN’T DO THAT. 
+Camp Newfound- Dormant commerce clause- property tax issue, can the state give property exemption to charitable institutiions that are benefitting primarilly in-state. This camp which they’re discriminating against is mostly serving out of state campers. This doesn’t qualify for exemption.
+Stevens makes prediction it will get struck down-Unconstitutional because it’s targeting out of state interests
+For subsidies—not going to say what the rule is. Tax exemptions and subsidies are different.
+Possibly decide tax exemptions without touching subsidies. 
+Scalia-dissent. Real estate doesn’t move in interstate commerce.
+National Pork Producers- What has congress said on the topic of pork production, at least involving practices regulated by proposition 12? Prevent pork products from being sold in California that are raised in an inhumanely way.
+Challengers say highly integrated industry. Tough to separate where pork goes to. Effect will be pork producers will have to comply and it will be expensive.
+Pork producers say CA has violated commerce clause through Proposition 12.
+Congress said nothing on this topic. There isn’t violation of congressional statute.
+Supremacy clause-violating unexercised power of commerce.
+Which Brown-Forman category are we in here? Going to try to create new category. Extraterritoriality princniple category-CA can have effects on CA, but can’t have restrictions on other states. This is the argument.
+Either extraterritoriality or pike balancing test. Nobody is arguing to do strict Maine fish test.
+Both dissents seek to characterize today’s decision as “fractured” in an effort to advance their own overbroad readings of Pike
+and layer their own gloss on opinions they do not join.
+Thomas, Sotamayor, Gorsuch, Barrett say Pork Producers case should be dismissed.
+Incommensurability argument and Pike Pleading argument
+All nine justices disagree extraterritoriality effect is per se not  something they’ll engage in.
+Categories in brown forman—the two distinction between the two lines is fuzzy.
+Incommensurability-3 justices say you can’t use Pike Balancing in this case.
+Costs- bigger pens, $$$, benefits- concern for pigs and their welfare.
+Is the cost worth it? Pike Balancing. Three justices say this is a ridiculous question. You can’t answer it.
+How does judge principally do this? Argument of three judges. There’s no way to do this. 
+Six justices think you can run this test.
+Kagan and Sotamayor- haven’t met the heightened pike pleading standard. They say you can do the analysis. They just said to do it CAREFULLY. 
+Nor does a majority of the Court endorse the view that judges are not up to the task that Pike prescribes. JUSTICE
+GORSUCH, for a plurality, concludes that petitioners’ Pike claim fails because courts are incapable of
+balancing economic burdens against noneconomic benefits. See ante, at 18-21. I do not join that portion of JUSTICE
+GORSUCH’s opinion. I acknowledge that the inquiry is difficult and delicate, and federal courts are well advised to
+416
+approach the matter with caution. See ante, at 28. Yet, I agree with THE CHIEF JUSTICE that courts generally are able
+to weigh disparate burdens and benefits against each other, and that they are called on to do so in other areas of the
+law with some frequency. See post, at 3-4. The means-ends tailoring analysis that Pike incorporates is likewise
+familiar to courts and does not raise the asserted incommensurability problems that trouble JUSTICE GORSUCH.
+Gorsuch says this is not our role. He said pork producers should go to congress and get a congressional law. 
+Gorsuch complains about the balancing test. If benefits of prop 12 outweigh costs—he thinks that’s not a question for judges.
+Sotamayor says we do this in other situations, where we put $$$ on things where it’s hard to do so. She thinks we can do the pike test. She thinks the failure is with the pleadings. 
+5 say pleadings standard has been met.
+Pleading argument-more detailed on cost going to be imposed on interstate commerce system.
+Barret says there’s enough there to properly measure the costs.
+Petitioners must plead facts “plausibly” suggesting a substantial harm to interstate
+commerce; facts that render that outcome a “speculative” possibility are not enough.
+Federalism + Incommensurability- how to think about federalism. If Gorsuch it doesn’t make sense that CA can’t do this if Alaska can do it. Why Alaska but not CA. 
+Can’t write CA off because it’s too big of a market to just brush off.
+Kavanaugh v Gorsuch debate of big state effect. Come to opposite conclusion.
+419 second paragraph
+4C is the narrower ground-Pike pleading requirement not met- it just says fix the complaint. 
+6 justices don’t want to throw out Pike Balancing that the sweeping way the 3 do in 4B.
+4C must be controlling(Kavanaugh).
+Precedential value on pleading question is limited.
+Congress’s power to invoke the 14th amendment- 14th section 5 congress has power to enforce it.
+Section 1-due process clause. Section 5 congress shall have power to enforces by appropriate legislation to enforce section 1.
+What can congress do to enforce section using the power of section 5?
+Relgious Freedom Restoration Act-City of Boerne of Flores. In response to Supreme Court case
+Sherbert test is stricter-Congress tries to restore this after not being followed by the court in the Smith case.
+The Act’s stated purposes are:
+“(1) to restore the compelling interest test as set forth in Sherbert v. Verner, 374 U.S. 398 (1963) and Wisconsin
+v. Yoder, 406 U.S. 205 (1972) and to guarantee its application in all cases where free exercise of religion is
+428
+substantially burdened; an
+require states, fed, higher burden to show it doesn’t burden religions.
+What power did congress rely on to pass RFRA? Based on  Section 5 of 14th amendment. About free exercise of religion.
+Whether congress can pass a statute to effectuate the first amendment- 
+14th amendment- no state shall deprive person of life, liberty, or property(applies to states too).
+On pg 429
+Congress has been given the power “to enforce” the “provisions of this article.” We agree with respondent, of
+course, that Congress can enact legislation under § 5 enforcing the constitutional right to the free exercise of
+religion. The “provisions of this article,” to which § 5 refers, include the Due Process Clause of the Fourteenth
+Amendment. Congress’ power to enforce the Free Exercise Clause follows from our holding in Cantwell v.
+Connecticut, 310 U.S. 296, 303 (1940), that the “fundamental concept of liberty embodied in [the Fourteenth
+Amendment’s Due Process Clause] embraces the liberties guaranteed by the First Amendment
+Barren v. Baltimore-bill of rights only restricted fed government. Pre 1868 ratification of 1868
+Due process clause INCORPORATES a protection of the bill of rights-does this over time. Do it one clause at a time. Over the decades into the 21 century Supreme Court works through each clause in the bill of rights will be incorporated into the due process clause.
+Section 1-prevents violation of due process rights. Incorporate free exercise rights. Section 5 pass appropriate provisions of this article 1.
+Congress can pass RFRA. How far can congress go in protecting the bill of rights.
+Under section 5 can congress prohibit some conduct that is on its face constitutional?
+Congress can pass legislation to protect religion. Can sweep broader. Can restrict states in other ways.
+When congress acts it has to be congruent and proportional. Means adopted and legislative end to be achieved.
+Justice Kenndy said congress has the power to pass appropriate legislation to protect free exercise clause. But court defines what that means. Congress has restored what court has refused to follow. Congress wants Sherbert. Court wants Smith. Leeway has to be congruent and proportional. Allow challenges to a lot of things.
+Is there systematic problem—states trying to restrict religious freedoms. Doesn’t seem to be evidence of this religious animus on the part of the states.
+Solution is not congruent and proportional. Court thinks there’s a non-problem here that Congress is trying to solve. Congress is not allowed to redefine the substance of first amendment. It’s courts job to determine what constitution means. This has exceeded congress’s authority. Can’t redefine free exercise under 14th/section 5.
+Allen v. Cooper-11th amendment- constitutionality of copyright statute-make the states liable for copyright infringment. Said can’t do it under commerce clause.  
+Can congress do it under section 5 of the 14th amendment.
+Copyright clause-article 1 section 8. Not in the bill of rights. 
+How can congress protect against copyright infringment states under the 14th amendment-get it into 14th amendment by saying violation of property rights. We need more than occassional negligence of states intentionally infringing copyright rights of individuals.
+Congruent and proportional-the remedy has to be in proportion to the scope of the problem. If it’s happened sparingly then it’s not proportional.
+Kagan’s majority opinion include- congress lacks authority to do what it did. Has to have evidence to strip states of sovereign immunity.
+Sovereign immunity-congress can strip SI under section 5 of 14th amendment. 
+Treaties- How do we get treaties? How do we get rid of treaties? Treaty makes them. The senate votes. Need 2/3rds vote. 
+When a treaty and a statute conflict, which controls?
+When statutes conflict—the newer ones control.
+Conflicting law could override treaty.
+Treaties act as an act of legislature-the most recent one will control.
+President can enter into exec. Agreements although no constitutional language on it.
+President makes agreement without consulting senate.
+Treaty can authorize or congress authorizes this entering into an agreement by the president.
+President can enter into some sole treaties. President acting on his own.
+Concern in the 70s. President must submit executive agreements to congress.

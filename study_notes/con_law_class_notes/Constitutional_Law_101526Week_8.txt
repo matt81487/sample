@@ -1,0 +1,394 @@
+Constitutional Law 10/15/26
+Commerce clause, spending.
+Necessary and proper clause.
+Commerce Clause Power
+All purpose clause allows congress to pass any legislation it chooses.
+Post 1937 on it did seem there were no limitations on commerce clause, unless in the constitution that said it couldn’t be used to violate the first amendment.
+Until 1995—Lopez.  Congress had gone too far. Interpretation of Lopez were all over the place on its significance. Whether it represented a return to pre-1937 approach to commerce clause or modest interest or it largely irrelevant and meant nothing.
+After Lopez, we had Morrison, supports sea change, exceeding commerce clause authority
+Gonzalez v. Raich, upholds legislation of within commerce clause authority, marijuana can be regulated, like in Wickard, which hadn’t be overturned. Consumption of a commodity. 
+In aggregate have substantial effect on interstate commerce.
+Lopez came out the way it did the regulation was not part of a larger economic regulation.
+In gonzalez was part of larger regulatory scheme, comprehensive scheme. 
+After gonzalez, Lopez and Morrison could be construed as rather narrow change.
+Ease with which gun school free zone act amended, lower courts satisfied, Gonzalez provides pathways to legislation under the commerce clause.
+National Federation of Independent Business v. Sebelius(2012)- Affordable Care Act.
+Multiple holdings in this case.
+One holding does not allow commerce clause to control individual mandates.
+Chief Justice Roberts announced the judgment of the Court and delivered the opinion of the Court with
+respect to Parts I, II, and III-C, In 2010, Congress enacted the Patient Protection and Affordable Care Act, 124 Stat. 119. The Act aims to increase
+the number of Americans covered by health insurance and decrease the cost of health care. The Act’s 10 titles
+stretch over 900 pages and contain hundreds of provisions. This case concerns constitutional challenges to two key
+provisions, commonly referred to as the individual mandate and the Medicaid expansion.
+The individual mandate requires most Americans to maintain “minimum essential” health insurance coverage. 26
+U.S.C. §5000A. The mandate does not apply to some individuals, such as prisoners and undocumented aliens.
+§5000A(d). Many individuals will receive the required coverage through their employer, or from a government
+301
+program such as Medicaid or Medicare. See §5000A(f). But for individuals who are not exempt and do not receive
+health insurance through a third party, the means of satisfying the requirement is to purchase insurance from a
+private company.
+Beginning in 2014, those who do not comply with the mandate must make a “[s]hared responsibility payment” to the
+Federal Government. §5000A(b)(1). That payment, which the Act describes as a “penalty,” is calculated as a
+percentage of household income, subject to a floor based on a specified dollar amount and a ceiling based on the
+average annual premium the individual would have to pay for qualifying private health insurance. §5000A(c). In
+2016, for example, the penalty will be 2.5 percent of an individual’s household income, but no less than $695 and no
+more than the average yearly premium for insurance that covers 60 percent of the cost of 10 specified services (e.g.,
+prescription drugs and hospitalization). Ibid.; 42 U.S.C. §18022. The Act provides that the penalty will be paid to
+the Internal Revenue Service with an individual’s taxes, and “shall be assessed and collected in the same manner” as
+tax penalties, such as the penalty for claiming too large an income tax refund. 26 U.S.C. §5000A(g)(1). The Act,
+however, bars the IRS from using several of its normal enforcement tools, such as criminal prosecutions and levies.
+§5000A(g)(2). And some individuals who are subject to the mandate are nonetheless exempt from the penalty--for
+example, those with income below a certain threshold and members of Indian tribes. §5000A(e).
+On the day the President signed the Act into law, Florida and 12 other States filed a complaint in the Federal District
+Court for the Northern District of Florida. Those plaintiffs--who are both respondents and petitioners here,
+depending on the issue--were subsequently joined by 13 more States, several individuals, and the National
+Federation of Independent Business. The plaintiffs alleged, among other things, that the individual mandate
+provisions of the Act exceeded Congress’s powers under Article I of the Constitution. The District Court agreed,
+holding that Congress lacked constitutional power to enact the individual mandate. 780 F. Supp. 2d 1256 (ND Fla.
+2011). The District Court determined that the individual mandate could not be severed from the remainder of the
+Act, and therefore struck down the Act in its entirety. Id., at 1305-1306.
+The Court of Appeals for the Eleventh Circuit affirmed in part and reversed in part. The court affirmed the District
+Court’s holding that the individual mandate exceeds Congress’s power. 648 F.3d 1235 (2011). The panel
+unanimously agreed that the individual mandate did not impose a tax, and thus could not be authorized by
+Congress’s power to “lay and collect Taxes.” U.S. Const., Art. I, § 8, cl. 1. A majority also held that the individual
+mandate was not supported by Congress’s power to “regulate Commerce . . . among the several States.” Id., cl. 3.
+According to the majority, the Commerce Clause does not empower the Federal Government to order individuals to
+engage in commerce, and the Government’s efforts to cast the individual mandate in a different light were
+unpersuasive. Judge Marcus dissented, reasoning that the individual mandate regulates economic activity that has a
+clear effect on interstate commerce.
+Having held the individual mandate to be unconstitutional, the majority examined whether that provision could be
+severed from the remainder of the Act. The majority determined that, contrary to the District Court’s view, it could.
+The court thus struck down only the individual mandate, leaving the Act’s other provisions intact. 648 F.3d, at 1328.
+Other Courts of Appeals have also heard challenges to the individual mandate. The Sixth Circuit and the D. C.
+Circuit upheld the mandate as a valid exercise of Congress’s commerce power. The Fourth Circuit determined that
+the Anti-Injunction Act prevents courts from considering the merits of that question. That statute bars suits “for the
+purpose of restraining the assessment or collection of any tax.” 26 U.S.C. §7421(a). A majority of the Fourth Circuit
+panel reasoned that the individual mandate’s penalty is a tax within the meaning of the Anti-Injunction Act, because
+it is a financial assessment collected by the IRS through the normal means of taxation. The majority therefore
+determined that the plaintiffs could not challenge the individual mandate until after they paid the penalty.
+The second provision of the Affordable Care Act directly challenged here is the Medicaid expansion. Enacted in
+1965, Medicaid offers federal funding to States to assist pregnant women, children, needy families, the blind, the
+elderly, and the disabled in obtaining medical care. See 42 U.S.C. §1396a(a)(10). In order to receive that funding,
+States must comply with federal criteria governing matters such as who receives care and what services are provided
+at what cost. By 1982 every State had chosen to participate in Medicaid. Federal funds received through the
+5 of justices agreed that commerce clause was exceeded by congress.
+Uphold outcome of individual spending and taxing clause- for national federation of independent.
+Dissenters believe congress went too far. Why isn’t labeled something else? Even when they agreed in part.
+Not typical opinion. Can’t just look at and count votes.
+5 justices agree on commerce clause point. Might be dicta.
+Commerce clause does not allow congress to control individual mandate. Dissenters don’t sign on with Roberts.
+Why does Roberts question the commerce clause rationale in this case and why the four dissenters agree with that.
+Commerce clause deficiency in this case. 
+If you don’t buy health insurance, then. You have to pay tax(debate on if it’s actually a tax).
+CC shouldn’t force people to buy something.
+Roberts draws line between activity and inactivity. 
+AutYoung and healthier, not looking for insurance, this mandate will now force them into the health insurance argument.
+Ginsburg dissent everyone participates in insurance. At some point you’ll need health care.
+Line drawn in this case is challenging.
+What may be animating the interest for Roberts to draw this line. 
+Everyone will likely participate in the markets for food, clothing, transportation, shelter, or energy; that does not
+authorize Congress to direct them to purchase particular products in those or other markets today. The Commerce
+Clause is not a general license to regulate an individual from cradle to grave, simply because he will predictably
+engage in particular transactions. Any police power to regulate individuals as such, as opposed to their activities,
+remains vested in the States.
+Federal government lacks police power, fed government power is based on enumerated powers.
+If congress can make you buy this maybe there’s no line.
+Hodel case decades before, maybe a lack of limit was reached a long time ago.
+Taxing power is used.
+One thing to regulate commerce, but another to force people to engage in commerce they’re not already engaged in.
+Drawing line between activity/inactivity can be difficult.
+Trying to draw practical lines.
+Requiring people across the board to come into this market goes well beyond regulating people that are already in a market.
+This isn’t a normal market, this is one in which everyone will eventually participate in.
+In theory we have limitation on commerce clause.
+Where participating not in market, congress can’t force people into it.
+Uphold individual mandate as a tax-5 justices.
+Labels don’t matter(tax)-Roberts.
+There is limitation on what can be done throgh taxing power. It is very broad but not unlimited.
+Court does mention older case.. Drexel furniture case, bottom of 309.
+Our cases confirm this functional approach. For example, in Drexel Furniture, we focused on three practical
+characteristics of the so-called tax on employing child laborers that convinced us the “tax” was actually a penalty.
+First, the tax imposed an exceedingly heavy burden—10 percent of a company’s net income—on those who
+employed children, no matter how small their infraction. Second, it imposed that exaction only on those who
+knowingly employed underage laborers. Such scienter requirements are typical of punitive statutes, because
+Congress often wishes to punish only those who intentionally break the law. Third, this “tax” was enforced in part
+310
+by the Department of Labor, an agency responsible for punishing violations of labor laws, not collecting revenue
+pre-1937, congress can’t regulate child labor, Hammer said congress can regulate congress. Manufacturing precedes commerce. It’s for the States.
+Use taxing powers to go after child labor manufacturing.
+Court said congress had gone too far.
+It’s about punishing behavior that congress couldn’t get at directly.
+Top of 310
+The same analysis here suggests that the shared responsibility payment may for constitutional purposes be
+considered a tax, not a penalty: First, for most Americans the amount due will be far less than the price of insurance,
+and, by statute, it can never be more.8 It may often be a reasonable financial decision to make the payment rather
+than purchase insurance, unlike the “prohibitory” financial punishment in Drexel Furniture. Second, the individual
+mandate contains no scienter requirement. Third, the payment is collected solely by the IRS through the normal
+means of taxation--except that the Service is not allowed to use those means most suggestive of a punitive sanction,
+such as criminal prosecution.
+This is a tax not punishment.
+If you don’t get insurance, you pay this fee, which will be less than the cost of insurance.
+5 votes upholding people to get insurance, but not under the commerce clause, by taxing people. This is ok according to 5 justices.
+States are going to have to change how they set up their Medicaid program. If they don’t they’re going to lose all their funding.
+Dole upheld program to get states to change drinking laws. Raising drinking age to 21, they’d lose 5% of highway funds.
+For general welfare. 
+It was clear what the terms were in that particular situation. No confusing language. It was absolutely clear if you didn’t raise drinking age. No other provision that prohibited doing that sort of thing by Congress.
+Wondering whether drinking age is relevant to highway funds. Dissent said it was too attenuated. Majority said there was a plausible connection.
+Sometimes these incentives can go too far or coercive. 
+Roberts said this is basically a gun to the head. 
+Dole it was 5% of highway funds only. But states can say no to drinking age.
+Can states as a practical matter say no to the medicaid funds. No, they would lose too much money and they have to say yes.
+Fed can threaten to cut off funds and states have to capitulate. Was said this was going too far.
+Who has broadest and narrowest conceptions of power
+Ginsburg has a very broad view of federal power. One end of spectrum. She dissented in Lopez, Morrison. Majority in Gonzalez.
+Who has narrowest view of federal power- Clarence Thomas, Thomas concurrence in Lopez. Narrowest view of the commerce clause of any justice.
+Spectrum Ginsburg at one and Thomas at the other.
+Whether there’s any real limits or not.
+U.S. v Phomma case. Not precedential. Not binding.
+Kevin Phomma civil disorder, 18 U.S.C. §231. Impede law or fire officer.
+Seems pretty broad. Delays can be interpreted broadly to violate this clause. 
+Is this broad statute constitutional?
+326
+Here, I focus on the third category, activities that substantially affect
+interstate commerce.
+Can congress criminalize obstruction of delivery vehicle and delaying delivery?
+Yes, there’s the jurisdictional hook, which we get from Lopez. They also cite Dorsey. Pg. 295-9th circuit decision. 
+Dorsey- once congress added hook to gun-free school zone. Add commerce clause provision, and people will be prosecuted.
+As the government acknowledges, the statutory jurisdictional element must be
+substantive and not included just to ward off Commerce Clause challenges.
+Clinton’s amendment made to ward off commerce clause challenges. Prosecute people with guns near school as a federal crime.
+After Dorsey, Lopez was a big nothing, and easy to get around.
+Not economic crime, pre-jurisdictional hook workaround than exceeded commerce clause.
+Aggregate under Wickard.
+U.S. v Protho 2022- Federal Prosecution. Commerce clause argument made by Protho. Prosecution failed to offer evidence of a nexus between his action and interstate commerce.
+Category one here from Lopez-protect the instrumentatlities of interstate commerce.
+Federal kidnapping act. Used automobiles as a class.
+Automobile was used in the commission of the crime. 
+Congress can criminalize kidnapping.
+Is automobile an instrumentality as a class-Congress says yes.
+motor vehicles are
+instrumentalities of interstate commerce”); United States v. Cobb, 144 F.3d 319, 322 (4th Cir. 1998) (holding that
+“[c]ars, like trains and aircraft” are instrumentalities of interstate commerce because they are “inherently mobile and
+indispensable to the interstate movement of persons and goods”); United States v. McHenry, 97 F.3d 125, 126-27
+(6th Cir. 1996) (holding that cars are instrumentalities of interstate commerce); United States v. Robinson, 62 F.3d
+234, 236-37 (8th Cir. 1995) (holding that motor vehicles are “item[s] in interstate commerce”); United States v.
+Oliver, 60 F.3d 547, 550 (9th Cir. 1995) (“[C]ars are themselves instrumentalities of commerce, which Congress
+may protect.”); cf. United States v. Morgan, 748 F.3d 1024, 1034 (10th Cir. 2014) (holding that cellphones, the
+internet, and GPS devices are instrumentalities of interstate commerce for purposes of the Federal Kidnapping Act.
+U.S. v. Morgan-internet is an instrumentality of interstate commerce. 
+If the seventh circuit and the tenth circuit in Morgan are correct, Congress can likely regulate all crime, even crime that does not involve a gun that once moved in interstate commerce?
+Motor vehicles broader than automobiles.
+Add requirement that gun moved or automobile moved in interstate commerce. 
+Sounds like no limit on what congress can do.
+U.S. v. Chavvaria(2025)- Chavarria and Romero kidnapped and brutally murdered a woman in New Mexico. Gave us copy of indictment.
+What’s constitutional problem with this indictment. 
+Some circuit courts say motor vehicles as a class are instrumentalities of interstate commerce. Very broad category. Could be cars, scooters. 
+Some circuit courts don’t accept this.
+But the Supreme Court has not defined or delineated
+the term “instrumentalities of commerce.” Id.
+In our circuit, “[t]he ‘instrumentalities’ are the means of interstate commerce, such as ships and railroads, and the
+‘persons or things in interstate commerce’ are the persons or things transported by the instrumentalities among the
+11 Perhaps under the current expansive understanding of the Category 3 authority, Congress could regulate kidnapping as an
+activity which, in the aggregate, influences interstate commerce. See Wickard, 317 U.S. at 111. But the federal kidnapping statute
+contains no reference to that authority, and the government has not made such an argument here.
+335
+states.
+The question we must answer is whether “motor vehicles” are always presumed to be instrumentalities of interstate
+commerce. We hold they are not
+Once governments jump through jurisdictional hoops not much they can’t regulate.
+Commerce clause remains extraordinarily broad. Any restrictions can be abated by referring to a phone, internet, car-jurisdictional hook for Congress to reach it.
+Bonner case expresses concern lower courts given too broad construction of commerce clause authority. 
+Brutus on 342-
+Anti-federalist concern was powers of congress in article section 8 construed so broadly overwhelm and subsume states and absorbed in federal government. 
+Necessary and Proper Clause- to make all laws which shall be necessary and proper for carrying into Execution the foregoing Powers, and all other Powers vested by this Constitution in the government of the US, or in any department or office thereof.
+Brutus v. Madison-Brutus is quite worried on 342, about how powers of congress is so broad, specifically in necessary and proper clause, Madison offers his response in federalist 44- 
+The Federalist No. 44
+[James Madison]
+January 25, 1788
+. . .
+The sixth and last class consists of the several powers and provisions by which efficacy is given to all the rest.
+1. “Of these the first is the power to make all laws which shall be necessary and proper for carrying into execution
+the foregoing powers, and all other powers vested by this constitution in the government of the United States.”
+Few parts of the constitution have been assailed with more intemperance than this; yet on a fair investigation of it, as
+has been elsewhere shewn, no part can appear more completely invulnerable.
+How explciit do you need to be in listing powers you’re going to grant fed, and how much can you leave to implication. Not really great solution to this problem.
+One approach copy articles of confederation-
+There are four other possible methods which the convention might have taken on this subject. [1] They might have
+copied the second article of the existing confederation which would have prohibited the exercise of any power not
+expressly delegated; [2] they might have attempted a positive enumeration of the powers comprehended under the
+general terms “necessary and proper”; [3] they might have attempted a negative enumeration of them, by specifying
+the powers excepted from the general definition: [4] They might have been altogether silent on the subject; leaving
+these necessary and proper powers, to construction and inference
+Sticking with confederation approach and having a weak central government was not a popular alternative. 
+Articles of Confederation, Article II-Each state retains its sovereignty, freedom and independence, and every Power, Jurisdiction
+U.S. Constitution, tenth amendment- The powers not delegated to the U.S&gt; bby the Constitution, nor prohibited by it to the states.
+Expressly not mentioned here. Was dropped by oversight in the tenth amendment. 
+Best evidence this was not a draft oversight, twice there’s a proposal to enter expressly into the tenth amendment, and twice it’s voted down.
+Mr. MADISON objected to this amendment, because it was impossible to confine a Government to the exercise of
+express powers; there must necessarily be admitted powers by implication, unless the Constitution descended to
+recount every minutiae. He remembered the word “expressly,” had been moved in the convention of Virginia, by the
+opponents to the ratification, and, after full and fair discussion, was given up by them, and the system allowed to
+retain its present form
+Congress should charter a national bank-Madison argued Congress lacks the power to do this.
+Reviewing the Constitution with an eye to these positions, it was not possible to discover in it the power to
+incorporate a Bank. The only clauses under which such a power could be pretended, are either:
+1. The power to lay and collect taxes to pay the debts, and provide for the common defence and general welfare:
+or,
+2. The power to borrow money on the credit of the United States: or,
+3. The power to pass all laws necessary and proper to carry into execution those powers.
+Article I section 8 is constructed broad powers are listed, and subsidiaries are listed. 
+Power to declare war. Wouldn’t it follow that you raise an army. But it does say this in article I section 8. It’s not just implied. Don’t want to take implied powers too far. A1S8 counsels against that.
+Bank might be convenient. 
+Representative Fisher Ames-leading federalist from Massachusetts. Ames on 352 says several things that are quite interesting.
+Debate in congress whether to charter the bank. Framed in constitutional terms. Madison is leading opponent. 
+Ames said madison was at convention. 
+Fisher Ames just because madison said doesn’’t make it correct answer.
+If Congress may not make laws conformably to the powers plainly implied, though not expressed in the frame of
+Government, it is rather late in the day to adopt it as a principle of conduct
+Their rules of interpretation by contemporaneous testimony, the debates of Conventions, and the doctrine of
+substantive and auxiliary powers, will be found as obscure, and of course as formidable as that which they condemn;
+they only set up one construction against another
+Frames it similarly to Marshall in McCullough v. Maryland.
+Congress may do what is necessary to the end for which the Constitution was adopted, provided it is not
+repugnant to the natural rights of man, or to those which they have expressly reserved to themselves, or to the
+powers which are assigned to the States. This rule of interpretation seems to be safe, and not a very uncertain one
+independently of the Constitution itself. By that instrument certain powers are specially delegated, together with all
+powers necessary or proper to carry them into execution. That construction may be maintained to be a safe one
+which promotes the good of the society, and the ends for which the Government was adopted, without impairing the
+rights of any man, or the powers of any State.
+Federal government can do it as long as not express violation.
+Fisher Ames says in private. 
+This was a dull piece of business, and very
+little to the purpose, as no man would pretend to give Congress the power, against a fair construction of the
+Constitution
+Many of the minority laughed at the objection deduced from the Constitution
+According to Ames what is this really about-capital is in philly, where bank is.
+Supposed to move capital between virginia and maryland.
+People argued philly will be center of commerce if bank is.
+It’s really about where the capital is going to be located and not really about the constitution.
+Madison might be a little disingenuous with his arguments according to Ames. 
+Secretary of State- Jefferson. Washington, Madison all from Virginia, all want capital in Washington, and moved out of Philly.
+1791 constitutional argument-Ames is saying that’s not what you’re really concerned about. 
+1791--&gt;1816
+Rep. Madison arguing against the bank. Then President Madison argues for the bank bill being signed which he signed.
+Arguing to deal with economic problems and currency and we made need to create a second bank.
+First bank expires, and goes away for short period of time.
+President James Madison thinks we need a bank,.
+McCullouch v Maryland(1819)- national bank set up. Maryland is taxing the bank of the U.S.
+Whether congress can incorporate a bank to begin with.
+Are historical practices relevant to answering this question?
+Interpretive approaches- looking at historical practices.
+What does Marshall think of interpreting through historical practices. This is not the first bank of the U.S. this is number 2. Helps determine if it’s constitutional.
+After congress sent over bill to president. President seemed concern on whether should sign the bank bill.
+Washington says hamilton is persuasive and signs the bank bill.
+Bank is constitutional. For marshall this counts for something.
+Marshall says historical practices are important to determining whether chartering a bank is constitutional.
+Why did the attorney for Maryland argue that the states created the federal government rather than the people?
+n discussing this question, the counsel for the State of Maryland have deemed it of some importance, in the
+construction of the constitution, to consider that instrument not as emanating from the people, but as the act of
+sovereign and independent States. The powers of the general government, it has been said, are delegated by the
+States, who alone are truly sovereign; and must be exercised in subordination to the States, who alone possess
+supreme dominion.
+Marshall rejects this argument.
+Nature of the union one in which the people or the states created the federal government. 
+Maryland wants to tax the bank.
+States created the federal government and they’re supreme.
+Carries with it construe power of fed government narrowly compared to the states.
+Marshall rejects this, says people created federal government. 
+Don’t have to construe fed government subservient to the states—Marshall.
+Don’t have to construe power strictly.
+his government is acknowledged by all to be one of enumerated powers. The principle, that it can exercise
+only the powers granted to it, would seem too apparent to have required to be enforced by all those arguments which
+it enlightened friends, while it was depending before the people, found it necessary to urge. That principle is now
+universally admitted. But the question respecting the extent of the powers actually granted, is perpetually arising,
+and will probably continue to arise, as long as our system shall exist.
+Where is the power to incorporate a bank? Article I section 8. Necessary and proper clause.
+What does it mean for something to be necessary and the necessary proper clause. The word convenient shows up a couple times.
+McCullough v. Maryland- convenience is part of what counts as necessary for enumerated powers. 
+Marshall has more to say about what necessary means. Doesn’t mean it’s absolutely needed. 
+Paragraph 27- s it true, that this is the sense in which the word “necessary” is always used? Does it always import an absolute
+physical necessity, so strong, that one an absolute physical necessity, so strong, that one thing, to which another may
+be termed necessary, cannot exist without that other? We think it does not.
+It’s about convenient and useful.
+We admit, as all must admit, that the powers of the government are limited, and that its limits are not to be
+transcended. But we think the sound construction of the constitution must allow to the national legislature that
+discretion, with respect to the means by which the powers it confers are to be carried into execution, which will
+enable that body to perform the high duties assigned to it, in the manner most beneficial to the people. Let the end
+be legitimate, let it be within the scope of the constitution, and all means which are appropriate, which are plainly
+adapted to that end, which are not prohibited, but consist with the letter and spirit of the constitution, are
+constitutional. Is a lot like what Ames said.
+What’s necessary- textual argument. If ratifiers wanted necessary to be severe restriction on congress it could’ve be worded differently.
+Paragraph 38 is the test- We admit, as all must admit, that the powers of the government are limited, and that its limits are not to be
+transcended. But we think the sound construction of the constitution must allow to the national legislature that
+discretion, with respect to the means by which the powers it confers are to be carried into execution, which will
+enable that body to perform the high duties assigned to it, in the manner most beneficial to the people. Let the end
+be legitimate, let it be within the scope of the constitution, and all means which are appropriate, which are plainly
+adapted to that end, which are not prohibited, but consist with the letter and spirit of the constitution, are
+constitutional.- this is the test.
+Grant of power broadly construed.
+10th amendment a problem?
+Dropping the word expressly- Marshall says the tenth amendment is not a problem here for this word.
+Court is ultimately going to conclude act to incorporate the bank is constitutional.
+Whether Maryland can tax the bank?
+Taxation what states can and can’t tax.
+State can’t tax the bank-Marshall.
+That the power to tax involves the power to destroy; that the power to destroy may defeat and render useless the
+power to create; that there is a plain repugnance, in conferring on one government a power to control the
+constitutional measures of another, which other, with respect to those very measures, is declared to be supreme over
+that which exerts the control, are propositions not to be denied. But all inconsistencies are to be reconciled by the
+magic of the word CONFIDENCE. Taxation, it is said, does not necessarily and unavoidably destroy. To carry it to
+the excess of destruction would be an abuse, to presume which, would banish that confidence which is essential to
+all government.
+What is the big picture consequence of McCulloch? Big takeaway, construe federal power broadly. Hamiltonian view of the constitution. Broad view of the necessary and proper clause. Congress can do what’s convenient for its unenumerated clause as long as it doesn’t violate the constitution.
+The dormant commerce clause- What was hamilton’s general view of domestic trade policy within the United States?
+Federalist #11- Hamilton trying to achieve free trade within the U.S. trying to avoid trade wars among the states.
+Madison said commerce clause didn’t promote that much controversy. Give congress more  power over commerce.
+Dormant commerce clause- court gives it an effect in situations where congress has been silent. Congress power lies dormant. What happens when congress has not acted. Court is going to say that is possible for states to violate commerce clause even though congress hasn’t said anything. Unusual for Article 1 Section 8 powers.
+1986 case-Brown-Forman Distillers Corp. v. New York State—two tiered approach.
+State regulations of commerce-dormant commerce clause.
+Commerce clause itself.
+This Court has adopted what amounts to a two-tiered approach to analyzing state economic regulation under the
+Commerce Clause. When a state statute directly regulates or discriminates against interstate commerce, or when its
+effect is to favor in-state economic interests over out-of-state interests, we have generally struck down the statute
+without further inquiry. See, e. g., Philadelphia v. New Jersey, 437 U.S. 617 (1978); Shafer v. Farmers Grain Co.,
+268 U.S. 189 (1925); Edgar v. MITE Corp., 457 U.S. 624, 640-643 (1982) (plurality opinion). When, however, a
+statute has only indirect effects on interstate commerce and regulates evenhandedly, we have examined whether the
+State’s interest is legitimate and whether the burden on interstate commerce clearly exceeds the local benefits. Pike
+v. Bruce Church, Inc., 397 U.S. 137, 142 (1970). We have also recognized that there is no clear line separating the
+category of state regulation that is virtually per se invalid under the Commerce Clause, and the category subject to
+the Pike v. Bruce Church balancing approach. In either situation the critical consideration is the overall effect of the
+statute on both local and interstate activity. See Raymond Motor Transportation, Inc. v. Rice, 434 U.S. 429, 440
+Pike v. Bruce Church
+Cost-benefit analysis. Pike doesn’t have anything to determine this evenhandedness test.
+National Pork Producers Council v. Ross(2023)-read with handout he’ll put on the course site.
+Madison Milk trade case-Pasteruize within 5 miles, get milk within 25 miles.
+Say it’s a public health measure-police power. Illinois milk processor wants to sell in Madison. So illinois sues city. Said city has violated—not federal legislation, congress has been silent on this (dormant commerce clause). The unexercised power of congress has violated.
+If congress has exercised the power, then states can discriminate interstate commerce. City’s can then do it.
+But here congress has been silent.
+Challenge is whether Madison has violated article 1 section 8.
+States can pass local health legislation has implications on interstate commerce.
+What does court say about this? Hamilton said federalist #11
+It is immaterial that Wisconsin milk from outside the Madison area is subjected to the same proscription as that moving in
+interstate commerce 
+Madison plainly discriminates against interstate commerce.4 This it
+cannot do, even in the exercise of its unquestioned power to protect the health and safety of its people, if reasonable
+nondiscriminatory alternatives, adequate to conserve legitimate local interests, are available.
+What’s the reason for the discrimination? But if there’s non-discriminatory alternative..
+Pike v. Bruce Church(1970)- Pike balancing, Arizona has this order to producers of cantaloupe about how they have to be crated up to out state destination.
+Growing cantaloupes in Arizona. But wants to send it to location in CA for packaging. They already have a facility in CA. Don’t want to build one in AZ.
+What’s AZ motivation? Stamping Arizona on packaging.
+Where the statute regulates even-handedly to
+effectuate a legitimate local public interest, and its effects on interstate commerce are only incidental, it will be
+upheld unless the burden imposed on such commerce is clearly excessive in relation to the putative local benefits.
+Huron Cement Co. v. Detroit, 362 U.S. 440, 443. If a legitimate local purpose is found, then the question becomes
+one of degree. And the extent of the burden that will be tolerated will of course depend on the nature of the local
+interest involved, and on whether it could be promoted as well with a lesser impact on interstate activities.
+Occasionally the Court has candidly undertaken a balancing approach in resolving these issues.
+Outright discrimination apply strict test, non-discriminatory means
+Even-handed means-cost and benefit.
+Reeves, Inc. V. Stake-Exception #1, can engage in discrimination if congress says you can do it.
+Cement plant in South Dakota- selling to out of state buyers of cement when they had a surplus. 
+Supply customers of SD first. It’s allowed because they were acting market participant instead of a market regulator. As long as you’re a participant.
+In-state tuition is analagous to this.
+Hoarding is where the limit of a natural resource—could be different outcome.
+Exception 1-congress blesses it, exception #2- party acts as a market participant.

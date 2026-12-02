@@ -1,0 +1,243 @@
+Week 1 - Class | Topic | Key points from class
+Week 1 - Class | Where to find it | • Your class notes from the opening weeks (history, ratification, judicial review, early justiciability) are in the Class Notes Comprehensive tab.
+• Send any separate notes for this week and they will be added here.
+Week 2 - Class | Topic | Key points from class
+Week 2 - Class | Where to find it | • Your class notes from the opening weeks (history, ratification, judicial review, early justiciability) are in the Class Notes Comprehensive tab.
+• Send any separate notes for this week and they will be added here.
+Week 3 - Class | Topic | Key points from class
+Week 3 - Class | Where to find it | • Your class notes from the opening weeks (history, ratification, judicial review, early justiciability) are in the Class Notes Comprehensive tab.
+• Send any separate notes for this week and they will be added here.
+Week 4 - Class | Topic | Key points from class
+Week 4 - Class | Standing framework — Lujan | • Standing (the right to bring a case to court) starts with Lujan, the 'center of the standing solar system.'
+• Injury in fact (a real harm) must be concrete AND particularized, and actual OR imminent.
+• Plus traceability (harm linked to the defendant) and redressability (a court can fix it).
+• Earlier cases were not overruled; use cases around Lujan to sharpen each element.
+Week 4 - Class | TransUnion — what it adds | • TransUnion does not replace Lujan; it sharpens the CONCRETENESS part of injury in fact.
+• Facts: TransUnion alerted businesses when a consumer's name matched a name on a government OFAC list.
+• Plaintiffs sued under the Fair Credit Reporting Act (accuracy procedures, file disclosure, summary of rights).
+• Congress creating statutory duties does not end the Article III question.
+Week 4 - Class | TransUnion — damages vs. injunctions | • For individualized damages (money for each person), every class member (person in a group lawsuit) who gets money must have Article III standing.
+• One injured class representative does not give standing to everyone paid.
+• An injunction (court order to do or stop something) is not individualized the same way.
+• Identify the relief actually requested before applying the rule.
+Week 4 - Class | Concreteness vs. particularization | • They are separate requirements; a plaintiff must show both.
+• Particularization: does the injury affect this plaintiff personally?
+• Concreteness: is there real harm the law recognizes?
+• Without a separate concreteness test, Congress could let huge groups of unharmed people sue whenever federal law is broken.
+Week 4 - Class | Kinds of concrete harm | • Physical harm (like battery, a classic tort or civil wrong) is concrete.
+• Monetary harm is concrete.
+• Intangible harms (harms you cannot touch) can be concrete if closely related to a harm traditionally accepted as a basis for a lawsuit.
+Week 4 - Class | Traditional and constitutional analogues (Spokeo) | • Spokeo supplies the 'close relationship' test that TransUnion applies.
+• Traditional intangible harms: reputational harm, disclosure of private information, intrusion upon seclusion (invading private affairs).
+• Constitutional harms count too, like abridging free speech or infringing free exercise.
+• Find the closest historical common-law (judge-made law) comparison; an exact historical copy is not required.
+Week 4 - Class | Privacy statutes — modern problem | • Legislatures increasingly regulate personal data held by companies.
+• Some modern privacy interests may lack a long-standing common-law analogue.
+• A statute protecting information does not automatically satisfy Article III concreteness.
+Week 4 - Class | Congress's power to create injuries | • Under Lujan, statutes can create legal rights whose invasion gives standing.
+• Congress can raise real-world (de facto) injuries, once not enough, into legally recognized ones.
+• Congress can give a definable group rights and let those actually affected sue.
+• Avoid saying 'Congress cannot create injuries'; the limit is narrower.
+Week 4 - Class | Limit — generalized grievances | • Congress cannot let just anyone sue because the government failed to follow a statute.
+• A generalized grievance (a complaint shared by everyone) cannot be turned into standing.
+• A statute allowing suit does not equal an automatic Article III injury.
+Week 4 - Class | Exam sequence for statutory standing | • Identify the statutory violation.
+• Identify the plaintiff's claimed injury.
+• Ask separately whether that injury is concrete; for intangible harm, find a close traditional analogue.
+• Still satisfy the other Lujan elements.
+• Trap: a federal statutory violation is not the same as Article III standing.
+Week 5 - Class | Topic | Key points from class
+Week 5 - Class | Lujan — immediacy | • Standing (the right to sue) requires the threatened injury to meet the timing/immediacy requirement.
+• Lujan footnotes 2 and 7 and the discussion of Lyons are study references for immediacy and redressability (a court can fix it).
+• They are not a new test.
+Week 5 - Class | Political question doctrine | • The last justiciability doctrine (rules on which cases courts can decide).
+• Some questions are left to the political branches and are not reviewable by courts.
+• Marbury background: a President's free discretion is not reviewed, but once a legal right/duty exists, the question changes.
+• Keep it separate from standing, ripeness, and mootness.
+Week 5 - Class | Baker v. Carr | • The modern statement of the political-question doctrine.
+• Gives six independent formulations (tests), not a balancing test (weighing factors).
+• Be ready to address all six, even if a case focuses on one or two.
+Week 5 - Class | Goldwater v. Carter — facts and result | • Carter ended the mutual-defense treaty with Taiwan without Senate approval.
+• The Constitution covers making treaties but not ending them.
+• The D.C. Circuit upheld Carter on the merits, but the Supreme Court vacated (canceled) that and ordered dismissal.
+• No single majority reason; do not say 'Goldwater held X.'
+Week 5 - Class | Goldwater — the separate opinions | • Powell: not a political question but unripe (not ready) because there was no deadlock between Congress and the President yet.
+• Rehnquist: political question; no manageable standard for ending treaties, and foreign affairs calls for restraint.
+• Powell's reply: courts can decide where treaty power lies; foreign affairs alone does not make a dispute nonjusticiable.
+• Brennan: reach the merits; relied on the President's recognition power.
+Week 5 - Class | Goldwater — unresolved point | • No clear controlling rule on whether a President may end every treaty alone.
+• Exam trap: do not say Goldwater clearly holds the President always may, or may not, end treaties alone.
+Week 5 - Class | Nixon v. United States — Baker factors 1 and 2 | • Senate Rule XI let a committee gather evidence; Nixon argued the full Senate had to hear it.
+• Factor 1: the Constitution gives the Senate the 'sole' power to try impeachments (textual commitment to another branch).
+• Factor 2: 'try' gives no manageable judicial standard; the Constitution separately lists oath, two-thirds vote, and Chief Justice rules.
+Week 5 - Class | Nixon — structure and exam use | • Impeachment is a legislative check on judges; court review would raise separation-of-powers (dividing power among branches) and finality concerns.
+• Counter-concern: extreme Senate misconduct could cause a crisis, which is why separate opinions matter.
+• All Justices agreed Nixon lost but differed on reasoning.
+• Address all six Baker formulations, then explain which drive the case.
+Week 5 - Class | Sovereign immunity roots — Federalist 81 and Chisholm | • Federalist 81: a sovereign usually cannot be sued by an individual without consent unless immunity was given up in the constitutional plan.
+• Chisholm v. Georgia allowed a South Carolina citizen to sue Georgia.
+• The Eleventh Amendment responded to Chisholm, barring suits against States by citizens of another State or foreign citizens.
+Week 5 - Class | Hans v. Louisiana | • A Louisiana citizen sued Louisiana in federal court; the Eleventh Amendment's text did not cover that.
+• Still barred: state sovereign immunity (protection from suit without consent) reaches beyond the Amendment's text.
+• 'Eleventh Amendment immunity' is shorthand for a broader background principle.
+• Trap: do not stop at 'the text does not cover this plaintiff.'
+Week 5 - Class | Exception — consent | • A State can waive (give up) immunity, but the waiver must be clear.
+• No constructive waiver (giving up immunity just from conduct).
+• Edelman: joining a voluntary federal program is not consent.
+• Analyze consent separately from Ex parte Young.
+Week 5 - Class | Ex parte Young | • Sue the state officer responsible for enforcement, not the State itself.
+• Allows prospective injunctive relief (a court order about future conduct) against an ongoing federal-law violation.
+• An officer enforcing an unconstitutional law cannot use the State's sovereign status as a shield.
+• Formula: proper officer + ongoing violation + prospective injunction.
+Week 5 - Class | Edelman v. Jordan — prospective vs. retroactive | • Plaintiffs sought benefit payments that should have been made in the past.
+• Ex parte Young does not allow retroactive money relief (money for the past) from the state treasury.
+• Calling the remedy equitable (fairness-based) does not change what it really does.
+• Future compliance is allowed; payment for past failure is barred.
+Week 5 - Class | Abrogation — Article I vs. Fourteenth Amendment | • Abrogation means Congress canceling immunity.
+• Ordinary Article I, §8 power cannot subject non-consenting States to private damages suits.
+• Clear congressional intent is not enough; Congress also needs a power able to overcome immunity.
+• Valid Fourteenth Amendment power is a separate route that can abrogate.
+Week 5 - Class | Alden v. Maine | • Maine employees' FLSA suit failed in federal court; they refiled in Maine state court.
+• Under ordinary Article I, Congress cannot subject non-consenting States to private damages suits in their own courts.
+• Sovereign immunity is structural, not just a federal-court jurisdiction (power to hear cases) rule; Chisholm was treated as a mistake.
+• Concerns: State dignity, state treasuries, and political accountability.
+Week 5 - Class | Sovereign immunity — attack outline | • 1. Does immunity exist?
+• 2. Did the State clearly waive it?
+• 3. Did Congress validly abrogate it (Fourteenth Amendment, not ordinary Article I)?
+• 4. Is the suit really against an officer for prospective relief under Ex parte Young?
+• Do not mix up intent to abrogate with power to abrogate.
+Week 6 - Class | Topic | Key points from class
+Week 6 - Class | No class notes on file yet | • Your outline has no class notes labeled Week 6.
+• Send them and they will be added here.
+Week 7 - Class | Topic | Key points from class
+Week 7 - Class | Chisholm, the Eleventh Amendment, and Hans | • The Eleventh Amendment responded to and rejected Chisholm v. Georgia (a citizen of one State suing another State).
+• Hans v. Louisiana: a citizen suing his own State on a federal question was still barred.
+• The Amendment restored the original understanding of state sovereign immunity (protection from suit without consent); States did not give it up by joining the Union.
+• Unless an exception applies, you cannot sue a State.
+Week 7 - Class | Consent, no constructive waiver, and the federal government as plaintiff | • A State may agree to be sued, but waiver (giving up immunity) must be clear.
+• Joining a federal program is not a constructive waiver (waiver by implication).
+• Under the plan of the Convention, immunity is waived when the federal government sues a State.
+• No class case showed a scheme using federal suits to collect for private parties.
+Week 7 - Class | Ex parte Young, Edelman, and Stewart | • Ex parte Young: sue the state official in charge for an injunction (court order to stop) against an ongoing federal-law violation.
+• Forward-looking relief only; Edelman v. Jordan bars recovering money for past violations.
+• Virginia Office for Protection & Advocacy v. Stewart: a state entity could sue another state official under Ex parte Young.
+• Virginia kept control over the office and could limit its ability to sue.
+Week 7 - Class | Alden v. Maine | • Congress cannot get around sovereign immunity by authorizing suits in state court.
+• Immunity applies in both state and federal court.
+Week 7 - Class | Article I abrogation — Seminole, Allen, Florida Prepaid | • Abrogate means cancel by law.
+• Seminole Tribe general rule: Article I cannot justify haling (forcing) a State into federal court.
+• Allen v. Cooper: no valid basis to expose a State to copyright suits under Article I.
+• Florida Prepaid: same result for patents; the same Article I, §8 clause covers both.
+• Congress must point to an enumerated (listed) power.
+Week 7 - Class | Structural waiver — plan of the Convention and Katz | • Immunity stays unless States gave it up when they ratified the Constitution (structural waiver).
+• Focus on what was surrendered at ratification, not just whether Congress used an Article I power.
+• Central Virginia Community College v. Katz: bankruptcy is an exception ('bankruptcy exceptionalism').
+Week 7 - Class | Torres and PennEast — beyond bankruptcy | • Torres v. Texas Department of Public Safety: a veteran could sue his State because immunity yields to Congress's war powers under the plan of the Convention.
+• PennEast (eminent domain, the power to take property for public use): test asks if the federal power is 'complete in itself' and if States agreed to it in its entirety at the Convention.
+• Structural waiver is no longer bankruptcy-only.
+Week 7 - Class | Fourteenth Amendment category (and Lochner) | • The 1868 Fourteenth Amendment changed the state-federal relationship and is its own category.
+• It is separate from the original framework governing Article I and structural waiver.
+• Lochner-era due process is mainly a Con Law II topic; the professor said not to worry about it here.
+Week 7 - Class | Federal vs. state power | • Tenth Amendment: enumerated powers go to the federal government; the rest go to the States.
+• Federal powers are few and defined; state powers are many and indefinite.
+• States have police power (general power to legislate for the public good); the federal government has none.
+• Article I, §8 lists Congress's powers, including taxing/spending for the general welfare and regulating commerce.
+Week 7 - Class | Commerce Clause — purpose and timeline | • Meant to avoid trade wars and protectionism (States favoring their own businesses) by giving national power over interstate commerce.
+• Key points: Gibbons, the Lochner era, the 1937 'switch in time,' Wickard, Lopez (1995), Morrison.
+• 1937 was the turning point toward broad commerce power.
+• From 1937 to 1995, no Act of Congress was struck down as exceeding the Commerce Clause; Lopez renewed limits.
+Week 7 - Class | Gibbons v. Ogden | • Commerce is broader than buying and selling; it is commercial intercourse (business dealings) and includes navigation.
+• Navigable waters inside one State can be channels of interstate commerce.
+• Commerce wholly inside one State that does not affect other States is outside the power, but in-state conduct affecting other States may be reached.
+• Supremacy Clause: valid federal law beats conflicting state law.
+Week 7 - Class | Hammer v. Dagenhart and United States v. Darby | • Hammer: manufacturing was local, so Congress could not regulate child labor under the narrow approach.
+• Darby overturned Hammer as part of the post-1937 shift.
+• Intrastate (inside one State) vs. interstate commerce runs through Gibbons, Schechter, Wickard, and Perez.
+Week 7 - Class | A.L.A. Schechter Poultry Corp. v. United States | • Poultry sales after the interstate flow ended were treated as local.
+• Extraordinary conditions do not create or enlarge constitutional power.
+• Direct effects on interstate commerce could be regulated; indirect effects could not.
+• Railroads contrasted: local operations directly affect interstate shipments on the same rails.
+Week 7 - Class | United States v. Butler — taxing and spending | • Madison's narrow view vs. Hamilton's broad view of spending; Hamilton's view won.
+• Congress may spend for the general welfare, not only to carry out another enumerated power.
+• Dole was named as another case on the issue.
+Week 7 - Class | Wickard v. Filburn | • The 'BIG case': Filburn grew wheat over his limit for home use.
+• Local activity, commercial or not, may be regulated if it has a substantial economic effect on interstate commerce.
+• Aggregation: one person's tiny effect is added together with others similarly situated.
+• Replaces Schechter's direct/indirect test.
+• Class note: 'Under Wickard v. Filburn no limit to commerce clause authority.'
+Week 7 - Class | Perez v. United States | • Loan sharking: Congress may regulate a class (group) of activities that affects interstate commerce, even if conduct is local.
+• Three categories: (1) channels of commerce; (2) instrumentalities (tools/means) of commerce and persons or things in it; (3) activities affecting commerce.
+• Perez was category 3.
+• Detailed congressional findings are not required.
+Week 8 - Class | Topic | Key points from class
+Week 8 - Class | No class notes on file yet | • Your outline has no class notes labeled Week 8.
+• Send them and they will be added here.
+Week 9 - Class | Topic | Key points from class
+Week 9 - Class | What the dormant Commerce Clause is | • The Commerce Clause (Article I, §8) has a 'negative implication': it limits States even when Congress has not acted.
+• That unused power is 'dormant' (asleep).
+• Courts strike down state or local laws that conflict with no act of Congress, which is somewhat controversial.
+• The idea appeared in Gibbons v. Ogden.
+Week 9 - Class | Two-tier approach (Brown-Forman) | • Tier 1: directly discriminatory laws are generally struck down, but not always (Maine v. Taylor passed).
+• Tier 2: evenhanded laws with indirect effects get Pike balancing: is the burden on commerce greater than the local benefit?
+• Which tier applies is not always clear.
+• Short version: direct means strict review; indirect means cost-benefit analysis.
+Week 9 - Class | Dean Milk Co. v. City of Madison | • Madison barred milk produced outside a set radius, shutting out an Illinois producer; held unconstitutional.
+• Health was not necessarily the real motive.
+• A reasonable alternative existed: Madison could inspect in Illinois at the producer's cost.
+• Outright protectionism (shielding locals from outside competition) is not allowed.
+Week 9 - Class | Pike balancing and why courts police commerce | • Pike v. Bruce Church: cost-benefit test, hard to apply in a principled way; sounds quantitative but is really judgment.
+• Congress cannot review every local ordinance, so courts strike down discriminatory or overly burdensome rules.
+• When Congress acts, it has full power; if it allows a State to act, the State may.
+• Two exceptions permit discrimination: 'unmistakably clear' congressional approval and the market participant exception.
+Week 9 - Class | Reeves, Inc. v. Stake — market participant | • South Dakota gave in-state buyers first chance at its cement; allowed because the State was a market participant (buyer or seller), not a regulator.
+• Its taxpayers bear the plant's costs, so they may get the benefits.
+• In-state tuition is another example.
+• White v. Massachusetts Council of Construction: Boston could require city-funded projects to use half Boston residents as a market participant.
+Week 9 - Class | South-Central Timber Development v. Wunnicke | • Alaska required in-state processing of timber sold from state land, through a contract provision.
+• Congressional approval must be express and 'unmistakably clear'; consistency with federal policy for federal land was not enough.
+• Plurality (lead opinion without a majority): restricting downstream (after-sale) transactions is regulation, not market participation.
+• As outright protectionism, it fell under 'virtual per se invalidity' and was struck down.
+Week 9 - Class | Maine v. Taylor — Lacey Act and Senate report | • Maine banned importing live baitfish; the Lacey Act made violating that state law a federal crime.
+• If the Maine law were unconstitutional, the federal charge would fail.
+• Maine relied on a Senate report encouraging state wildlife protection.
+• Not 'unmistakably clear' authorization; Members vote on statutes, not reports, so legislative history (committee reports, floor speeches) is risky to treat as binding.
+Week 9 - Class | Maine v. Taylor — passing the strict test | • Outright discrimination, but strike-down is only 'generally.'
+• The State must show (1) a legitimate local purpose and (2) no available non-discriminatory alternative.
+• Purpose: keeping parasites out of the local ecosystem (environmental, not protectionist); the Court deferred to trial-court findings.
+• No inspection or sampling procedure existed NOW, so the law survived.
+• Stevens dissented: Maine should carry a heavier burden.
+Week 9 - Class | Key years and the 14th Amendment | • 1868: 14th Amendment ratified; 1937: huge shift; 1995: Lopez (a debated return toward pre-1937 limits).
+• Originally the Bill of Rights restricted only the federal government.
+• The 14th Amendment's Due Process Clause applies the Bill of Rights to the States.
+• The notes say the vehicle for striking down these restrictions is a 14th Amendment argument, not the Commerce Clause.
+Week 9 - Class | West Lynn Creamery, Inc. v. Healy | • Massachusetts taxed all milk dealers, including out-of-state ones, and paid the money only to in-state dairy farmers.
+• No Pike balancing: treated like a tariff (tax on outside goods), violating the unitary national market.
+• Evenhanded taxes are fine and pure subsidies may be, but you cannot COMBINE a tax with a subsidy for in-state interests.
+• Why: the subsidy quiets in-state groups that would otherwise lobby against the tax.
+Week 9 - Class | Subsidies after West Lynn — Scalia and Camps Newfound | • Scalia: four ways States get the same result; a tax funding a segregated in-state subsidy works like a tariff.
+• He opposed going further to question a plain subsidy from general revenue.
+• Camps Newfound/Owatonna: property-tax exemption denied to a charity serving mostly out-of-state campers was struck down.
+• Subsidies remain undecided; Scalia dissented, saying real estate does not move in interstate commerce.
+Week 9 - Class | National Pork Producers Council v. Ross — setup | • California's Proposition 12 bars selling pork raised inhumanely; Congress has said nothing on the topic.
+• Producers claimed the integrated industry would bear expensive compliance nationwide.
+• They argued an 'extraterritoriality' principle (a State cannot restrict other States) or Pike balancing; no one argued the strict test.
+• All nine justices rejected treating extraterritorial effects as automatically invalid.
+Week 9 - Class | Pork — the opinions and what controls | • Gorsuch plurality: costs and pig-welfare benefits are incommensurable (cannot be measured on one scale), so judges cannot do Pike here; go to Congress.
+• Six justices think Pike balancing can still be done, carefully.
+• Part IV-C, the narrower ground: the complaint failed to plead facts 'plausibly' showing substantial harm to interstate commerce.
+• Kavanaugh and Gorsuch split on the 'big state' effect; precedential value is limited.
+Week 9 - Class | Section 5 power — City of Boerne v. Flores | • Section 5 lets Congress enforce Section 1 (including Due Process, which incorporates, or brings in, Bill of Rights protections) 'by appropriate legislation.'
+• Before 1868, Barron v. Baltimore: the Bill of Rights bound only the federal government.
+• RFRA tried to restore the Sherbert test after Smith.
+• Laws must be congruent and proportional (means fit the goal); with no evidence of state religious hostility, RFRA exceeded Congress's power. Congress cannot redefine constitutional rights.
+Week 9 - Class | Allen v. Cooper — Section 5 | • Congress could not make States liable for copyright infringement under Article I.
+• Under Section 5, it would need evidence of intentional state infringement, not occasional negligence, treated as property deprivation.
+• The remedy must be proportional to the problem; rare violations do not justify it.
+• Kagan: Congress lacked the evidence needed to strip sovereign immunity (protection from being sued).
+Week 9 - Class | Treaties and executive agreements | • Treaties need a two-thirds Senate vote.
+• Treaties act like statutes; when they conflict, the most recent controls.
+• Executive agreements (not mentioned in the Constitution) can be authorized by treaty or Congress, or made by the President alone.
+• After 1970s concerns, the President must submit executive agreements to Congress.
+Week 10 - Class | Topic | Key points from class
+Week 10 - Class | No class notes on file yet | • Your outline has no class notes labeled Week 10.
+• Send them and they will be added here.

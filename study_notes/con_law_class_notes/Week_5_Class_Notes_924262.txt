@@ -1,0 +1,263 @@
+Week 5 Class Notes 9/24/26
+11th Amendment tonight.
+Lujan case- center of standing universe. Lujan Chart.
+Two entries on the chart
+Immediacy-Lujan is relevant. Specifically, how footnote #2 it discusses the Lyons case for an injury to be certainly intended. IN addition, footnote #7, discussion of immediacy. 
+Redressability-Lujan footnote #7, and immediacy for footnote #7
+Justiciability-Political Questions doctrine(last of the doctrines)
+Justiciable-subject to resolute in the courts
+Political question doctrine-some are not subject to review, political in nature, discretionary to the people in political office.
+Marbury included in its discussion and argument that certain types will not be subject to judicial review.
+Discretion of President Adams of who he chose for judge of the piece, wouldn’t be subject to judicial review. Discretion ended when Marbury was entitled to his commission. Discretion has ended.
+Mid 1800s-first political question. Not one that we read.
+Baker v. Carr- modern formula question of political question doctrine. 6 independent tests for political questions.
+Goldwater v. Carter-main event case, president members of congress.
+The question of Taiwan’s status and whether President Carter has authority to do what he did. 
+Section 2 helps us make treaties,, but not get rid of them. LOOK THIS UP. I got distracted here. I don’t think it’s chapter 2.
+What did it mean for the mutual defense treaty-we wanted to abrogate this with Taiwan.
+Carter made this decision unilaterally, and without the help of senate and approval of congress. 
+How did Congress respond to the treaty? 
+Legislation passed for new framework for relations with Taiwan. New relationship with Taiwan. April 1979, before Goldwater decision, Taiwan Relations Act.
+#p.136-137
+Who won? 
+Went before DC circuit, court ruled it not present a non-justiciable question
+DC circuit reached a decision on the merits-was president carter acting lawfully when he terminated the treaty—
+#138-ACCORDING TO DC CIRCUIT- The constitutional issue we face, therefore, is solely and simply the one of whether the President in
+these precise circumstances is, on behalf of the United States, empowered to terminate the Treaty in accordance with
+its terms. It is our view that he is, and that the limitations which the District Court purported to place on his action in
+this regard have no foundation in the Constitution.
+Court says #140 Roman Numeral 2
+Recognition power
+Termination clause.
+the President’s authority as Chief Executive is at its zenith when the
+Senate has consented to a treaty that expressly provides for termination on one year’s notice, and the President’s
+action is the giving of notice of termination.
+Does reach conclusion in these circumstances Carter had the authority to do what he did. Then we go up to U.S. Supreme Court. The US Supreme Court-
+Carter’s action stands, but because the case is dismissed. Tough question to answer because there’s no majority opinion beyond saying case remanded.
+Then we have concurrence to one sentence order. Powell’s concurrence is written for him alone. Rehnquist’s concurrence is joined by four other justices.
+Marshall-concurs, but didn’t sign on to any one elses concurrence. No majority opinion to explain why cert was granted, and vacating lower court decision, and case dismissed. Why was it dismissed? Not so clear.
+Powell’s opinion comes first? 
+What rule would Powell give us? He doesn’t think it’s a political question. He says it’s not ripe. 1) fitness, 2) hardship.
+Why does Powell feel it’s not fit for review? He wants to wait until there’s an impasse with the other two branches, and the third branch needs to break a tie. Then the court can get involved, and that time has not yet arrived. 
+Congress has implicitly accepted what Carter has done. Until we get there we don’t need to get involved.
+It cannot be said that either the Senate or the House has
+rejected the President’s claim.
+What does Rehnquist say? He thinks it’s a political question. Part of the argument is constitution is silent on how we get rid of treaties, it’s a political standard(question).
+President-presents treaty for consideration, one of its provisions abrogates an old treaty.
+Senate-action to create treaty
+Treaties and statutes are on the same level. If joint resolution it’s equivalent to a bill.
+The one that controls is the more recent one.
+Rehnquist-lack of standards means we’ll have to use political standards.
+This is a foreign affairs and might be a reason the courts stay out. Court might be more hesitant to be involved. Two cases are cites-United States v. Curtis Wright. Youngstown Sheet &amp; Tube Co. v. Sawyer-basic framework of assessing claims of the presidential powers
+Dealing with presidents power relative to foreign affairs. Not formally overruled.
+Other cases disapprove of Curtiss’s sweeping declaration. President has very broad foreign affairs power. It’s critiqued quite a bit.
+Youngstown-says president had exceeded his authority. There are limits on presidential power, even touching upon foreign awares.
+Rehnquist deals with Youngstown- It involved private litigants. Because we’re dealing with disagreement political branches, and congress has means to assert his authority, difference between private citizens.
+Why does Powell think Rehnquist is wrong?
+No textual support that it’s the president’s power to abrogate the treaties. No test that confers on the president the power to do what Carter did.
+Situations under treaty clause-#144
+A simple hypothetical demonstrates the confusion that I find inherent in MR. JUSTICE REHNQUIST’S opinion
+concurring in the judgment. Assume that the President signed a mutual defense treaty with a foreign country and
+announced that it [*1000] would go into effect despite its rejection by the Senate. Under MR. JUSTICE
+REHNQUIST’S analysis that situation would present a political question even though Art. II, § 2, clearly would
+resolve the dispute. Although the answer to the hypothetical case seems self-evident because it demands textual
+rather than interstitial analysis, the nature of the legal issue presented is no different from the issue presented in the
+case before us. In both cases, the Court would interpret the Constitution to decide whether congressional approval is
+necessary to give a Presidential decision on the validity of a treaty the force of law. Such an inquiry demands no
+special competence or information beyond the reach of the Judiciary. 
+Executive agreement- constitutional rule—not even mentioned. President authority.
+Congress needs to be notified of these executive agreement.
+President submits it to senate and they said no, then it’s not a binding treaty-Rehnquist.
+Powell-mutual defense treaty
+Article 2-commander and chief-deploying military force—don’t need a treaty.
+Powell thinks this is not a political question- can find out where power lies to terminate a treaty, but he argues this case is not ripe.
+No clear controlling opinion on abrogation of treaties.
+Why according to Justice Brennan is the power of recognition relevant to the case? Did Justice Brenna think Goldwater should have won?
+Carter has won. Brennan is dissenting. Does that mean he thinks Goldwater should’ve won? Dissenting to an outcome vacating the lower court decision. He wants to confront the issue head on. Affirm court of appeals. 
+What does recognition mean-Article 2 section 3, President should receive ambassadors- relevance of that clause to this argument? He takes position that under recognition clause president carter has authority to recognize foreign governments.  Didn’t know until a decade ago of whether that was exclusive power or it was shared with congress.
+Supreme Court said it’s exclusive power-recognition clause power. 
+Don’t have clear answer how treaties are terminated in some situations.
+Not clear if president has unilateral authority to take us out of any treaty.
+Why would that be strange? 
+If treaties are supreme law of the land like statutes? He can’t do that with a statute. He can veto it, but overruled by a 2/3rd veto. So why can he do this with treaties?
+One possibility-ripeness, another possibility-ignore issue, and leave it to the political questions. 
+Nixon v. United States- federal judge, impeached and convicted. False statements in front of grand jury. In prison, but wants his paycheck. 
+House impeaches, and senate then convicts after trial.
+Challenge a particular rule with how to deal with impeachments. Rule 11. Upset with the senate when they tried the case. 
+Senate can fairly do instead of all senators preside over the trial, committee to gather the evidence, and deliver to whole senate and vote. Senate rules allow us to do that.
+Nixon says he’s entitled to hearing by whole senate.
+Court will say this is a political question, but why?
+Baker case gives us our starting point for the discussion. Gives us that lists of 6 tests. Court just discussed two. The first 2. Plurality opinion. Court only cites the first two on that list. P 148.
+We only get first two, what do we do with other ones-
+If factors-supposed to consider all of them.
+These seem like independent factors. Only first two seem to matter here. And it’s not multi-factor.
+Lower court judge or litigant compelled to talk about all six.
+All justices agree on one point-Judge Nixon loses. Convicted and removed from his position as an article 3 judge. All agree.
+Disagreement on how to think about this issue. Wonder how different facts might affect.
+Rehnquist- approach to first two Baker tests?
+Article 1 Section 8-congresses powers
+“Sole” power-gave congress exclusive power.
+On this textual argument-sole is to make clear that in article 1-power of congress, that the power to impeach is solely in the house, the senate stays out of the impeachment decision, and the house stays out of the conviction decision.
+Here we’re saying it’s the house alone on impeachment, senate on conviction.
+Rehnquist response- he doesn’t even bother. He thinks court doesn’t get involved.
+Court can review cases involving commerce clause invocation.
+Could be #2 of Bakers questions-political question cause court has no way to decide a case beyond resorting to political grounds.
+Courts says gerrymandering is non-justiciable. Don’t know where to draw the line.
+How do we decide what’s a constitutionally sufficient trial. No benchmark.
+#149
+The conclusion that the use of the word “try” in the first sentence of the Impeachment Trial Clause lacks sufficient
+precision to afford any judicially manageable standard of review of the Senate’s actions is fortified by the existence
+of the three very specific requirements that the Constitution does impose on the Senate when trying impeachments:
+The Members must be under oath, a two-thirds vote is required to convict, and the Chief Justice presides when the
+President is tried.
+Majority has more to say and maybe the more to say is more persuasive.
+Process exclusively for political branches, courts get involved if there’s criminal prosecution
+The parties do not offer evidence of a single word in the history of the Constitutional
+Convention or in contemporary commentary that even alludes to the possibility of judicial review in the context of
+the impeachment power.
+Argument on #151
+Second, judicial review would be inconsistent with the Framers’ insistence that our system be one of checks
+and [*235] balances. In our constitutional system, impeachment was designed to be the only check on the Judicial
+Branch by the Legislature.
+Whole concept of checks and balances- no specific branch of government would have power over another.
+Supreme Court justices can be impeached and convicted.
+Congress can impeach executive and judicial branch officials.
+Final say might be lodged in the legislature.
+What if the president is impeached and convicted by the senate? What if he files a lawsuit. Who’s president then?
+Rehnquist would say we just need finality especially if it’s just the president, but we have to know who president is.
+Finally, as applied to the special case of the President, the majority’s argument merely
+points out that, were the Senate to convict the President without any kind of a trial, a constitutional crisis might well result. It
+hardly follows that the Court ought to refrain from upholding the Constitution in all impeachment cases. Nor does it follow that,
+in cases of Presidential impeachment, the Justices ought to abandon their constitutional responsibilities because the Senate has
+precipitated a crisis.
+Senate trials are immune from judicial review. Lower courts would stay out of it as a political question.
+Fight is over hypothetical where senate has been incredibly irresponsible. 
+11th amendment-federalist #63-would states still be sovereign after the ratification of the Constitution. Pg. 160-161.
+What is it about senate’s composition-that’s relevant to this topic of state sovereignty. 
+Article III Section 3-the senate of the us shall be composed of two senators from each state chosen by the legislature thereof, for six years, and each senator shall have one vote.
+Seventeenth amendment-popular election of the senators. More difficult for states to protect their sovereignty. 
+Federalist #81- will individual be able to sue state governments after the ratification of the constiitution? Why might someone think the answer is yes? Bottom of 161
+It has been suggested that an assignment of the public
+securities of one state to the citizens of another, would enable them to prosecute that state in the federal courts for
+162
+the amount of those securities. A suggestion which the following considerations prove to be without foundation.
+It is inherent in the nature of sovereignty, not to be amenable to the suit of an individual without its consent. 
+Consent is exception to sovereign immunity. 
+Unless therefore, there is a surrender of this immunity
+in the plan of the convention, it will remain with the states-figure prominently in eleventh amendment.
+Federalist 63 and 81-13 independent sovereigns, remain sovereign to some extent after the formation of the union under the new constitution. States are sovereign is affected, reduced by the fact the federal government is also a sovereign. Federal law will be supreme over state law.
+Chisholm v. Georgia 162-163-most important decision before john marshall became chief justice in 1801.
+Bottom of 162
+Can this case proceed in federal court-Chisholm is citizen of south carolina, suing another state. May well be within judicial power. What’s on list of what’s within judicial power.
+What did court say? Or what did the justices individually and collectively say?
+Federalist 81 says states do retain immunity. 
+Chisholm-says this case can proceed in federal court. It’s about the aftermath of the case, what follows the supreme court decision. Everyone is mad about Chisholm decision.
+Eleventh amendment followed-citizen of south Carolina, you can’t sue Georgia.
+If the state consents only pierces sovereign immunity. Does overturn Chisholm. Georgia did not participate/consent in that case.
+Top 163- Eleventh amendment comes out of the decision of Chisholm.
+Sovereign immunity is not mentioned in eleventh amendment.
+Hans v. Louisiana-after ratification of 11th amendment 
+Hans is citizen of Louisiana and he’s suing Louisiana-would seem 11th amendment is beside the point. Doesn’t speak to situation where somebody from a state sued its own state.
+The question is presented, whether a State can be sued in a Circuit Court of the United States by one of its own
+citizens upon a suggestion that the case is one that arises under the Constitution or laws of the United States.
+11th amendment restricted citizen of one state suing another state.
+I will sue because there’s no bar to my suit where I’m suing my own state.
+Louisiana claims sovereignty. How does Louisiana win when 11th amendment doesn’t speak to this situation?
+States would not be subject to suit with0ut consent
+Amendment 11th is ratified, it’s not really changing the rules, but restoring the correct rule of the constitution, emphasizing that Chisholm was wrong.
+Virginia Ratifying convention
+11th amendment-restored correct understanding of the constitution, we don’t have to point to the 11th amendment to settle Hans v. Louisiana. 
+11th amendment sovereign immunity-not referring to a clause in the 11th, what it represents instead, restoration of state sovereign immunity, after brief period where court got things wrong.
+Exception number to sovereign immunity is consent. Hamilton accepts it.
+ No sovereign immunity clause in the constitution, 11th amendment representing what was a background understanding, that we can see in federalist 81 and virginia ratifying constitution.
+State can’t be sued by person of different or same state without CONSENT.
+Going to add to list of exceptions.
+Ex Parte Young-note on 170
+Majority opinion author Justice Rufus Peckham-ex-parte young, lochner v. NY(need to know this case, but really in con law II).
+Lochner vs. NY knowledge for con law 1.(
+1890s start--&gt;1905 Lochner---&gt;1937-represents an end to.
+Lochner era represents-era where supreme court is more willing to strike down economic regulations, exceeding what states can do under the constitution, regulation on state and federal economic regulation.
+Lochner era-more aggressively restricting government attempts to regulate the economy.
+Lochner era-commerce clause.
+May be a relationship between Lochner and ex parte young
+Ex-parte young- whether states can enjoin state officers.
+Ex-parte young-enjoin state officials. Way around sovereign immunity, if states are immune from suit and they violate the constitution, you can’t do anything.
+What was done by Minnesota-state wants to engage in price regulation. Suit is filed to stop regulation. Shareholders of railway company and citizens of iowa and minnesota. We want railway to charge as much as they’ll bare, and state wants to regulate prices and hurt profits. 
+AG would go after railways that say they have to follow these laws. Goals of these plaintiffs is to prevent this.
+Constitutional problem with what Minnesota is doing-majority thinks price controls are unconstitutional, but this is a con law 2 issue.
+Key is to sue AG to prevent enforcement under an unconstitutionality charge.
+I want to challenge the law before it’s applied to me, but to do that I have to be able to sue the non-consenting state.
+What if we sue the person that works for the Minnesota government. Top officer. Enjoined for going after anyone that’s breaking this law.
+But can you sue a court in federal court, when state is defendant and not consenting. Under Hans you may say no, but under ex-parte young it might work. 
+If you don’t want damages but want to enjoin the action by the state official which gets around state sovereignty. P 172.
+he act to be enforced is alleged to be unconstitutional, and if it be so, the use of the name of the State to
+enforce an unconstitutional act to the injury of complainants is a proceeding without the authority of and one
+which does not affect the State in its sovereign or governmental capacity. It is simply an illegal act upon the part of
+a state official in attempting by the use of the name of the State to enforce a legislative enactment which is void
+because unconstitutional.
+Effectively saying the official has gone rogue and can’t use shield of the state.
+Here’s how it ends in federal court-get injunction, young violates that by going in state court and going after somebody, held in contempt. AG says the suit should never have started.
+Federal courts don’t enjoin state courts, they enjoin executive branch officials that abuse state courts.
+We hold, therefore, that the provisions of the acts relating to the enforcement of the rates, either for freight or
+passengers, by imposing such enormous fines and possible imprisonment as a result of an unsuccessful effort to test
+the validity of the laws themselves, are unconstitutional on their face, without regard to the question of the
+insufficiency of those rates.
+Substantive due process-certain laws are substantively violations of the due process clause. More of a con law 2 thing.
+Lochner Era- most people thought the court had exceeded its role in a democratic system, that it engaged in policy making.
+The court has a problem with economic regulations.
+Read due process clause broadly to make some laws unconstitutional 
+Action before violation occurs instead of when somebody is prosecuted.
+But if court is in mood to wqant the courts to engage in more supervision than ex parte young is it makes it easier to challenge them.
+Do you want a restrained or activist court- activist means striking down law. 
+Lochner era ends in 1937 then Warren Court comes along and is more liberal. 
+Liberals don’t like ex-parte young-stop interfering with elected officials. Positions and arguments will flip along political lines.
+2nd exception to sovereign immunity.(IMPORTANT)Are most important takeaway from Ex Parte Young-second exception is when you sue not the state, but the state official responsible for enforcing the law, not for damages, but an injunction for ongoing violation of law. P. 166
+Suing state officer as he’s supposed to.
+#1 consent, #2 suits against state officials for injunction not damages(no money).
+Edelman v. Jordan-
+Jordan v. Weaver-Aged, Blind, and Disabled program administration, Illinois officials haven’t been administering it properly, we the plaintiffs would have been paid some money that we didn’t get. We want retroactive payments. State of IL-sovereign immunity applies here. 
+Weaver is elected state official-can you get around state sovereign immunity by suing an individual.
+Enjoining the action is fine, but retroactive payments are not allowed.
+7th circuit said you can get payments, but the supreme court reverses.
+We want to know why. 5-4 case. 
+Majority opinion says that no matter how label this retroactive payment, it’s ultimately about funds being paid out of state treasury and court says no, ex-parte young exception doesn’t allow for that. But the relief was prospective only in exparte young. Can’t require retroactive payments, that should have been paid out all along. Courts say no to that.
+Willingness to participate as qualifying as consent. 
+States consent that’s good enough to sue the state.
+Maybe IL consented here because they participated in voluntary federal program. Way around sovereign immunity?
+11th amendment is a bar. 11th is a stand in for sovereign immunity, even though the 11th doesn’t explicitly mention the 11th amendment.
+Consent exception doesn’t apply. Not even constructive apply. Ex-Parte Young doesn’t work here, because it was about prospective relief, and court is not willing to expand to allow for retroactive payment.
+What does Brenna mean here-states gave up some of their sovereign immunity in plan of the convention, any program that congress enacts pursuant to article 1 section 8 powers, is one that can be litigated against the state if they violate some provision of the program as long as the program is constitutional.
+Congress could in a sense can abrogate state sovereignty under an article 1 section 8 power. 
+#3 exception to sovereign immunity under the 14th amendment, but not under article 1 section 8.
+Alden v. Maine- In this case we must determine whether Congress has the power, under Article 1, to subject nonconsenting States to private suits in their own courts. Congress said they can’t do that either.
+Fair labor standards act involved in this case. Violations of the this act. Can’t go to federal court because of the seminal tribe case. But can they go to state court?
+The Plaintiff sued in federal court, but they’re suing the state of Maine. Seminal tribe says can’t sue state for money damages unless state consents, but in federal court, case gets dismissed. Refiled in state court. 
+Court says no, congress doesn’t have power under Article 1 section 8, can’t waive sovereign immunity in state court either.
+What do we do with Chisholm? Was it correct as to the meaning of the Constitution, but the cause of an
+Chisholm-abberation, got sovereign immunity wrong. It didn’t correctly follow the rule, just got it wrong. 11th amendment was about fixing a mistake, and sovereign immunity was a background principle of the 11th and the constitutional structure.
+What does early historical practice suggest? Why do we care?
+p.191-we have discovered no instance in which they purported to
+authorize suits against nonconsenting States in these fora.
+p.192-precedent-Ex Parte young discussion. Narrow exception to Sovereign immunity. Not about damages, violations of ongoing law and injunctions.
+ Can’t go to state or federal court to get around sovereign immunity..
+p.193-Petitioners contend that immunity from suit in federal court suffices to preserve the dignity of the States. Private
+suits against nonconsenting States, however, present “the indignity of subjecting a State to the coercive process of
+judicial tribunals at the instance of private parties,” In re Ayers, supra, at 505[.] Not only must a State defend or
+default but also it must face the prospect of being thrust, by federal fiat and against its will, into the disfavored status
+of a debtor, subject to the power of private citizens to levy on its treasury or perhaps even government buildings or
+property which the State administers on the public’s behalf. n some ways, of course, a congressional power to authorize private suits against nonconsenting States in their own
+courts would be even more offensive to state sovereignty than a power to authorize the suits in a federal forum.
+What is the origin of this doctrine- concern about finances. Tax payers will be on the hook. This would be a problem. Now bringing concerns about dignity.
+Origin comes from the king of england-dignity matters here because he’s a person, but the state is not.
+p.194
+By “‘splitting the atom of sovereignty,’” the founders established “‘two orders of government, each with its own
+direct relationship, its own privity, its own set of mutual rights and obligations to the people who sustain it and are
+governed by it.’” Saenz v. Roe, 526 U.S. 489, 504, n.17 (1999), quoting U.S. Term Limits, Inc. v. Thornton, 514
+U.S. 779, 838 (1995) (concurring opinion). “The Constitution thus contemplates that a State’s government will
+represent and remain accountable to its own citizens.” Printz, 521 U.S. at 920. When the Federal Government
+asserts authority over a State’s most fundamental political processes, it strikes at the heart of the political
+accountability so essential to our liberty and republican form of government.
+Accountability concern involved-by allowing federal government to control state government- don’t know if it’s state or federal official for policies you do or don’t like. Blurring state and federal government.
+Sovereign immunity going to create a problem for figuring some of these things out?
+If a state is waiving sovereign immunity- no constructive waivers. What do you need? Standard is it’s got to be clear. Need state to be clear. 
+Consent, sue state official injunction-exceptions, both in state and federal court.

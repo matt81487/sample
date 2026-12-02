@@ -1,0 +1,159 @@
+Civ Pro Notes
+Short answer and MC for practice midterm
+Taxing and spending power-Butler case.
+Talking about commerce clause
+Article 1 section- congresses powers, tax, general welfare, power to regulate commerce. Necessary and proper clause(don’t spend a huge time on this).
+Commerce clause deals with so much congress does.
+What was the “switch in time that saved nine?”  Responding to economic situation with the great depression. 
+States are engaging in regulation with commercial activity.
+Commerce clause-power of the federal government. Rely on enumerated powers. Fed doesn’t have police power.
+Switch in time- decide whether to be as restrictive with congress’s authority under the commerce clause. Loosening the reigns a bit. Justice Owen Roberts. 
+Roosevelt-court packing plan, court gets nervous. Start to support new deal legislation of congress.
+President made the poultry code law.
+Delegation-president it’s supposed to execute the law. Congress makes the laws. 
+Congress delegated to the president the authority to legislate.
+Congress needs to give power(delegate) to the president.
+What is Wickard’s aggregation principle?
+Whether congress has authority to regulate growing of wheat for personal consumption. 
+Congress has authority over Intrastate activity that has effect in interstate commerce.
+Federal government could regulate intrastate activity like manufacturing where there’s a substantial effect on interstate commerce.
+Wickard takes a big step. Individual farmer even though it didn’t engage in a large operation.
+Question is whether or not the activities in the aggregate would have a substantial effect on interstate commerce. Grouping together a class of people. Has effect on interstate market of wheat.
+That appellee’s own contribution to the demand for wheat may be trivial by itself is not enough to remove him from the scope of fed government.
+What does Perez add to our rules? First lays out the first three categories. 
+Substantial effect--&gt;Gibbons didn’t have the word substantial in it.
+Congress can regulate a class of activities.
+Class=aggregate of all the activity of a certain category.
+Congress doesn’t need to hold hearings as to how they reached a decision. Doesn’t have to engage in any findings.
+The court upheld a congressional authority of power of local loan sharking. 
+Hodel v. Va Surface Mining &amp; reclamation Association-One of three important 80s cases.
+About federal statute-whether congress exceeded its powers under the commerce clause by regulating activity it can’t regulate.
+Congress can regulate activities effecting congress. 
+If congress doesn’t have to make findings to regulate, what does it need to do when it claims activity effect interstate commerce. Rationality is the standard. 
+Substantial affect? Or just plain affect? Just plain affect. Dropped substantial.
+Rehnquist- wonders what happened to the word substantial for substantial affect for when congress can invoke its commerce clause authority.
+10th amendment-fed has enumerated powers, state has the rest.
+n sum, my difficulty with some of the recent Commerce Clause jurisprudence is that the Court often seems to forget
+that legislation enacted by Congress is subject to two different kinds of challenge, while that enacted by the States is
+subject to only one kind of challenge.
+Two kinds of challenges-where is the enumerated power to do this in the first place. IN theory congress is supposed to have authorization to pass legislation. Only can point to violations of freedom of speech or religion, etc.
+Darby(didn’t read) + Wickard + Perez + Hodel=What can one regulate with the commerce clause? Pretty much everything.
+Russell v United States-(1985) deals with real estate transactions. Burn down building for insurance purposes. Violates a statute. This is internal to a state. Can congress regulate this type of local crime.
+Whoever maliciously damages or destroys, or attempts to damage or destroy, by means of fire or an explosive,
+any building, vehicle, or other real or personal property used in interstate or foreign commerce or in any activity
+affecting interstate or foreign commerce shall be imprisoned for not more than ten years or fined not more than
+$ 10,000, or both. . .
+Class of activities test=Wickard aggregation principle
+We need not rely on the connection between the market for
+residential units and “the interstate movement of people,”10 to recognize that the local rental of an apartment unit is
+merely an element of a much broader commercial market in rental properties.
+Rental market is interstate=substantial effect on interstate commerce.
+Rehnquist approach won’t dissent over and over again. 
+1986 Time Magazine article-Reagan replaces Rehnquist to replace berger on the supreme court.
+Rehnquist is a defender of states’ rights against federal intrusion. Judicial restraint=sticking more to the letter of the law/text.
+Calder v Bull
+Chase and Irredell
+Irredell-must show in the text of constitution.
+They agreed court shouldn’t strike anything down if it’s clear case. Are you striking down thing in close cases.
+South Dakota v. Dole(1987)-
+Reagan is president. Was the 1984 law in tension with President Reagan’s professed commitment to federalism? Inconsistent with president’s stated views on federalism? P. 249
+Withholding highway funds if states don’t enact the 21-year-old drinking age.
+Federalism and separation of powers-Con Law 1.
+Your highway funds disbursement are conditional on states raising drinking age(Dole)
+Dole is secretary of transportation- responsible for making the deduction if the drinking is not adjusted in accordance with the statute.
+What’s the test for federal spending generally? Put another way, what does Dole add to Butler’s spending doctrine? Butler test
+What’s the test for federal spending where states are given money with conditions? Is spending for general welfare. How strict is this measure? Not strict at all. It’s very deferential to the congress. The level of deference to the congressional decision is such that the Court has more recently questioned whether “general
+welfare” is a judicially enforceable restriction at all. See Buckley v. Valeo, 424 U.S. 1, 90-91 (1976) (per curiam). Second, we have
+required that if Congress desires to condition the States’ receipt of federal funds, it “must do so unambiguously, third, our cases have suggested (without
+significant elaboration) that conditions on federal grants might be illegitimate if they are unrelated “to the federal
+interest in particular national projects or programs.(germaneness)
+Finally, we have noted that other constitutional provisions may provide an independent bar to the
+conditional grant of federal funds. 
+Congress wants to spend money on something they will be able to.
+Making a post office, spend money to make one. 
+Butler said congress can spend as long as it’s in the general interest.
+Federal influence-fed can spend as influence to get states to do certain things.
+Inducements/incentives. Highway funds that states stand to lose if they don’t adjust the drinking age.
+Four rules of federal spending test being conditional
+The first of these
+limitations is derived from the language of the Constitution itself: the exercise of the spending power must be in
+pursuit of “the general welfare.” See Helvering v. Davis, 301 U.S. 619, 640-641 (1937); United States v. Butler,
+supra, at 65. In considering whether a particular expenditure is intended to serve general public purposes, courts
+should defer substantially to the judgment of Congress. Helvering v. Davis, supra, at 640, 645.2 Second, we have
+required that if Congress desires to condition the States’ receipt of federal funds, it “must do so unambiguously . . . ,
+enabl[ing] the States to exercise their choice knowingly, cognizant of the consequences of their participation.”
+Pennhurst State School and Hospital v. Halderman, supra, at 17. Third, our cases have suggested (without
+significant elaboration) that conditions on federal grants might be illegitimate if they are unrelated “to the federal
+interest in particular national projects or programs.” Massachusetts v. United States, 435 U.S. 444, 461 (1978)
+(plurality opinion). See also Ivanhoe Irrigation Dist. v. McCracken, supra, at 295, (“The Federal Government may
+establish and impose reasonable conditions relevant to federal interest in the project and to the over-all objectives
+thereof”). Finally, we have noted that other constitutional provisions may provide an independent bar to the
+conditional grant of federal funds
+Why did Justice O’Connoer dissent? Where was the disagreement? My disagreement with the Court is relatively narrow on the spending power issue: it is a disagreement about the
+application of a principle rather than a disagreement on the principle itself. I agree with the Court that Congress
+may attach conditions on the receipt of federal funds to further “the federal interest in particular national projects or
+programs.” Massachusetts v. United States, 435 U.S. 444, 461 (1978)[.] I also subscribe to the established
+proposition that the reach of the spending power “is not limited by the direct grants of legislative power found in the
+Constitution.” United States v. Butler, 297 U.S. 1, 66 (1936). Finally, I agree that there are four separate types of
+limitations on the spending power: the expenditure must be for the general welfare, Helvering v. Davis, 301 U.S.
+619, 640-641 (1937), the conditions imposed must be unambiguous, Pennhurst State School and Hospital v.
+Halderman, 451 U.S. 1, 17 (1981), they must be reasonably related to the purpose of the expenditure, Massachusetts
+v. United States, supra, at 461, and the legislation may not violate any independent constitutional prohibition,
+Lawrence County v. Lead-Deadwood School Dist., 469 U.S. 256, 269-270 (1985). Insofar as two of those
+limitations are concerned, the Court is clearly correct that § 158 is wholly unobjectionable. Establishment of a
+national minimum drinking age certainly fits within the broad concept of the general welfare and the statute is
+entirely unambiguous. I am also willing to assume, arguendo, that the Twenty-first Amendment does not constitute
+an “independent constitutional bar” to a spending condition.
+States are laboratories of democracy.
+O’conner is big on federalism-worried that pot of money could be used to give federal government more power.
+Reagan appointed O’Connor- justice argues against president who appointed her.
+Crime Control of Act of 1990-Gun-Free School Zones Act of 1990-Set-up for Lopez case.
+Federal law that restricts possessing a firearm in a school zone and that’s the issue in U.S. v. Lopez
+1937-1995-never struck down for congress exceeding authority under the commerce clause.
+Why was the defendant in this case prosecuted? Was he prosecuted under state or federal law? Couldn’t regulate pretty gun into school zone.
+Whether congress has authority under commerce clause to regulate guns in school zone.
+The powers delegated by the proposed Constitution to the federal government are few and defined. Those which
+are to remain in the State governments are numerous and indefinite
+Which of the three categories of Commerce Clause? It’s whether it has an affect on interstate commerce.
+Why did the Gun Free School Zones Act fall short of the constitutional standard? Is the outcome consistent with Wickard? Perez? Is Morrison helpful for understanding Lopez?
+Don’t need findings-Perez, findings are not required. 
+Put into statute that puts in provision that the gun crossed state lines and affects interstate commerce. Avoid a Lopez-like challenge.
+Statutes is not written to actually require that a particular weapon moved through interstate commerce.
+List of reference points-not a regulation of economic activity. No jurisdictional hook. No legislative findings, to show connection to interstate commerce. It requires a pile of inferences that you’re going to have accept to believe it affects interstate commerce.
+If we don’t have clear lines of authority between fed and state, people will not know who to hold accountable.
+Might Lopez have promoted more careful consideration on the part of Congress about issues of federalism?
+Why didn’t anyone join Justice Thomas’ concurrence? Nobody. He had a very narrow reading of the commerce clause. Pre-Darvey type of opinion. Certain activities precede Congress.
+Which commentator on Lopez was closest to the mark? Whowas widest of the mark?
+Perez wasn’t overruled because it involved economic crime
+Add a line to the statute that says the gun moved in interstate commerce. P 272
+The legislative proposal would amend the Gun-Free School Zones Act by adding the requirement that the
+Government prove that the firearm has “moved in or the possession of such firearm otherwise affects interstate or
+foreign commerce.
+A modern hypothetical-
+United States v. Morrison-the constitutionality of a civil remedy of gender motivated violence.
+Is this statute unconstitutional post-Lopez? Lopez is the case that matters here. Federal civil remedy is constitutional or not.
+Perez categories, 1, 2, or, 3. It’s three-that substantially affects interstate commerce.
+We’re going to get findings in Morrison. How much weight do we put on the congressional findings. Not much
+Need to add some jurisdictional language.
+California Proposition 215- Medical Use of Marijuana initiative statute-passes
+Gonzales v. Raich- The question presented in this case is whether the power vested in congress by article 1 section section 8 of the constitution to make all laws which shall be necessary and proper for carrying into execution its authority to regulate commerce with foreign nations, and among the several states includes the power to prohibit the local cultivation and use of marijuana in compliance with California law.
+Justice Josh Paul Stevens in Lopez dissented in Raich he was in the majority.
+In favor of federal power of Lopez and Morrison. 
+Necessary and proper clause?
+How should this case come out under Wickard? Wickard didn’t get overruled by Lopez. Still on the books. Court thinks Raich is a lot like Wickard.
+Economics” refers to “the production, distribution, and consumption of commodities
+We have to not overturn Lopez.
+Necessary and proper clause-
+One line in Lopez-add a line that it affected interstate commerce. Make the law not a short single subject statute. 
+Write longer law-O’Conner.
+If the Court is right, then Lopez stands for nothing more than a drafting guide: Congress should have
+described the relevant crime as “transfer or possession of a firearm anywhere in the nation”--thus including
+commercial and noncommercial activity, and clearly encompassing some activity with assuredly substantial effect
+on interstate commerce
+Furthermore, today’s decision suggests we would readily sustain a
+congressional decision to attach the regulation of intrastate activity to a pre-existing comprehensive (or even not-so-
+comprehensive) scheme.
+Grahle said Lopez was a big nothing.
+Practical impact of these cases. Probably not that significant.
+U.S. v. Dorsey-consider gun-free school zone act after it was amended. Jurisdictional hook the statute is now constitutional
+Focusing just on the Commerce Clause, was there a federalism revolution or “constitutional moment” in 1995, or not? 

@@ -344,3 +344,15 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
   - Dibo: Granite Ridge (contractor recovers) and Bright Line (restitution $0; owner recovers $10,500);
   - Summit Ridge vacancy ($0), Ironwood, Tamara, Isabel; doctrine taken from the class slides.
 - createdAt offsets used through +2094. Last boot line: cpr43. qsets.js is 9.9MB.
+
+## v588 (round 44)
+- The user uploaded Con Law class notes (weeks 1, 2, 5, 7 (file labeled Civ Pro), 8, 9, 10, 11, 12, 13), reader excerpts for weeks 1-10, and Con_Law_Outline_Consolidated_4.xlsx. Text saved in study_notes/con_law_class_notes/.
+- CL_R44 "Con Law #44" is built on the class-note emphases:
+  - Week 4 standing exam sequence; Baker's six tests; Goldwater's lack of a majority rationale;
+  - the immunity attack outline; the Truesdell order;
+  - "sole organ" traced to Marshall's Jonathan Robbins speech; the Chadha resolutions and four exceptions;
+  - the Bush–Biden war-powers exchange and Obama 2007; Edmond vs. Morrison v. Olson;
+  - Fitzgerald fn 27 and Burger; Tench Coxe; Perkins.
+  - Essays: Gulf War WAR-P, immunity attack-outline hypo, statutory-standing privacy hypo.
+- K_R44 "Contracts #32": Pinewood (Crabby's), Willow Creek and Summit Solar (Dibo), Harbor Point vacancy, Northbeam, Rosalind, Victor, Ada (Betty), 24 doctrine questions.
+- createdAt offsets used through +2096. Last boot line: clr44. qsets.js is 9.95MB.

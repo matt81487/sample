@@ -1,0 +1,127 @@
+Con Law Class Notes 11/12/26
+Executive Powers-Immunity- Presidential privelege gives way when there’s need for evidence in a criminal prosecution.
+Immunity for president for civil or criminal liability.
+U.S. Constitution, Article II
+Executive power vested in one person, energy, vigor to get the job done.(Hamilton) Fed. 77 single person rather than community. 
+Immunity- Tench Coxe-joined treasury, worked under Hamilton asst. deputy.
+Potential liability-Fed. 77, president could be impeached and then subsequent prosecution.
+Tenche Coxe- is person is not so much protected as that
+of a member of the house of representatives; for he may be proceeded against like any other man in the ordinary
+course of law.
+President Ulysses S. Grant-1869-1877, arrested for speeding on horse.
+Nixon-privilege of producing the Watergate tapes. Leads to resignation from presidency. Turned over tapes for criminal prosecution of others involved.
+Goes to the senate after impeachment. 
+Could he be prosecuted for obstruction of justice.
+President Gerald Ford-pardon of Nixon, p. 609
+Nixon v. Fitzgerald- importance on Trump immunity suit. Whether presidents can be civilly liable.
+What happened? Why is Fitzgerald suing Richard Nixon. He claims his removal from the Air Force was unlawful.
+he first of these statutes, 5 U. S. C. § 7211 (1976 ed., Supp. IV), states that “[the] right of employees . . . to . .
+. [*786] furnish information to either House of Congress, or to a committee or Member thereof, may not be
+interfered with or denied.” The second, 18 U. S. C. § 1505, makes it a crime to obstruct congressional testimony.
+Speech and debate clause- and for any Speech or Debate in either House, they shall not be questioned in any other place. Immune from civil arrest. Protection #1 for congressmen, protection #2, and not questioned in any other place. Immunity from certain types of place for certain types of activities.  This is in article I.
+Common law? Constitutional law? What’s the basis? Text?
+In view of the special nature of the President’s constitutional office and functions, we think it appropriate to recognize
+absolute Presidential immunity from damages liability for acts within the “outer perimeter” of his official
+responsibility.
+Constitutional law because common law immunity can be changed. Legislature can change it. But constitutional is more solid.
+No provision expressly confers
+judicial immunity. Yet the immunity of judges is well settled.
+In the present case we therefore are presented only with “implied” causes of action, and we need not address directly the
+immunity question as it would arise if Congress expressly had created a damages action against the President of the United
+States. This approach accords with this Court’s settled policy of avoiding unnecessary decision of constitutional issues. [W]e
+assume for purposes of this opinion that private causes of action may be inferred both under the First Amendment and the two
+statutes on which respondent relies. . . . Consequently, our holding today need only be that the President is absolutely immune
+from civil damages liability for his official acts in the absence of explicit affirmative action by Congress. We decide only this
+constitutional issue, which is necessary to disposition of the case before us.
+Don’t allow for damages for the president. Suppose congress pursued damages action against the president. 
+Common law rule, judge-made, subject to congress doing something different. Footnote #27 suggests we can do that.
+CHIEF JUSTICE BURGER, concurring.
+I join the Court’s opinion, but I write separately to underscore that the Presidential immunity derives from and is
+mandated by the constitutional doctrine of separation of powers
+The Court suggests that “we need not address directly” whether Congress could create a damages action against a President.
+Ante, at 748, n. 27. However, the Court’s holding, in my view, effectively resolves that issue; once it is established that the
+Constitution confers absolute immunity, as the Court holds today, legislative action cannot alter that result. Nothing in the
+Court’s opinion is to be read as suggesting that a constitutional holding of this Court can be legislatively overruled or modified.
+The Court intimates that its decision is grounded in the Constitution. If that is the case, Congress cannot provide a
+remedy against Presidential misconduct and the criminal laws of the United States are wholly inapplicable to the
+President. I find this approach completely unacceptable.
+In declaring the President to be absolutely immune from suit for any deliberate and knowing violation of the
+Constitution or of a federal statute, the Court asserts that the immunity is “rooted in the constitutional tradition of the
+separation of powers and supported by our history.”3 Ante, at 749. The decision thus has all the earmarks of a
+constitutional pronouncement -- absolute immunity for the President’s office is mandated by the Constitution.
+Although the Court appears to disclaim this, ante, at 748-749, n. 27, it is difficult to read the opinion coherently as
+standing for any narrower proposition[.]4 Such a generalized absolute immunity cannot be sustained when examined
+in the traditional manner and in light of the traditional judicial sources.
+Nor can I understand the Court’s holding that the absolute immunity of the President is compelled by separation-of-
+powers concerns, when the Court at the same time expressly leaves open, ante, at 748, and n. 27, the possibility that
+the President nevertheless may be fully subject to congressionally created forms of liability. These two concepts, it
+seems to me, cannot coexist.
+There’s some confusion as to whether this immunity is constitutionally required. 
+n Clinton v. Jones, the Supreme Court later clarified that Presidents do not enjoy
+immunity from civil suits predicated on unofficial acts, explaining that Fitzgerald’s concern that civil liability could
+render the President “unduly cautious in the discharge of his official duties” had no application to potential liability
+for the manner in which the President engaged in unofficial acts.
+In this case we must weigh the importance of the general privilege of confidentiality of Presidential communications
+in performance of the President’s responsibilities against the inroads of such a privilege on the fair
+[*712] administration of criminal justice.19
+Balancing test.
+Humphreys executor overturned  by Slaughter- about job protection for executive officers.
+Perkins said some inferior officers can have job protection.
+Today’s decision may also have major implications for inferior officers and civil-service employees, which the
+majority studiously ignores.
+The Court’s precedents, to date, continue to support removal protections for such
+individuals. See, e.g., Perkins, 116 U. S., at 484-485 (holding, in 1886, that inferior officers appointed by a
+department head could be protected against at-will removal)
+Wording of necessary and proper clause- To make all laws which shall be necessary and proper for carrying into execution the foregoing powers, and all other powers vested by this constitution in the government of the US, or in any department or officer thereof.
+Trump v. U.S.(2024)-exclusive presidential powers- The decision, which held that the Constitution provides former President Donald Trump with “some immunity”
+from criminal liability for acts taken while in office, appears to establish a three-tiered framework in which
+Presidents receive absolute immunity for actions that relate to “core” or “exclusive” presidential powers, at least
+presumptive immunity for all other “official acts,” and no immunity for “unofficial” acts.
+The Court also determined that the former President is “at least” presumptively immune from prosecution for
+allegedly pressuring the Vice President to decertify the 2020 election, actions the Court viewed as “official.” Mr.
+Trump will therefore be immune from prosecution for such conduct unless the trial court determines that the Special
+Counsel can rebut the presumed immunity by showing, as described below, that enforcement of the criminal law in
+that instance would not intrude on the powers of the presidency
+The federal bribery statute
+forbids any public official to seek or accept a thing of value “for or because of any official act.” 18 U. S. C. §201(c).
+The Constitution, of course, does not authorize a President to seek or accept bribes, so the Government may
+prosecute him if he does so.
+Justice Barrett disagrees, arguing that in a bribery prosecution, for instance, excluding “any mention” of the official act
+associated with the bribe “would hamstring the prosecution.” Post, at 656 (opinion concurring in part); cf. post, at 681-682
+(opinion of Sotomayor, J.). But of course the prosecutor may point to the public record to show the fact that the President performed the official act.
+Can’t inquire into motives of the president’s actions. 
+The President of the United States is the most powerful person in the country, and possibly the world.
+When he uses his official powers in any way, under the majority’s reasoning, he now will be insulated from criminal
+prosecution. Orders the Navy’s Seal Team 6 to assassinate a political rival? Immune. Organizes a military coup to
+hold onto power? Immune. Takes a bribe in exchange for a pardon? Immune. Immune, immune, immune.
+Article I section 8. Congress’s power to declare war as compared to president’s authority as commander and chief.
+Power to raise and support armies-congress
+Necessary and proper
+The president is in charge of defending against invasions from other countries.
+Declaring or making war? Repelling invasions?
+Hamilton? Federalist 69 power to use the military
+Congress can declare war
+]he President is to be Commander in Chief of the army and navy of the United States. In this respect his
+authority would be nominally the same with that of the King of Great-Britain, but in substance much inferior to it. It
+would amount to nothing more than the supreme command and direction of the military and naval forces, as first
+General and Admiral of the confederacy; while that of the British King extends to the declaring of war and to the
+raising and regulating of fleets and armies; all which by the Constitution under consideration would appertain to the
+Legislature. . . .
+Is section 3(e) of the Selective Training and Service Act of 1940 constitutional?
+Declaration of war-world war 2.
+President Johnson took sweeping measures to repel against repelling attacks which led to the Vietnam war.
+The War Powers Resolution November 7, 1973-armed forces into hostilities. President’s constitutional authority of the president during the time of war. Declaration of war, specific statutory authorization, a national emergency created by attack upon the U.S., its territories or possessions or its armed forces.
+When is consultation with Congress required? Who counts as Congress? All members? The leadership? A committee?
+When is consultation with Congress required? Who counts as Congress? All members? The leadership? A committee?
+Was the rescue mission in Iran in April 1980 an act of war
+President Carter-1980 approves operation to rescue the hostages from Iran. 
+Operation Eagle Claw-1980
+Are members of Congress in a position to know the critical 
+How do you read the clock provision? 60 days or 90 days. President is supposed to terminate the involvement in 60 days if Congress hasn’t improved it.
+d) Constitutional authorities or existing treaties unaffected; construction against grant of Presidential authority
+respecting use of United States Armed Forces. Nothing in this joint resolution—
+2) shall be construed as granting any authority to the President with respect to the introduction of United States
+Armed Forces into hostilities or into situations wherein involvement in hostilities is clearly indicated by the
+circumstances which authority he would not have had in the absence of this joint resolution.
+1544(c) is not constitutional—citing Chadha. Inconsistent with Chadha.
+Can Congress can end a war by cutting off funding? Is it politically feasible to do so? Or prevent was by prohibiting funding?

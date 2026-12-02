@@ -1,0 +1,164 @@
+Con Law 11/04/26
+What is a legislative veto- review resolutions that congress can issue.
+Joint resolution, concurrent, simple-
+Joint- originate either in the house or the senate, go to both house and senate, and president gets chance to veto.
+Concurrent-does satisfy bicameralism, but does not go to president for veto.
+Why have executive branch officials and presidents questioned the legislative veto? Scalia? How are there two veto clauses? Carter’s objections?
+Scalia-two veto provisions- has to go to president, bill or resolution after both houses approve it.
+President Carter
+Legislative vetos- can come from one house or both house and senate. 
+Congress trying to accomplish something without going to president.
+If legislative veto in statute- congress trying to undo legislative action.
+Chadha case- one house veto, statute that assigns to the AG, enforcing the immigration and nationality act. Deportation hearing. 
+Can request suspension of deportation.
+If suspended it’s supposed to be reported to congress, but congress can undo this suspension. Only requires house or senate alone to undue the suspension through a resolution and can carry out the deportation.
+Chadha challenges what congress has done. Claiming it’s unconstitutional.
+P 517
+What are the relevant constitutional principles, Article 1 section 1-legislative power vest in Congress-bicameralism-two house legislature.
+Justice Powell disagrees with the majority
+When congress reviews an immigration decision.
+Examination of the action in Chadha taken here by one House pursuant to 244()(2) reveals that it was essentially legislative in purpose and effect.
+Congress was kind of acting like an appellate court. 
+Burger spoke for the majority.- thinks congress has acted in a legislative capacity.
+Rules in the constitution about how legislation is made.
+Rules for one house veto- bicameralism and presentment on p. 519,  520
+Bill passed-first bicameralism 
+Article 1 section 1-all legislative powers granted vested in house and senate.
+Article 1 section 7- every bill shall have passed the house of reps and the senate shall be presenrted to the president.
+In Chadha violated bicameralism—only went to House—burger said this was still legislative in effect.
+Two-house veto would not have this problem.
+What happens after legislation passes both houses- shall be presented to the president.
+Didn’t present to house and senate and didn’t present to president for possible veto for Chadha’s deportation.
+There are four situations can that violate the bicameralism and presentment requirements. They’re enumerated.
+Those 4  exceptions are. 1) the house of rep’s alone was given the power to initiate impeachment.
+2) The senate alone was given the power to conduct trials following impeachment on charges initiated by the House to convict following trial.
+3) the senate alone was given final unreviewable power to approve or to disapprove presidential appointments. Article 2 section 2, clause 2
+4) The senate alone was given unreviewable power to ratify treated negotiated by the president. 
+Dissent- Justice White-he’s willing to defer to the legislative veto. Practical concerns-legislative veto one of few ways congress can have oversight over executive action. May slow things down, but Congress chose to do this, organize the government.
+War powers resolution contains two house legislative veto provision. 
+Congress can pass concurrent resolution. Nixon veto’d. Congress overrode the veto.
+War power resolution- presidential war powers
+Commerce Clause- liberal vs. conservative justice views.
+Liberal- broad federal power. Wickard, Perez, Darvey. Unlimited reach.
+Conservative- narrower, Kennedy and Scalia, very modest restriction
+Rehnquist and O’Connor they dissented in Gonzalez-modest restriction
+Thomas- strictest view of any of the conservative justices.
+Removal- The Unitary Executive- must be exercised subject to presidential supervision and control.
+Appointment and removal-Article 2 Section II- president shall nominate and with the advice and consent of the Senate shall appoint ambassarods, other public ministers and consuls, judges of the Supreme Court, and all other officers of the US, whose appointments are not herein otherwise provided.
+If president is going to appoint—they have to go to the senate. That’s among all officers.
+Inferior officers-congress can say don’t bother senate with these appointments. Can be approved by president alone, heads of department, or courts of law. The default president nominates, consent of the senate.
+Doesn’t say how we get rid of officers.
+Cases- Edmonds, Lucia, Slaughter
+Inferior and superior officers(principal). And then mere employees.
+Lucia- employee, appointment clause is irrelevant.  Lucia is supposed to give us some guidance.
+Slaughter- firing
+Edmond v. United States(1997)- two questions in this case. How should we appoint judges in the coast guard.
+We must determine in this case whether Congress has authorized the Secretary of Transportation to appoint civilian
+members of the Coast Guard Court of Criminal Appeals, and if so, whether this authorization is constitutional under
+the Appointments Clause of Article II
+Did congress attempt to apply the exception such that the head of the department could appoint these judges. Statutory.
+Sec. of transportation can appoint these judges on the court. 
+Principal v inferior officers-only inferior officers that can have their appointment vested in heads of departments.
+If principal-president nominates, and senate weighs in.
+These judges were found to be inferior. If you have a boss at the top of the org chart. That boss is appointed by president approved by senate.
+Inferior officers- officers whose work is directed and supervised at some level.
+Morrison v. Olsen case(1988)- superseded by Edmonds. Didn’t have easy org. chart rule. Independent counsel was inferior officer; Reached conclusion In
+reaching that conclusion, we relied on several factors: that the independent counsel was subject to removal by a
+higher officer (the Attorney General), that she performed only limited duties, that her jurisdiction was narrow, and
+that her tenure was limited. Id., at 671-672.
+Org chart is the rule derived from Edmonds. 
+Lucia v. SEC(2018)- buckets of money-retirement investment strategy. Misleading slide show presentations to deceive prospective clients.
+Admin law judge Elliot to adjudicate the case. What do we make of admin law judges?
+Who appointed Judge Elliot? Are they inferior or lesser functionaries?
+If just employee-appointments clause is irrelevant.
+Continuing office(germane) and have to have significant authority pursuant to the laws of the U.S.-inferior officers requirements vs. mere employees.
+Staff members appointed Judge Eliot.
+Freytag-analagous case about admin judges- those judges were deemed inferior officers. Significant authority. 
+Thomas in his concurrence- need to provide some guidance. Just looking at previous cases, but not providing real rules of how to apply the facts.
+Trump v. Slaughter(2026)- can you fire a member of the FTC without cause. Previously it had to be for cause-inefficiency, malfeasance in office.
+This firing was not based on any of these grounds.
+The Supreme Court overrules Humphrey’s executor case. 
+Take Care Clause- Article II, section 3.
+Humphrey’s Executor Case v. United States- illimitable power of removal is not possessed by the president in respect of officers of the character of those. Just named.
+Multi-member agency leader has some job protection.
+What was the understanding of the power of removal at the time of the ratification? See the bottom of pg. 541.
+Text of constitution doesn’t speak to removal power.
+One person that is accountable to the decisions(one president)—not a committee that argues about things. 
+Because these officers were subject to the President’s superintendence, they had to be removable by him at will. For
+one, that was just part of what it meant to wield “the executive power,” as it was understood at the time of
+ratification.
+If you had executive power at the time of ratification you can remove people at will according to the constitution. 
+Federalist No. 77 – Hamilton- since senate is involved in the appointment, he’s also involved in the removal.
+Federalist No. 77, Hamilton said that the Senate’s consent “would be necessary to displace as well as to appoint,”
+id., No. 77, at [*693] 459, but it remains a subject of scholarly debate whether Hamilton meant “displace” in the
+sense of “remove” or “replace.”
+Whatever Hamilton meant at first, by 1793 he had expressly recognized
+that “[t]he power of removal from office” forms part of “the EXECUTIVE POWER of the Nation . . . vested in the
+President.” Pacificus No. 1-pen name Hamilton named during a debate on foreign affairs.
+Publius had informed him since the preceding day’s debate, that upon mature reflection he had
+changed his opinion &amp; was now convinced that the Presidt. alone shod. have the power of removal at pleasure; He is
+a candidate for the office of Secretary of Finance!
+Fisher Ames- act of congress can specify the president’s power of removal. 
+n doing
+so, it debated how those officers should be removed. Some felt that the Senate had to consent to all removals, as one
+of the two entities that “appoint[ed]” the official in the first place. 1 Annals of Cong. 472-473 (Rep. Gerry). Others
+argued that the Constitution was silent on the question, giving Congress the “right” to select whether an officer may
+be removed, and if so by whom—“the President, the President and Senate, or the Legislature, or any other person
+whom they might introduce into office, merely for that particular purpose.” Id., at 521 (Rep. Sedgwick). And a third
+group contended that removal was part of “the Executive power” vested in the President, which “the Legislature has
+no right to diminish or modify.” Id., at 463 (Rep. Madison).
+President should be able to remove without senate involvement.
+Should the senate be involved-1789 debate.
+President should have some criteria when somebody is removable. Congress may have the ability to provide some rules for job protection.
+President does get to fire the FTC commissioner-but congress can say here are the valid reasons for doing so.
+Going to overrule Humphrey’s executor-president has power to remove FTC commissioner at will, don’t have to have cause. Doesn’t speak to what you have to do with mere employees.
+Humphrey’s executor-some job protection for multi-members agencies—overruled.
+Conservative justices-narrower to various degrees. 
+Liberal justices- some limits, maybe no limits on presidential removal power.
+V. Executive Powers
+Non-delegation -1935 two cases, congresses went too far in granting discretion to the executive branch.
+ALA Schecter Poultry- commerce clause, illustration pre-1937 narrower view of the commerce clause. If Congress doesn’t have the power they can’t delegate to the president. 
+national emergency productive of
+widespread unemployment and disorganization of industry, which burdens interstate and foreign commerce, affects the public
+welfare, and undermines the standards of living of the American people, is hereby declared to exist. It is hereby declared to be
+the policy of Congress to remove obstructions to the free flow of interstate and foreign commerce which tend to diminish the
+amount thereof; and to provide for the general welfare by promoting the organization of industry for the purpose of cooperative
+action among trade groups, to induce and maintain united action of labor and management under adequate governmental
+sanctions and supervision, to eliminate unfair competitive practices, to promote the fullest possible utilization of the present
+productive capacity of industries, to avoid undue restriction of production (except as may be temporarily required), to increase
+the consumption of industrial and agricultural products by increasing purchasing power, to reduce and relieve unemployment, to
+improve standards of labor, and otherwise to rehabilitate industry and to conserve natural resources.
+President is not supposed to promote monopolistic powers.
+Congress cannot delegate legislative power to the President to exercise an unfettered discretion to
+make [*538] whatever laws he thinks may be needed or advisable for the rehabilitation and expansion of trade or
+industry. . .
+Such a sweeping delegation of legislative power finds no support in the decisions upon which the Government
+especially relies.
+After these two cases courts will not say congress has gone too far in delegating power to the president. 
+Seemed like the non-delegation doctrine was dead.
+Gundy v. United States(2019)- maybe the courts might tighten things up in regard to the delegation doctrine. 5-3 justices ruling.
+Plurality opinion written by Kagan- supreme court’s doctrine on this issue-
+Was it constitutional for the federal government to condition federal funds to states on the adoption of sex offender registration laws? 
+Congress trying to establish some kind of national system for sex offender registration.
+Pre-act offenders- committed his offenses before SORNA took effect. 
+Sex offender said congress gave up too much authority to the AG, and therefore this delegation of authority was unconstitutional.
+Congress is supposed to provide “intelligible principles.” Must use authority in the public interest. Intelligible principles standard is not a very demanding standard. Feasibility is another way to state the standard for “intelligible principles.”
+Although the nondelegation
+doctrine’s intelligible principle test has historically not packed much punch in constricting Congress’s authority to
+delegate, the President generally must act within the confines set by Congress when he implements legislation
+Why is Gorsuch’s dissent unusually important?
+Major Questions Doctrine- must be unambiguously clear in statutory language for power to be delegated. Don’t engage in a broad interpretation of statutory language
+Gorsuch’s argument- congress can delegate to the executive branch-allow president in fact finding before doing something specified by congress. But what he rejects is giving vast authority or feasibility to AG—feasibility in what terms. For him this is a separation of powers case. It’s congress’s job to decide what to do with pre-act offenders, and not give it away to the executive branch. He wants to reevaluate the non-delegation doctrine. 
+ndeed, if SORNA’s delegation is unconstitutional, then most of Government is unconstitutional—dependent as
+Congress is on the need to give discretion to executive officials to implement its programs.
+Liberal justices- no limits on delegation to the executive branch.
+Conservative justices- some limits, but uncertain delegation limits. 
+Alabama Associations of Realtors v. Department of Health and Human Services (2021)
+CDC puts a nation-wide  moratorium on housing evictions to prevent the spread of Covid. Extends moratorium multiple times. 
+The surgeon general can make and enforce such regulations as in his judgement are necessary. 
+And other measures, as in his judgment may be necessary.
+“other” in a statute is going to be interpreted narrowly. Can’t grant massive authority. If congress chooses to confer that authority that’s one thing and we can determine if congress has delegated too much. 
+U.S. v. Nixon- executive privilege case- Watergate.
+What did the court hold? Should executive privilege have constitutional status?
+President would have to turn over the tapes, for criminal prosecution outweighs executive privilege for national security reasons.
+Gerald Ford issues pardon for Nixon.
