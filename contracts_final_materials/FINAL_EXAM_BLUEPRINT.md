@@ -122,3 +122,14 @@ Reference keys (my worked answers):
 - Lila/District 95: LiV $150,000 (15 months x $10k). The teacher job is inferior (lower status/responsibility), so rejecting it is not a failure to mitigate. OL $2,000; the gym is out. GMD = $152,000.
 - Musa/Hamilton: 460K + 3K - 384K - 21K = $58K. Check: ENP 73K + UNR, net of loss avoided = $58K.
 - Al/Bob: anticipatory repudiation (May 1), then a supervening incapacity (June 1) that would have discharged Bob's duty for the whole term under R262. Al's damages are limited to $0, because the repudiation caused no loss. (Without the illness: 6 x $5k = $30k.)
+
+## REPUDIATION + CRABBY SLIDES (user, 12/2): professor's keys
+- Q9 (R250 ill. 7): a voluntary act that makes timely performance impossible or apparently impossible = repudiation. No express verbal refusal is needed. The non-repudiating party may act before the performance date. Adequate assurance (R251) is not a prerequisite once there is an actual repudiation.
+- Q11 (R250 ill. 9), 58% got it right: "I will not deliver unless you accept delivery Sept 1" is a repudiation, even though it asks for only a one-day postponement. It conditions performance on surrendering a contract right, so Betty may treat it as a total breach now.
+- Q12 (R250 ill. 3), 64% got it right: "I am not sure I can proceed... I do not intend to unless legally obligated" is NOT a repudiation. It is not definite and unequivocal; a mere expression of doubt is not enough (cmt b).
+- Crabby v. Hamilton MELOs:
+  - seller's damages (buyer breaches real estate) = CP - FMV at the time of breach (the date the sale should have closed);
+  - FMV is proved by realtor expert, owner testimony, or a resale within a reasonable time after breach;
+  - the seller must prove CP > FMV to collect LV; when the seller breaches, the buyer must prove FMV > CP;
+  - consequential/incidental damages require foreseeability, reasonable certainty, and mitigation.
+- Use these MC formats: "Which answer is most accurate regarding X's legal rights...?" with 4 long-ish full-sentence choices.
