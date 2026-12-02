@@ -328,3 +328,7 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
   - vacancy rule, builder, owner, Betty; 10 short damages questions; 23 doctrine questions.
 - CL_R41 "Con Law #41": essays BUCK, State action + 3 R's, WHO·EARLY·LATE·WHAT.
 - createdAt offsets used through +2090. Last boot line: clr41. qsets.js is 9.6MB.
+
+## v586 (round 42)
+- CP_R42: two patterns, Drone (533 words) and Scaffold (524 words), plus 46 standalone. 2 Erie questions (Scaffold Q14, Van Dusen Q49).
+- createdAt offsets used through +2091. Last boot line: cpr42.
