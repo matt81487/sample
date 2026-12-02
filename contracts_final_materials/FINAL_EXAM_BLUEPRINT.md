@@ -89,3 +89,15 @@ Midterm I/II rules from slides (use in Midterm I portions):
   - 2-706: resale price (commercially reasonable resale).
   - 2-713: market price when the buyer learned of the breach.
   - 2-712: cover price.
+
+## STANDING RULE (user, 12/2): match the Week 11-12 class slides exactly (Gas Station, Benson Farm, Tom Wood, Cherry Wood)
+- Each question is a titled mini-scenario with named parties, about 70-130 words. Concrete facts: dollar amounts, dates, what happened, who sues whom, and sometimes the rule invoked ("Ben defends using R261 and R265").
+- The stem ends "Who likely prevails?" / "Who prevails?" (or a similarly short question).
+- 4-5 short, one-line answer choices in the slides' pattern:
+  - "[Party] prevails because [one doctrine/reason]."
+  - a bare "[Party] prevails." / "[Party] does not prevail." (often the correct one);
+  - combos like "A & B."
+- Distractors are plausible doctrinal reasons that don't fit: frustration vs. impracticability vs. basic assumption, "no one should operate at a loss," "tried in good faith," "goods can be stored."
+- Explanations follow the slides' "Analysis" format: the correct answer first, a 2-3 sentence rule paragraph, then one line per choice ("A: Incorrect. ...").
+- Damages questions keep the E.Q. format, but doctrine questions use this slide format, not the long fact patterns used in rounds 37-44.
+- Tell checker: bare "[Party] prevails." answers are short by design. Keep them, and add at least one equally short distractor so the correct one isn't uniquely shortest.
