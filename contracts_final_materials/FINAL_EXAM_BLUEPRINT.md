@@ -101,3 +101,24 @@ Midterm I/II rules from slides (use in Midterm I portions):
 - Explanations follow the slides' "Analysis" format: the correct answer first, a 2-3 sentence rule paragraph, then one line per choice ("A: Incorrect. ...").
 - Damages questions keep the E.Q. format, but doctrine questions use this slide format, not the long fact patterns used in rounds 37-44.
 - Tell checker: bare "[Party] prevails." answers are short by design. Keep them, and add at least one equally short distractor so the correct one isn't uniquely shortest.
+
+## E.Q. DAMAGES FORMAT MODELS (user slides, 12/2): use these for damages questions
+Format: an "E.Q." title, then one paragraph of about 130-230 words with exact dollar figures. It includes 1-3 deliberate red herrings, for example:
+- an attorney's fee when the contract is silent;
+- a gym membership or insurance the plaintiff would have bought anyway;
+- an unforeseeable side deal;
+- an increase in property value;
+- a renewal that was never promised;
+- the "superior replacement" argument.
+
+The stem ends "Using the general measure of damages formula, enter ... as listed below," followed by numbered blanks (Loss in Value? / Other Loss? / Cost Avoided? / Loss Avoided? / General Measure of Damages?). In the app, each blank is one MC question built from the same facts.
+
+Reference keys (my worked answers):
+- Morgan/Harbor (lost-volume seller, espresso machines): Loss Avoided = $0. The resale to Riverside would have happened anyway.
+- Suluku/IBM (builder breaches): LiV $70,000 (Ani's actual reasonable price, not the $80k market); OL $2,000 (consultant; the $12k attorney fee is out under the American rule); CA $60,000 (unpaid price); LA $0. GMD = $12,000. The $130k value increase is irrelevant.
+- Amazon/Gana (owner breaches): LiV $210,000; OL $1,000 (the $23k video profits are unforeseeable under Hadley); CA $100,000 (205k - 105k); LA $21,000 (17k + 4k). GMD = $90,000.
+- Ralphie/Reva (employee fired): LiV $180,000 (18 months x $10k); OL $8,000 ($2k consultant + $6k mitigation costs); CA $0; LA $90,000 (limo earnings). GMD = $98,000. The renewal is speculative.
+- VG/Michael (employee quits): LiV $200,000; CA $176,000 (Michael's salary for the whole remaining 11 months); OL $500. The $3k insurance is out. GMD = $24,500. The comparability argument fails: same duties, no extra benefit, the only candidate.
+- Lila/District 95: LiV $150,000 (15 months x $10k). The teacher job is inferior (lower status/responsibility), so rejecting it is not a failure to mitigate. OL $2,000; the gym is out. GMD = $152,000.
+- Musa/Hamilton: 460K + 3K - 384K - 21K = $58K. Check: ENP 73K + UNR, net of loss avoided = $58K.
+- Al/Bob: anticipatory repudiation (May 1), then a supervening incapacity (June 1) that would have discharged Bob's duty for the whole term under R262. Al's damages are limited to $0, because the repudiation caused no loss. (Without the illness: 6 x $5k = $30k.)
