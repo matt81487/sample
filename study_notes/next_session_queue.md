@@ -305,3 +305,5 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 - CL_R38 "Con Law #38": fresh hypos. Essays: MAX·TWILIGHT·LOWEST (drought water order), G·W·L·M·R·N, Y·C·Z·M + WAR-P.
 - CP_R38: two patterns, Kiln (PJ, venue, removal) and Cold storage (joinder chain, 1367(b) intervenor, impleading an insurer), plus 46 standalone. One Erie question in a pattern and one standalone.
 - createdAt offsets used through +2085. Last boot line: cpr38. qsets.js is 9.4MB (limit 16MB).
+
+- v581: CP_R38 Q5 (Pruett) now states the narrow reading of "tortious act within this state" (the defendant must act in Missouri). Migration: fixCpR38Pruett. Rule for future questions: when a limited long-arm says "tortious act within this state," say which reading applies, because many courts count out-of-state acts that cause in-state injury.
