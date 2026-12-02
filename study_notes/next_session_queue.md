@@ -332,3 +332,15 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 ## v586 (round 42)
 - CP_R42: two patterns, Drone (533 words) and Scaffold (524 words), plus 46 standalone. 2 Erie questions (Scaffold Q14, Van Dusen Q49).
 - createdAt offsets used through +2091. Last boot line: cpr42.
+
+## v587 (round 43)
+- CP_R43: modeled on the 2020/2021/2025 finals' stems and choices:
+  - combo choices ("A and C"), the four-suits list, the Pennoyer summary, "how can a case reach federal court";
+  - long patterns first: Whitfield app (525 words, Q1-7) and festival propane fire (508 words, Q8-14).
+- CL_R43 "Con Law #43": core holdings, practice-midterm style. Essays are the practice midterm's own: FENCE, Heart vs. Ink, Graglia.
+  - Note: the River Dell remarks in the reader are Reagan's (drunk driving/Dole), not Clinton's.
+- K_R43 "Contracts #31":
+  - Crabby's: the roof repair was owed anyway;
+  - Dibo: Granite Ridge (contractor recovers) and Bright Line (restitution $0; owner recovers $10,500);
+  - Summit Ridge vacancy ($0), Ironwood, Tamara, Isabel; doctrine taken from the class slides.
+- createdAt offsets used through +2094. Last boot line: cpr43. qsets.js is 9.9MB.
