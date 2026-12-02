@@ -311,3 +311,12 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 ## v582 (round 39)
 - CL_R39 "Con Law #39": 65 MC of new hypos. Essays: M·H·F·S·S (privacy commission firing), LEAP, COURTS·LEGS·COPS + LAC (wildfire statute).
 - createdAt offsets used through +2086. Last boot line: clr39.
+
+## v583–v584 (round 40)
+- K_R40X "Contracts #29" and CL_R40X "Con Law #40" (essays: NIP-K, ICR + NO-GG, CHAT + WAYS).
+  - Contracts covers Crabby's with a commission trap, the English rule, UCC 2-712 cover, and two Dibo patterns: Beacon (cost avoided negative = $0, owner's counterclaim $6K) and Harbor (new wealth is the lesser figure).
+- NAME COLLISION: cold-call.html already has an inline `const CL_R40` and `addClR40` (the old set conlaw-reader666-40), so v583 loaded the wrong 40 questions.
+  - Fixed in v584 with unique names (K_R40X, CL_R40X, addKR40X, addClR40X; set ids k_r40x and cl_r40x).
+  - Migration fixClR40Collision removes the stray cl_r40 if it has no attempts. addKR40X skips creating a set if k_r40 (from v583) already exists.
+- RULE: before integrating, grep BOTH cold-call.html and qsets.js for the new const and function names.
+- createdAt offsets used through +2088. Last boot line: clr40x.
