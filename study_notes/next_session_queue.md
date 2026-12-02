@@ -320,3 +320,11 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
   - Migration fixClR40Collision removes the stray cl_r40 if it has no attempts. addKR40X skips creating a set if k_r40 (from v583) already exists.
 - RULE: before integrating, grep BOTH cold-call.html and qsets.js for the new const and function names.
 - createdAt offsets used through +2088. Last boot line: clr40x.
+
+## v585 (round 41)
+- K_R41 "Contracts #30":
+  - Crabby's: seller repudiates (deposit back; inspection not added on top), no loss of bargain (Lawson), affiliate resale without notice (use 2-708(1));
+  - Dibo: Kestrel (deposit netting) and Tern (prepayment exceeds the figure);
+  - vacancy rule, builder, owner, Betty; 10 short damages questions; 23 doctrine questions.
+- CL_R41 "Con Law #41": essays BUCK, State action + 3 R's, WHO·EARLY·LATE·WHAT.
+- createdAt offsets used through +2090. Last boot line: clr41. qsets.js is 9.6MB.
