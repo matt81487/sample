@@ -307,3 +307,7 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 - createdAt offsets used through +2085. Last boot line: cpr38. qsets.js is 9.4MB (limit 16MB).
 
 - v581: CP_R38 Q5 (Pruett) now states the narrow reading of "tortious act within this state" (the defendant must act in Missouri). Migration: fixCpR38Pruett. Rule for future questions: when a limited long-arm says "tortious act within this state," say which reading applies, because many courts count out-of-state acts that cause in-state injury.
+
+## v582 (round 39)
+- CL_R39 "Con Law #39": 65 MC of new hypos. Essays: M·H·F·S·S (privacy commission firing), LEAP, COURTS·LEGS·COPS + LAC (wildfire statute).
+- createdAt offsets used through +2086. Last boot line: clr39.
