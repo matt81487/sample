@@ -365,3 +365,9 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 - Two Contracts numeric answers ($0) remain shorter than distractors by design.
 - 12/3 fix (v590): Civ Pro #45 rebuilt using ONLY Civ_Pro_Attack_Outline topics. Removed: fraudulent joinder, snap removal, removal timing/unanimity, waiver of service, Rule 55 default, legal certainty, crossclaims, permissive intervention (outline: not on exam), unincorporated associations, Ford/Walden/Allapattah/Carnegie-Mellon. Erie questions are conceptual (row 76: she will not ask to apply the tests). Migration: meta key cpr45b replaces stored set cp_r45 (old attempts on it are dropped).
 - RULE: for Civ Pro, check every new question against the outline rows before writing it.
+
+## Round 46 (published 12/3)
+- Con Law #46: 65 MC + 3 essays (war powers W·H·Y·P; appointments/removal A·M·S·E; federalism N·P·R·M·D). Built on week 9 (DCC) and week 13 (war powers, preemption, anticommandeering) class notes plus standing, sovereign immunity, executive structure. Meta clr46, const CL_R46.
+- Contracts #34: 50 MC (23 damages in E.Q. format incl. Hartwell Crabby's, Summit/Lantern/Granite Dibo, Kestrel vacancy, Kelsey, Cobalt, Ridge lost volume, Willow Creek, Hilda $0; 27 doctrine mini-scenarios from weeks 1-6 and 11-12). Meta kr46, const K_R46.
+- No Civ Pro this round (not requested). createdAt offsets used through +2104.
+- Lesson: the auto tell-fixer (f45_more.py _auto) pads only wrong answers with filler, which is itself a tell. Round 46 disabled it and rewrote distractors by hand in f46_more.py. R45 Contracts and Con Law sets still contain some auto-filler distractors.
