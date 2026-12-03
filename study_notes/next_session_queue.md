@@ -383,3 +383,9 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 - Con Law `cl_r48` (65 MC + 3 essays, +2109): practice-midterm level; new topics vs R47: foundations/Federalist/Brutus/Calder, Marbury, binding precedent, Hein, Clapper, SBA List, SFFA, Douglas, ripeness/mootness cases, Vieth, Chisholm, VOPA, Schechter, Hodel, Russell, Dorsey, Phomma, Protho/Chavarria, Bonner, Raich opinions, NFIB tax/N&P/Medicaid.
 - Boot lines after `clr47`: kr48, clr48. Next createdAt offset: +2110. Pending: Civ Pro R48 not built.
 - Syllabus check (user asked 12/3): all assigned Contracts II opinions are present in the pasted case files; Restatement sections and UCC text beyond the Midterm III illustrations are only "recommended," not pasted.
+
+## Standing rule (added 2026-12-03): Midterm I illustrations in non-damages contracts quizzes
+- Source: Midterm_I_Illustrations.docx (extracted text: /home/user/work/m1h.txt; re-extract from the upload if missing).
+- Covers Restatement §§71, 73, 89 (consideration/modification), 201-206, 209-216 (interpretation, good faith, contra proferentem, parol evidence), 224-230, 235-245 (conditions, breach), 250-257 (repudiation), 261-269 (impracticability/frustration), 152/154 (mistake), 377, 84, plus UCC 2-202 and 2-609.
+- Every non-damages contracts quiz should include questions built on the principles in these illustrations: NOT verbatim, written as new facts, and embedded inside a larger multi-part fact pattern (TWEN cadence, same length and difficulty). Damages sets stay damages-only.
+- Nothing was built or changed in the app for this rule.
