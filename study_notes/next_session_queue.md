@@ -363,3 +363,5 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 - Contracts #33: 50 MC, week 11-12 slide-format doctrine hypos plus E.Q. damages. Meta key kr45, const K_R45.
 - createdAt offsets used through +2102. Build: /home/user/work/build_f45.py (SEED=4545); auto tell-fixer in f45_more.py.
 - Two Contracts numeric answers ($0) remain shorter than distractors by design.
+- 12/3 fix (v590): Civ Pro #45 rebuilt using ONLY Civ_Pro_Attack_Outline topics. Removed: fraudulent joinder, snap removal, removal timing/unanimity, waiver of service, Rule 55 default, legal certainty, crossclaims, permissive intervention (outline: not on exam), unincorporated associations, Ford/Walden/Allapattah/Carnegie-Mellon. Erie questions are conceptual (row 76: she will not ask to apply the tests). Migration: meta key cpr45b replaces stored set cp_r45 (old attempts on it are dropped).
+- RULE: for Civ Pro, check every new question against the outline rows before writing it.
