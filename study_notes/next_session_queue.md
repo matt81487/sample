@@ -377,3 +377,9 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 - Scope: outline/slides/readers only (Civ Pro rows from Attack Outline; Contracts II only; no Contracts I topics).
 - Boot lines after `clr46`: kr47, cpr47, clr47. Next createdAt offset: +2108.
 - Open (unconfirmed by user): strip R45 filler distractors; fix R45 Birchwood Q21 double-question stem (would replace stored sets and drop attempts).
+
+## Round 48 (v594, 2026-12-03)
+- Contracts `k_r48` (50, createdAt +2108): TWEN-cadence long E.Q. patterns (builder, discharged employee, vacancy, lost volume, Mason County, Hadley, reliance, Fenwick three-theory, 2 Dibo, Crabby's x2, refused cover, concurrent jobs, disgorgement) plus 9 doctrine (R226, R250, Martha, Corbin, Herzog, Vogan, Emily, Andrew/Charles, R353). Damages stems avg ~157 words.
+- Con Law `cl_r48` (65 MC + 3 essays, +2109): practice-midterm level; new topics vs R47: foundations/Federalist/Brutus/Calder, Marbury, binding precedent, Hein, Clapper, SBA List, SFFA, Douglas, ripeness/mootness cases, Vieth, Chisholm, VOPA, Schechter, Hodel, Russell, Dorsey, Phomma, Protho/Chavarria, Bonner, Raich opinions, NFIB tax/N&P/Medicaid.
+- Boot lines after `clr47`: kr48, clr48. Next createdAt offset: +2110. Pending: Civ Pro R48 not built.
+- Syllabus check (user asked 12/3): all assigned Contracts II opinions are present in the pasted case files; Restatement sections and UCC text beyond the Midterm III illustrations are only "recommended," not pasted.
