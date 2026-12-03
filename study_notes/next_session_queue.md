@@ -396,3 +396,8 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 - Con Law 65 MC + 3 essays (`cl_r49`, +2112, meta clr49): McCardle/Yerger/Marbury Sec. 13, advisory opinions, Mellon, SBA List, TransUnion, Frederick, Federalist 11/36/45/47/51/63/71/81, Brutus 11/15, bank debate, legislation types, delegation/major questions, Reeves, South-Central, Camps, Pork, Truesdell, Boerne, treaties. Essays: E·R·N·M·L, F·E·P·B·M, T·S·L·E·C.
 - Builders: build_f49.py (Contracts, SEED=4949), build_f49cp.py (Civ Pro, SEED=4950; f49_cppatch.py), build_f49cl.py (Con Law, SEED=4950; f49_clpatch.py). Next createdAt offset: +2113.
 - Two Contracts $0 answers remain shorter than distractors by design.
+
+## Round 50 (v596, 2026-12-03)
+- Con Law only (`cl_r50`, +2113, meta clr50, const CL_R50): 65 MC + 3 essays, all new fact patterns. Topics: standing/mootness/political question (Lujan, Flast, Sierra Club, Clapper, TransUnion, SBA List, Mesquite, Roe, Klaassen, Nixon, Goldwater, Baker); founding/precedent (Brutus 1, Fed 45/70, 1789 removal debate, Marbury, binding precedent, Calder, CRS modes, 1937); commerce, spending, federalism (Gibbons through Testa and preemption); dormant Commerce Clause (7); sovereign immunity (4); Section 5 (3); executive power and removal (8); treaties (2).
+- Essays: Y·C·D·Z·M (foreign-affairs power), D·J·P·T·M (dormant Commerce Clause), B·L·F·W·P (legislative vetoes and presentment). Chosen to retest the user's weak spots from R49 grading (DCC order, treaties/executive agreements, skipped letters).
+- Builders: f50_cl.py (source), f50_clpatch.py ... f50_clpatch4.py (length-tell fixes), build_f50cl.py (SEED=5050). Next createdAt offset: +2114.
