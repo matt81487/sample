@@ -371,3 +371,9 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 - Contracts #34: 50 MC (23 damages in E.Q. format incl. Hartwell Crabby's, Summit/Lantern/Granite Dibo, Kestrel vacancy, Kelsey, Cobalt, Ridge lost volume, Willow Creek, Hilda $0; 27 doctrine mini-scenarios from weeks 1-6 and 11-12). Meta kr46, const K_R46.
 - No Civ Pro this round (not requested). createdAt offsets used through +2104.
 - Lesson: the auto tell-fixer (f45_more.py _auto) pads only wrong answers with filler, which is itself a tell. Round 46 disabled it and rewrote distractors by hand in f46_more.py. R45 Contracts and Con Law sets still contain some auto-filler distractors.
+
+## Round 47 (v592, 2026-12-03)
+- Added: Civ Pro 60 (`cp_r47`, createdAt +2106; two 570+ word patterns Q1-7 kayak, Q8-14 oven), Con Law 65 MC + 3 essays (`cl_r47`, +2107), Contracts 50 (`k_r47`, +2105).
+- Scope: outline/slides/readers only (Civ Pro rows from Attack Outline; Contracts II only; no Contracts I topics).
+- Boot lines after `clr46`: kr47, cpr47, clr47. Next createdAt offset: +2108.
+- Open (unconfirmed by user): strip R45 filler distractors; fix R45 Birchwood Q21 double-question stem (would replace stored sets and drop attempts).
