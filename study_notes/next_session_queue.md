@@ -356,3 +356,10 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
   - Essays: Gulf War WAR-P, immunity attack-outline hypo, statutory-standing privacy hypo.
 - K_R44 "Contracts #32": Pinewood (Crabby's), Willow Creek and Summit Solar (Dibo), Harbor Point vacancy, Northbeam, Rosalind, Victor, Ada (Betty), 24 doctrine questions.
 - createdAt offsets used through +2096. Last boot line: clr44. qsets.js is 9.95MB.
+
+## Round 45 (published v589, 12/3)
+- Con Law #45: 65 MC + 3 essays (Commerce arc G·W·L·M·R·N, DCC D·P·M·X, presidential foreign affairs Y·C·Z·M). Meta key clr45, const CL_R45.
+- Civ Pro: 60 Q. Q1-7 Las Vegas crane (Bell/SkyLift/Tokai/DesertBuild), Q8-14 bee kill (Park/Alden/SkyDuster/ChemGro/Cruz/credit union), 46 standalone. Meta key cpr45, const CP_R45.
+- Contracts #33: 50 MC, week 11-12 slide-format doctrine hypos plus E.Q. damages. Meta key kr45, const K_R45.
+- createdAt offsets used through +2102. Build: /home/user/work/build_f45.py (SEED=4545); auto tell-fixer in f45_more.py.
+- Two Contracts numeric answers ($0) remain shorter than distractors by design.
