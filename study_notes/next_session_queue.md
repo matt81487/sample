@@ -418,3 +418,9 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 - Civ Pro CP_R53 (set cp_r53, createdAt +2118, meta cpr53): two fact patterns over 500 words, each with 7 Qs (Q10-16 Raman kayak; Q35-41 Northbank brewery), plus groups on domicile (Q4-6), removal (Q20-22), long-arm/forum clause (Q27-30), venue (Q45-47), Erie (Q55-57) and 30 standalones in the finals style (statements, "which is NOT correct", A-and-C style). Rule 12 waiver questions deliberately cut to zero (user complaint); only one independence-of-defenses item (Q44).
 - Both sets pass letter balance, no 3-run, and the tell check. Builders: f53_k1-4.py, f53_patch.py, build_f53.py (SEED 5353); f53_cp1-4.py, f53_cppatch.py, build_f53cp.py (SEED 5354). Backups: qsets.js.bak598, cold-call.html.bak598.
 - Live qsets.js sha256 545ee153... verified after publish. Next createdAt offset: +2119.
+
+## R54 (published; 50 Contracts + 60 Civ Pro)
+- Contracts set `k_r54` (+2119): application-first, numeric. 2-708(1) market-price problems (place of tender, market above contract price = incidentals only), 2-706, 2-708(2) lost volume, cover, 2-714, Crabby's-type land, employee LV/LA, builder CA, losing contract R349; 17 non-damages fact-pattern questions (PER, repudiation, impracticability, conditions, beneficiaries).
+- Civ Pro set `cp_r54` (+2120): outline-only, 5 choices; Beacon Tower 500-word pattern (7 Qs), FitStrap PJ, Atlas Movers joinder, Erie group, one Rule 12 waiver Q.
+- Standing Contracts instructions (not yet recorded by user's say-so, but applied): include tricky 2-708(1) with 2-708(2); fewer "what does this remedy mean" Qs, more number/formula application; non-damages stay non-numeric application.
+- Next createdAt offset: +2121.
