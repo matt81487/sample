@@ -435,3 +435,8 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 - Set `k_r55` (+2121). Only the general measure, UCC 2-708(1)/(2), UCC 2-202, UCC 2-609 and Restatements on the syllabus list. No 2-706/712/713/714/715, no R349/R374/R302/R309.
 - 29 numeric damages (five 2-708(1) tender/market-price problems, four 2-708(2), Crabby's land seller and buyer, employees, Luten Bridge, builders, R348, Hadley, R352, R353, R90/R344, restitution R371/373/375/377, lost-volume tuition) and 21 non-numeric application questions.
 - Next createdAt offset: +2122.
+
+## R56 (published; 50 Contracts + 60 Civ Pro)
+- Contracts `k_r56` (+2122): syllabus-only again (no 2-706/712/713/714/715, no R349/R374/R302/R309). 26 numeric damages (2-708(1) tender-place problems, 2-708(2) lost volume/custom goods/overhead, Crabby's land seller and buyer, employee, Luten Bridge, builder with advance, R348 x2, Hadley, R352, R90, R344, restitution R371/373/375/377, warranty, buyer's replacement) and 24 non-numeric (R201-206, R73/R89, R210-216, UCC 2-202, R225-229, R261/R265, R152/154, R237/241, UCC 2-609, R250/256, R318, beneficiary).
+- Civ Pro `cp_r56` (+2123): outline-only, 5 choices; Skyhaul drone pattern (529 words, 7 Qs), Trailhead PJ, Bolt Storage joinder, Pruitt removal, Nolan Erie groups; one Rule 12 waiver Q (Q46) plus one 12(h)(3).
+- Next createdAt offset: +2124.
