@@ -430,3 +430,8 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 - Do NOT cite or test UCC 2-706, 2-712, 2-713, 2-714, 2-715 or other sections found only in the ancillary case notes; they were not covered in class. Describe the facts instead (e.g., "buyer covered at $7,400," "seller resold") and use the general measure.
 - Fewer "what does this remedy mean" questions; more number-answer applications of the rules. Non-damages topics (parol evidence, Midterm I, beneficiaries) stay non-numeric fact-pattern questions.
 - Applies to future sets only. R54 (k_r54) is left as published; do not republish it unless the user asks.
+
+## R55 (published; 50 Contracts, syllabus-only)
+- Set `k_r55` (+2121). Only the general measure, UCC 2-708(1)/(2), UCC 2-202, UCC 2-609 and Restatements on the syllabus list. No 2-706/712/713/714/715, no R349/R374/R302/R309.
+- 29 numeric damages (five 2-708(1) tender/market-price problems, four 2-708(2), Crabby's land seller and buyer, employees, Luten Bridge, builders, R348, Hadley, R352, R353, R90/R344, restitution R371/373/375/377, lost-volume tuition) and 21 non-numeric application questions.
+- Next createdAt offset: +2122.
