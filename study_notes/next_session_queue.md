@@ -503,3 +503,9 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 - Unverified vs professor keys: election framework and RULES line are my reading of the Midterm III materials (Algernon Blair, Wartzman, Merry Gentleman, Oliver); I did not have a professor key for "pick the best election". Dusold, Osteen, Herzog, Vogan, Harry Harris facts are my adaptations of the excerpts. R374 breaching-buyer figure ($18,000) assumes seller's damages offset.
 - Sources: k63a.py, k63b.py, k63_cands.py, k63_patch.py, build_k63.py in scratchpad work dir. Live qsets.js sha256 69c0c6f6... verified. Backups: qsets.js.pre63, cold-call.html.pre63.
 - Next createdAt offset: +2136.
+
+## R64 (published v611; qsets sha256 9854b001…3004; createdAt offsets +2136 Contracts / +2137 Civ Pro; next offset +2138)
+- Contracts k_r64: 50 numeric damages questions, no doctrine. 12 groups of 3 (expectation/reliance/restitution on same facts, general measure, net profit + unreimbursed expenses, Dena/Nissan reliance, Glen/Rita election, Titan salvage/overhead, employer v. employee, lost volume, Crabby's land, Dibo x2, wrongful discharge, UCC 2-708) plus 14 standalones. Standalone stems are short (~50-90 words), not slide length (SHORT warnings).
+- Civ Pro cp_r64: 60 questions; two 500+ word groups (Marisol/Arctic Cold SMJ-supplemental-joinder, 6 Qs; Okafor/Summit Gear PJ-removal-transfer-Rule 12, 7 Qs); 10 combo fixed-order; one Rule 12 waiver (group); 3 Erie.
+- Judgment calls to flag: answer figures are my own computations (no professor key); the Dibo benchmark treated an excess as 0 when negative (not used); 1367(b) Rule 20 reading for Bayou; Walker/Hanna/Piper/Burnham/Daimler cited from memory.
+- Build files: work/k64a-d.py, build_k64.py, cp64a-c.py, cp64_cands.py, cp64_patch.py, build_cp64.py.
