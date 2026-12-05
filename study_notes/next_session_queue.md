@@ -446,3 +446,9 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 - Civ Pro `cp_r57` (+2125, meta cpr57): outline-only, 5 choices; Reyes truck pattern (503 words, 7 Qs, includes the only Rule 12 waiver item, Q7), groups on removal (Nair), PJ (Aurora), joinder (Cruz/Bright Tile), Erie (Wills/Fallon); 36 short standalones.
 - Both pass letter balance, no 3-run, tell check. Sources in scratchpad work dir (k1.py, k2.py, cp1-5.py, cp_patch.py); live qsets.js sha256 c2ed676f... verified after publish. Backups: qsets_v602.js, cold-call_v603.html in scratchpad bak/.
 - Next createdAt offset: +2126.
+
+## R58 (published v605; 50 Contracts + 60 Civ Pro)
+- Contracts `k_r58` (+2126, meta kr58, "Contracts: 50 MC #44"): syllabus-only plus new slide topics (R302/304/305/306/310/311 beneficiaries, R317-336 assignment/delegation, R356 liquidated damages) and many TWEN problem variants. 36 numeric (general measure, 2-708(1)/(2), Crabby's land seller and buyer, reliance, restitution, LD) and 14 non-numeric. Unverified-vs-key answers: Michael 200k/176k/500, Hannibal 162,500, Garcia 67,000, Abner 2,700, Toyota 90,000, Marcus/Betty 18,000, Olivia 10k/40k/10k; Vincent specific performance answer; Ivan/Sasha lost-volume boat answer.
+- Civ Pro `cp_r58` (+2127, meta cpr58): outline-only, 5 choices; Brightwater Staffing pattern (503 words, 7 Qs), Winslow v. Eastern Ridge Pipeline pattern (500+ words, 7 Qs), Lumo Home PJ group (4), Ortiz/Prairie removal group (4), 38 standalones; one Rule 12 waiver Q (Finch).
+- Both pass letter balance, no 3-run, tell check. Sources in scratchpad work dir (k58a-d.py, cp58a-d.py, cp58_patch.py); live qsets.js sha256 6e4ddf77... verified after publish. Backups: qsets_v604.js, cold-call_v604.html.
+- Next createdAt offset: +2128.
