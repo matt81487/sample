@@ -452,3 +452,10 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 - Civ Pro `cp_r58` (+2127, meta cpr58): outline-only, 5 choices; Brightwater Staffing pattern (503 words, 7 Qs), Winslow v. Eastern Ridge Pipeline pattern (500+ words, 7 Qs), Lumo Home PJ group (4), Ortiz/Prairie removal group (4), 38 standalones; one Rule 12 waiver Q (Finch).
 - Both pass letter balance, no 3-run, tell check. Sources in scratchpad work dir (k58a-d.py, cp58a-d.py, cp58_patch.py); live qsets.js sha256 6e4ddf77... verified after publish. Backups: qsets_v604.js, cold-call_v604.html.
 - Next createdAt offset: +2128.
+
+## R59 (published v606; 50 Contracts + 60 Civ Pro)
+- Contracts `k_r59` (+2128, meta kr59, "Contracts: 50 MC #45"): built from the Spring 2023 Contracts II final (building-contract reliance/restitution, lost volume, Hadley, attorney's fees, emotional distress) and the TWEN list (Riva, Bad Employer, Mason County, Aranda, Sarah, Tire Station, Brian, Meridian, Northstar, Oak Ridge, Drako/disgorgement, Betty, Kanye, Lakeshore, Martha/Leo, Crabby's seller and buyer, AC Builders skipped). 28 numeric, 22 non-numeric (modification, impracticability, frustration, conditions, parol evidence/Corbin, specific performance, LD, assignment, beneficiaries, punitive, repudiation).
+- Unverified-vs-key: Nora restitution (answer = increase in value $5,000 for a non-substantially-performing builder), Reyna disgorgement ($10,000 = gain), Betty ($17,000, no emotional distress), Michael/Sarah rewritten so contract expressly protects owners (intended beneficiary), Joan's carpet (Ramses prevails, implied notice condition).
+- Civ Pro `cp_r59` (+2129, meta cpr59): outline-only, 5 choices; Pruitt hip-implant pattern (7 Qs), Dunmore dairy class-action pattern (7 Qs), RideMint PJ group (4), Singh Erie group (4), 38 standalones; one Rule 12 waiver Q (Corwin venue).
+- Both pass letter balance, no 3-run, tell check. Sources: k59a-b.py, cp59a-d.py, k59_patch.py, cp59_patch.py in scratchpad work dir. Backups: qsets_v605.js, cold-call_v605.html.
+- Next createdAt offset: +2130.
