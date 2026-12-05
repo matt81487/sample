@@ -459,3 +459,7 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 - Civ Pro `cp_r59` (+2129, meta cpr59): outline-only, 5 choices; Pruitt hip-implant pattern (7 Qs), Dunmore dairy class-action pattern (7 Qs), RideMint PJ group (4), Singh Erie group (4), 38 standalones; one Rule 12 waiver Q (Corwin venue).
 - Both pass letter balance, no 3-run, tell check. Sources: k59a-b.py, cp59a-d.py, k59_patch.py, cp59_patch.py in scratchpad work dir. Backups: qsets_v605.js, cold-call_v605.html.
 - Next createdAt offset: +2130.
+
+## Standing rule added 2026-12-05 (Civ Pro scope)
+- User: drop Civ Pro questions that are not on the syllabus or not principles from the assigned cases. R59 `cp_r59` is left as published (user said no changes), but future Civ Pro sets must NOT test Rule 23 / class actions / CAFA, and should avoid other out-of-outline material: statutory interpleader §1335, LLC citizenship (Carden), Hague service / Rule 4(f), Rule 4(d) waiver mechanics, §1446(c) one-year limit, Mallory registration consent, Rule 35, Byrd, Grupo Dataflux, Snyder aggregation, Allapattah. Stay on outline rows only (3-9 SMJ, 11-12 domicile, 14-16 supplemental, 18-20 removal, 22-39 PJ, 41 notice, 43-44 venue, 46 Rule 12, 48-66 joinder Rules 13/14/18-22/24, 68-75 Erie, 77 FNC) and the assigned cases.
+- Checked finals on disk: Spring 2021 and Fall 2025 contain no Rule 23 question (only "class action" as a wrong-answer distractor in Fall 2025 Q6; "adequately representing" hits are Rule 24). The 2020 final is not on disk, so it could not be checked.
