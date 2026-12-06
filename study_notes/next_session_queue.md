@@ -536,3 +536,5 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 - Service/notice questions should ask whether the notice was REASONABLE (Mullane: reasonably calculated to inform), and turn on whether the server/plaintiff KNEW the defendant's address or not (known address: publication or an unlikely method is not enough; unknown address after diligent effort: publication may be enough).
 - Stay inside the Civ Pro outline and the past finals; avoid recent cases not in them (see the Mallory row added 12/6).
 - R67 Civ Pro Q35, Q36 (Rule 4(e) mailing and abode) and Q44 (Rule 4(d) waiver) violate this rule; they are published and unchanged. Replace if asked.
+- Tightened (user, 12/6, after R67 Q43): service questions are ONLY about what level of service is appropriate given what the plaintiff knows about the defendant's whereabouts (known address vs. unknown after diligent effort; reasonable notice per Mullane). No Rule 4(d) waiver mechanics, no 60-day period, no "what does waiver waive."
+- R67 questions that violate this: Q35, Q36, Q43 (waiver, 60 days), and the Q44 slot if it still tests service mechanics. All published unchanged.
