@@ -509,3 +509,8 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 - Civ Pro cp_r64: 60 questions; two 500+ word groups (Marisol/Arctic Cold SMJ-supplemental-joinder, 6 Qs; Okafor/Summit Gear PJ-removal-transfer-Rule 12, 7 Qs); 10 combo fixed-order; one Rule 12 waiver (group); 3 Erie.
 - Judgment calls to flag: answer figures are my own computations (no professor key); the Dibo benchmark treated an excess as 0 when negative (not used); 1367(b) Rule 20 reading for Bayou; Walker/Hanna/Piper/Burnham/Daimler cited from memory.
 - Build files: work/k64a-d.py, build_k64.py, cp64a-c.py, cp64_cands.py, cp64_patch.py, build_cp64.py.
+
+## R65 (published v612; qsets sha256 143205a2…9a2a; createdAt +2138; next offset +2139)
+- Contracts k_r65 only (no Civ Pro requested): 50 application questions, 24 numeric damages + 26 non-damages. Topics: losing-contract reliance, LV/OL/CA/LA, avoidable consequences, lost volume, employee/employer, restitution two ways, essential/incidental reliance, Hadley limits, certainty, elections x3, liquidated damages, fees, punitive, disgorgement, specific performance, emotional distress x2, repudiation x2, modification x2, impracticability x2, frustration x2, assignment x2, beneficiaries x2, conditions x3, parol evidence x3.
+- No Dibo-method or Crabby's question in R65 (not on the user's list this time). The user said "slides I've sent" but no new files came with the request; built from the topic list and earlier materials.
+- Caveats: my own computed figures; R353/R355/R356/R322/UCC 2-210 readings from memory. Files: work/k65a.py, k65b.py, k65_cands.py, k65_patch.py, build_k65.py.
