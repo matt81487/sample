@@ -540,3 +540,8 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 - R67 questions that violate this: Q35, Q36, Q43 (waiver, 60 days), and the Q44 slot if it still tests service mechanics. All published unchanged.
 - Civ Pro scope (user, 12/6, after R67 Q46): Rule 14 questions test only the outline rule: D brings in someone who owes D if D loses (contract, insurance, warranty, contribution); never required; "it was him, not me" is a defense; D's claim usually supplemental, 1367(b) does not block D; P's claim against a non-diverse third party in a diversity-only case is barred (Kroger). NO procedural timing (14 days, leave of court), no plaintiff-consent traps.
 - Defect to fix on request: R67 Civ Pro Q45, 46, 47, 59, 60 show a literal "\n\n" in the explanation (escaped newline). Published unchanged.
+
+## R69 (v617) — Contracts Midterm III + Civ Pro slides-only
+- Contracts MIDTERM III ONLY: 30 MC (Dibo x4, three-measure elections, Chicago Coliseum, Wartzman, Walser, Dusold, Harris, Osteen/Garcia, Lancellotti, Ventura, Herzog/Vogan/R317). No LD or SP (SP only on final). ~10 damages-measure Qs, 2-3 assignment/3PB. Substantial performance => no restitution.
+- Civ Pro 60 built ONLY from class slides (Weeks 1-12, joinder reviews, Erie, Semester Review). Service Qs = Mullane reasonableness only; Rule 14 = outline rule only. Two 500+ word long forms.
+- Next: Midterm II then Midterm I Contracts sets (30 Qs each) when material arrives.
