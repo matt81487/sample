@@ -545,3 +545,6 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 - Contracts MIDTERM III ONLY: 30 MC (Dibo x4, three-measure elections, Chicago Coliseum, Wartzman, Walser, Dusold, Harris, Osteen/Garcia, Lancellotti, Ventura, Herzog/Vogan/R317). No LD or SP (SP only on final). ~10 damages-measure Qs, 2-3 assignment/3PB. Substantial performance => no restitution.
 - Civ Pro 60 built ONLY from class slides (Weeks 1-12, joinder reviews, Erie, Semester Review). Service Qs = Mullane reasonableness only; Rule 14 = outline rule only. Two 500+ word long forms.
 - Next: Midterm II then Midterm I Contracts sets (30 Qs each) when material arrives.
+
+## R70 (v618) — Contracts MIDTERM II ONLY (30 Qs)
+Built from Midterm II cases (Crabby's, Lukaszewski, Hadley, Florafax, Rockingham, Maness, Jetz, Erlich, Zapata, Roth, Merry Gentleman), notes (9/28, 10/5, 10/12) and twens 10/7, 10/14. Heavy on employment (10 Qs) and LV+OL-CA-LA numerics. No Dibo (Midterm III material). Next: Midterm I set.
