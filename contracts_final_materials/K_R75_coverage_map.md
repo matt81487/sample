@@ -1,0 +1,206 @@
+# K_R75 coverage map (131 questions; set id k_r75, boot meta kr75, published v624)
+
+Each item maps to the question number(s) in the set. Questions were written as new-fact applications of the principle, not case facts.
+
+Caveats: R239 and R312-314 follow the Restatement text in the Midterm I illustrations file. Drako is mapped to the extra-replacement-salary (vacancy-rule) measure. Bob v. Al, Gas Station, Q5, Q6 and Abbie answers were not shown on slides; mine follow the rules (R254/R262, R265, R213/R214). Computed numbers are mine.
+
+
+## TWEN problem
+
+- Abner: Q113
+- Betty: Q63, Q108
+- Drako: Q107
+- Emily: Q90
+- Kanye: Q112
+- Kwame: Q115
+- Okoro: Q114
+- Sasha: Q99
+- Aranda: Q96
+- Laceni: Q76
+- Ramses: Q59
+- Hannibal: Q111
+- Meridian: Q105
+- Northstar: Q104
+- Oak Ridge: Q106
+- Riva Case: Q91
+- Sarah (DJ): Q98
+- AC Builders: Q100
+- Bad Employer: Q93
+- Carpet Trial: Q21, Q25
+- Dibo v. Musa: Q118
+- Mason County: Q97
+- Tire Station: Q101
+- Bob and Sarah: Q44
+- Garcia Family: Q116
+- Martha v. Leo: Q36
+- Toyota Motors: Q109
+- Apple v. Brian: Q103
+- Attorney Smith: Q88
+- Momo and Drake: Q18
+- Brian v. Google: Q102
+- Marcus and Betty: Q110
+- Columbia Builders: Q95
+- Michael and Sarah: Q89
+- Andrew and Charles: Q78
+- Lakeshore Promotions: Q117
+- Momo's Employment Breach: Q94
+- Vincent Development Group: Q75
+
+## Case
+
+- Jetz: Q96
+- Vogan: Q89
+- enXco: Q19
+- Dusold: Q119
+- Erlich: Q63
+- Hadley: Q59
+- Harris: Q67
+- Herzog: Q88
+- Joyner: Q1
+- Maness: Q62
+- Osteen: Q116
+- Walser: Q69, Q109
+- Zapata: Q64
+- Hornell: Q46
+- Lenawee: Q35
+- Sackett: Q37
+- Ventura: Q76
+- Crabby's: Q57, Q130
+- Florafax: Q58
+- Nanakuli: Q14
+- Sherrodd: Q13
+- Wartzman: Q68
+- Karl Wendt: Q27
+- City Stores: Q75
+- Frigaliment: Q2
+- Lancellotti: Q118
+- Luten Bridge: Q61, Q97
+- Barrie School: Q77
+- Coastal Steel: Q71
+- J.N.A. Realty: Q20
+- Roth v. Speck: Q65
+- Alaska Packers: Q7
+- Jacob & Youngs: Q36
+- Merry Gentleman: Q66
+- Truman L. Flatt: Q43
+- Chicago Coliseum: Q117
+- American Standard: Q60
+- Thompson v. Libby: Q11
+- Handicapped Children: Q94
+- Taylor v. State Farm: Q12
+
+## Restatement / UCC
+
+- R71: Q9
+- R73: Q7
+- R84: Q10
+- R89: Q8
+- R90: Q69
+- R152: Q34
+- R154: Q35
+- R201: Q3
+- R202: Q2, Q6, Q14
+- R204: Q4
+- R205: Q1
+- R206: Q5
+- R209: Q15
+- R210: Q15
+- R213: Q11, Q53
+- R214: Q12, Q18, Q54
+- R215: Q17
+- R216: Q16
+- R224: Q19
+- R225: Q19, Q21
+- R226: Q21
+- R227: Q26
+- R228: Q22
+- R229: Q20
+- R230: Q23
+- R235: Q36
+- R236: Q39
+- R237: Q37
+- R239: Q24
+- R241: Q36
+- R242: Q38
+- R243: Q39
+- R245: Q1, Q25
+- R250: Q43, Q44, Q55
+- R251: Q45
+- R252: Q47
+- R253: Q48
+- R254: Q49, Q123
+- R255: Q50
+- R256: Q51
+- R257: Q52
+- R261: Q27
+- R262: Q31, Q123
+- R263: Q30
+- R264: Q29
+- R265: Q32, Q56
+- R266: Q33
+- R269: Q28
+- R312: Q40
+- R313: Q41
+- R314: Q42
+- R317: Q78
+- R318: Q79
+- R321: Q80
+- R322: Q81
+- R323: Q82
+- R324: Q83
+- R328: Q84
+- R331: Q85
+- R332: Q86
+- R333: Q87
+- R344: Q66, Q68
+- R346: Q65
+- R347: Q57, Q93
+- R348: Q60
+- R349: Q109
+- R350: Q61, Q62, Q98, Q101
+- R351: Q59, Q106
+- R352: Q58
+- R353: Q63, Q108
+- R355: Q64
+- R370: Q70
+- R371: Q71, Q76, Q114
+- R373: Q71, Q116
+- R375: Q72
+- R376: Q73
+- R377: Q31, Q113
+- R384: Q74
+- UCC2-202: Q2, Q6, Q13
+- UCC2-609: Q46
+- UCC2-708: Q77, Q96, Q99, Q125, Q131
+- UCC2-714: Q119
+
+## Slide
+
+- IBM: Q129
+- Gana: Q126
+- Lila: Q128
+- Maya: Q120
+- Reva: Q124
+- Riva: Q91
+- Abbie: Q92
+- Amina: Q121
+- MI-Q5: Q53
+- MI-Q6: Q54
+- MI-Q9: Q55
+- Crabby: Q57
+- Dusold: Q119
+- Harris: Q67
+- MI-Q11: Q43
+- MI-Q12: Q44
+- Morgan: Q125
+- Walser: Q69
+- Wartzman: Q68
+- Bob v. Al: Q123
+- Hadley CFA: Q58
+- Michael VG: Q127
+- Gas Station: Q56
+- Handicapped: Q94
+- Bad Employer: Q93
+- Musa v. Hamilton: Q122
+- American Standard: Q60
+- Breaching RE Buyer: Q130
