@@ -560,3 +560,7 @@ Built from Midterm I cases (Joyner, Frigaliment, Alaska Packers, Thompson v. Lib
 ## R73 (12/6) — Contracts TWEN-style 50
 - K_R73: 50 application/numbers problems, 2-4 variants per TWEN problem (Toyota, Marcus & Betty, Hannibal, Kanye, Abner, Laceni/Okoro, Kwame, Vincent, Garcia, Lakeshore, Attorney Smith, Michael & Sarah, Emily, Andrew & Charles, Dibo) plus parol evidence, employee, LD, lost volume, Rockingham, owner completion cost.
 - Reading choices I made (verify against professor): non-breaching restitution = reasonable value; Dibo cost avoided = reasonable value − delay − (replacement − remaining price), Owen gets $0 after netting; Kwame sunk custom materials not avoided; reliance floors at $0 after proven loss.
+
+## K_R74 – Contracts midterm-style 50 (published v623)
+- Modeled on Spring 2023 Contracts II exam wording: 20 E.Q. damages questions (fired employee, quitting employee, builder repudiated, owner v. contractor, lost volume), 9 short numeric/conceptual (reliance, restitution, Pratt/Keller remedies), 21 non-damages (R250 x3, R256, 2-609, impracticability x3, frustration x2, modification x2, parol evidence x3, conditions, substantial performance, assignments/beneficiaries x4).
+- Caveats: computed numbers and Restatement readings are mine. Open items: Calumet reliance ($900k) left unfixed in K_R73 at user's request; Dibo/Marlon new-wealth netting ($14k vs $20k) undecided.
