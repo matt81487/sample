@@ -525,3 +525,8 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 - cp_r67: Civ Pro 60 modeled on past finals: two 500+ word long-form hypotheticals (Tamsin/Pike Drones; Duval/Northwind), Greenfield/Ferris joinder group, plus singles on SMJ, removal, PJ, service, venue, joinder.
 - Not yet used: the TWEN problem list the user pasted mid-round (Riva, Abbie/Columbia 71k/62k/7k, Bad Employer, Momo/Instagram, Sasha boat, Mason County, Aranda, AC Builders, Northstar, Okoro, Kwame, Hannibal, Kanye, Abner, Garcia, Lakeshore, Dibo v Musa, Susan/Sarah repudiation). Build R68 Contracts from these.
 - Numbers and Restatement readings are my own; verify against class materials.
+
+## R68 (published v615): Contracts 50, slide-length, application-only
+- User rules from R67 feedback: stems slide-length (~130-250 words), all application (no "why/what is the rule" questions), name-checked cases/R/UCC get at least one question each (not a group).
+- Covered: three-measure election (Verity), lost volume vs limited capacity (Brindle), employee GM + refused offer, reliance with salvage/overhead/proven loss, Dibo x2 groups, Mason, tire/DJ cover, employee second jobs, Oak Ridge, Kanye/Abner/Laceni/Garcia restitution, Kwame, Lakeshore reliance, Marcus/Betty election, Martha v. Leo, Sasha 2-708(2), Joan's Carpet, R250, Corbin, TPB (R302), assignment, Hadley x2, 2-609, Crabby consequential and buyer burden, R350, R352, R353, specific performance.
+- Not yet used from the TWEN list: AC Builders, Vincent (specific performance of indefinite lease), Bob & Sarah repudiation, Drako/Betty/Toyota, Hannibal, Andrew & Charles, Emily variants. All numbers and Restatement readings are mine; verify.
