@@ -551,3 +551,8 @@ Built from Midterm II cases (Crabby's, Lukaszewski, Hadley, Florafax, Rockingham
 
 ## R71 (v619) — Contracts MIDTERM I ONLY (30 Qs)
 Built from Midterm I cases (Joyner, Frigaliment, Alaska Packers, Thompson v. Libby, Taylor, Nanakuli, Enxco, J.N.A., Wendt, Lenawee, Jacob & Youngs, Sackett, Flatt, Hornell), Westlaw illustrations (R201-216, 71/73/89, 224-230, 237-243, 250-257, 261-269, 152/154, UCC 2-202/2-609) and class slides (Sally's Olive Oil, Mali, Rum Barrels, Car Payment, Tree Contract, Application, Record Deal, Benson Farm). Contracts is now split into Midterm I / II / III sets (R71 / R70 / R69).
+
+## R72 / CP_R70 (12/6) — published v621
+- K_R72: Contracts cumulative 60 (all three midterms). LV/OL/CA/LA groups (goods buyer cover, fired and quitting employee, lost volume, contractor repudiation), reliance in a losing contract, R377 breaching-party restitution, Dibo, R371, AC Builders, Barrie LD, penalty, SP (City Stores, Vincent, personal services), repudiation/2-609, assignment/TPB (Vogan, Herzog, R317, R311, delegation), M1 topics, impracticability/frustration, combo answers. Halvorsen facts corrected (market price given for May 10 and June 1).
+- CP_R70: Civ Pro 60 final-style (9 combo/all-of-the-above). 3 Erie, 1 Rule 12 waiver, Mullane x2.
+- Caveats: computed figures and Restatement readings are mine; marginal length tells remain on a few answers.
