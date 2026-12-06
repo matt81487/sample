@@ -556,3 +556,7 @@ Built from Midterm I cases (Joyner, Frigaliment, Alaska Packers, Thompson v. Lib
 - K_R72: Contracts cumulative 60 (all three midterms). LV/OL/CA/LA groups (goods buyer cover, fired and quitting employee, lost volume, contractor repudiation), reliance in a losing contract, R377 breaching-party restitution, Dibo, R371, AC Builders, Barrie LD, penalty, SP (City Stores, Vincent, personal services), repudiation/2-609, assignment/TPB (Vogan, Herzog, R317, R311, delegation), M1 topics, impracticability/frustration, combo answers. Halvorsen facts corrected (market price given for May 10 and June 1).
 - CP_R70: Civ Pro 60 final-style (9 combo/all-of-the-above). 3 Erie, 1 Rule 12 waiver, Mullane x2.
 - Caveats: computed figures and Restatement readings are mine; marginal length tells remain on a few answers.
+
+## R73 (12/6) — Contracts TWEN-style 50
+- K_R73: 50 application/numbers problems, 2-4 variants per TWEN problem (Toyota, Marcus & Betty, Hannibal, Kanye, Abner, Laceni/Okoro, Kwame, Vincent, Garcia, Lakeshore, Attorney Smith, Michael & Sarah, Emily, Andrew & Charles, Dibo) plus parol evidence, employee, LD, lost volume, Rockingham, owner completion cost.
+- Reading choices I made (verify against professor): non-breaching restitution = reasonable value; Dibo cost avoided = reasonable value − delay − (replacement − remaining price), Owen gets $0 after netting; Kwame sunk custom materials not avoided; reliance floors at $0 after proven loss.
