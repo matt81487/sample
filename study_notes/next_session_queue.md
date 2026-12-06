@@ -548,3 +548,6 @@ Found and fixed a bug: explanations that name wrong answers by letter ("C confus
 
 ## R70 (v618) — Contracts MIDTERM II ONLY (30 Qs)
 Built from Midterm II cases (Crabby's, Lukaszewski, Hadley, Florafax, Rockingham, Maness, Jetz, Erlich, Zapata, Roth, Merry Gentleman), notes (9/28, 10/5, 10/12) and twens 10/7, 10/14. Heavy on employment (10 Qs) and LV+OL-CA-LA numerics. No Dibo (Midterm III material). Next: Midterm I set.
+
+## R71 (v619) — Contracts MIDTERM I ONLY (30 Qs)
+Built from Midterm I cases (Joyner, Frigaliment, Alaska Packers, Thompson v. Libby, Taylor, Nanakuli, Enxco, J.N.A., Wendt, Lenawee, Jacob & Youngs, Sackett, Flatt, Hornell), Westlaw illustrations (R201-216, 71/73/89, 224-230, 237-243, 250-257, 261-269, 152/154, UCC 2-202/2-609) and class slides (Sally's Olive Oil, Mali, Rum Barrels, Car Payment, Tree Contract, Application, Record Deal, Benson Farm). Contracts is now split into Midterm I / II / III sets (R71 / R70 / R69).
