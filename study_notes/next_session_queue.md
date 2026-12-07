@@ -586,3 +586,5 @@ Built from Midterm I cases (Joyner, Frigaliment, Alaska Packers, Thompson v. Lib
 - K_R79 v634: Q20 explanation fixed; independent recompute of all K_R78/K_R79 numeric answers passed (27 checks).
 
 - K_R80 (v635): 50 more tough Contracts questions (grouped employment/repudiation/Dibo/lost-volume damages, beneficiaries/assignment, 17 rule questions, 7 numeric singles). Sources in contracts_final_materials/k80_src/. All numeric answers independently recomputed.
+
+- K_R81 (v636): 50 more Contracts, mostly damages (3 Crabby's land problems, TWEN-style builder/employment/lost-volume/reliance/restitution/UCC 2-706 and 2-712, Barrie School LD) plus Midterm I rules (R226, repudiation, R241, frustration, mistake, modification, Frigaliment, Corbin, Sherrodd), SP, R353, American rule, beneficiary/assignment. Sources in contracts_final_materials/k81_src/. All 27 numeric answers independently recomputed.
