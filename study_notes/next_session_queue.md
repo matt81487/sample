@@ -577,3 +577,8 @@ Built from Midterm I cases (Joyner, Frigaliment, Alaska Packers, Thompson v. Lib
 - Numeric stems run about 95-145 words (TWEN length), shorter than the 250-300 midterm E.Q. standard. Doctrine stems about 70-110 words.
 - Fall 2025 Civ Pro final already in app as civpro-fall25-final (60 Qs, verbatim, key checked 12/7; Q23 accepts A or D; Q53 and Q59 accept all).
 - Sources: contracts_final_materials/k78_src/. Boot: addKR78, createdAt +2155. Backups: bak/*.pre83.
+
+## K_R79 (v632, 12/7): 50 tough Contracts, whole semester
+- 25 grouped damages Qs: employee fired (LV/OL/LA/GM + rehire offer ignored), employee quits (LV/OL/CA/LA/GM), declined comparable job (non-overlapping income, distress, fees), UCC 2-708(1) x3, 2-708(2) lost volume x3, best election (expectation vs reliance vs restitution) x4.
+- 6 beneficiary/assignment Qs (R302 Vogan, R309, incidental, Herzog, R317, R318); 14 rule Qs (R201(2), Corbin, R84, R245, R237, R243, R263, R269, R266, SP, R90, R152, R351, R371); 5 numeric singles (Luten Bridge, Hadley, Walser, restitution, R377).
+- Group stems run about 190-230 words; the damages stems are shorter than the 250-300 standard. Sources: contracts_final_materials/k79_src/. Boot addKR79, createdAt +2156. Backups: bak/*.pre84.
