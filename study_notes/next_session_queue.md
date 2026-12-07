@@ -599,3 +599,6 @@ Built from Midterm I cases (Joyner, Frigaliment, Alaska Packers, Thompson v. Lib
 
 ## K_R84 (v640): twins of every TWEN problem and slide
 46 MC questions (38 TWEN twins + Breaching RE Buyer, Abbie's Breach, Riva v. Cartel, Q9 Susan, Q5 Hamilton/Walker, Crabby objectives, Crabby cont'd, Hadley CFA). TWEN twins match source word count and money-figure count (checked with src83.py; 38 TWEN twins are at or above source length). Slide twins were built from my partial transcriptions, so their lengths are unverified against the originals. Professor answers not seen (inferred): Breaching RE Buyer $51,500 (Crabby), Abbie's Breach, Q5 (B). The Bob/Sarah TWEN problem and slide Q12 are the same problem and share one twin.
+
+## K_R85 (v641): UCC appliance problems
+2 MC: dishwasher 2-714(2) as warranted vs. delivered ($4,800); washing machines 2-708(2) lost volume ($340). Added at the user's request.
