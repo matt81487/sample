@@ -133,3 +133,9 @@ Reference keys (my worked answers):
   - the seller must prove CP > FMV to collect LV; when the seller breaches, the buyer must prove FMV > CP;
   - consequential/incidental damages require foreseeability, reasonable certainty, and mitigation.
 - Use these MC formats: "Which answer is most accurate regarding X's legal rights...?" with 4 long-ish full-sentence choices.
+
+## STANDING RULE (user, 12/7): match the professor's word counts and number of figures
+Every Contracts question must match the professor's slides and problems in (1) word count and (2) number of dollar figures/facts, problem type by problem type. Model each new question on a specific professor problem of the same type and match that problem's length and figure count (examples: Mason County ~55 words and 4 figures; Sarah/Tire Station ~100 words; Oak Ridge/AC Builders/Hannibal 200-300 words with many figures; E.Q. slides 250-300 words, 2-4 traps).
+- Never shorter or thinner than the model problem. No padding with filler sentences; add real facts, figures and traps instead.
+- Before publishing, measure each stem's words and count its figures against the model, and report any shortfall to the user.
+- Known gaps in earlier sets: K_R80 and K_R81 group and rule stems run roughly 70-230 words. Retrofit only if the user asks.
