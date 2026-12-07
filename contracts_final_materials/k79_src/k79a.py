@@ -54,7 +54,7 @@ F5=("Sable Marine sells new motorboats at its dealership. It contracts to sell Q
 assert 52000-38000-1500==12500 and 12500+700==13200
 G(F5,[
 ("UCC 2-708(2): Loss Avoided","Which answer best states Sable's Loss Avoided from the sale to Reyes?",0,[49000,3000,12500],"For a lost-volume seller the second sale is an additional sale, not a substitute, so nothing is avoided: LA = $0.\n\nWhy not the others: $49,000 is the resale price; $3,000 is the price shortfall; $12,500 is the lost profit."),
-("UCC 2-708(2): profit","Which answer best states the profit, including reasonable overhead, that Sable would have made on the Quill sale?",12500,[14000,8500,9500],"$52,000 − $38,000 direct cost − $1,500 commission = $12,500. The fixed overhead is not deducted because it is incurred anyway.\n\nWhy not the others: $14,000 omits the commission; $8,500 also deducts the overhead; $9,500 deducts the overhead and counts the shortfall with the resale."),
+("UCC 2-708(2): profit","Which answer best states the profit, including reasonable overhead, that Sable would have made on the Quill sale?",12500,[14000,8500,9500],"$52,000 − $38,000 direct cost − $1,500 commission = $12,500. The fixed overhead is not deducted because it is incurred anyway.\n\nWhy not the others: $14,000 omits the commission; $8,500 also deducts the overhead; $9,500 subtracts the $3,000 price shortfall from the Reyes sale."),
 ("UCC 2-708(2): total","Which answer best states Sable's damages under § 2-708(2)?",13200,[10200,16200,12500],"Profit $12,500 + incidental $700 = $13,200. The lawyer's fee is not recoverable.\n\nWhy not the others: $10,200 subtracts the lawyer's fee; $16,200 adds it; $12,500 omits the incidental costs."),
 ])
 # ---- G6: best election ----

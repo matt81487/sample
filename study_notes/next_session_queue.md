@@ -583,3 +583,4 @@ Built from Midterm I cases (Joyner, Frigaliment, Alaska Packers, Thompson v. Lib
 - 6 beneficiary/assignment Qs (R302 Vogan, R309, incidental, Herzog, R317, R318); 14 rule Qs (R201(2), Corbin, R84, R245, R237, R243, R263, R269, R266, SP, R90, R152, R351, R371); 5 numeric singles (Luten Bridge, Hadley, Walser, restitution, R377).
 - Group stems run about 190-230 words; the damages stems are shorter than the 250-300 standard. Sources: contracts_final_materials/k79_src/. Boot addKR79, createdAt +2156. Backups: bak/*.pre84.
 - K_R79 fix (v633): Northwind CA = 11 x 6,500 = 71,500 (whole remaining term incl. vacancy month), GM 7,600. In-place fixKR79a patches Q8-10.
+- K_R79 v634: Q20 explanation fixed; independent recompute of all K_R78/K_R79 numeric answers passed (27 checks).
