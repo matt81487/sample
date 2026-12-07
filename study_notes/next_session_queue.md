@@ -591,3 +591,8 @@ Built from Midterm I cases (Joyner, Frigaliment, Alaska Packers, Thompson v. Lib
 - K_R81 fix (v637): Drako-type question corrected to the extra-salary convention: ($60,000 − $48,000) ÷ 12 × 11 = $11,000 (was wrongly $44,000). Applied in place via fixKR81a, attempts kept.
 
 - K_R82 (v638): 50 at professor length, every topic on the Week 13 final-review list covered at least once (twins of TWEN problems and slides, new names and figures). Mean stem 124 words (max 259). All 29 numeric answers independently recomputed. Sources in contracts_final_materials/k82_src/.
+
+## K_R83 (v639, 12/7): 50 on repeated misses
+- Built from the user's attempt history (db): most-missed topics were Disgorgement/Roth/Drako, Barrie liquidated damages, attorney's fees, Dibo, Election of remedies (prepaying buyer, losing contract, salvage), lost volume/2-708, reliance, modification R89, Crabby's.
+- Spring 2023 Exam III already exists as sets `exam-sp23-iii` and `k-spring23-exam3` (verbatim choices verified against the PDF). Their keys match my derivation except Q11 (set: C) and Q13 (set: A, which I now agree with: restitution not reduced by the loss; $75,000 − $15,000 − $50,000 = $10,000). Q11 is genuinely uncertain (R353 bodily harm vs. Erlich: harm flowing from distress).
+- Sources in contracts_final_materials/k83_src/.
