@@ -1,0 +1,28 @@
+Q("Under the old rule of Pennoyer v. Neff, Pat, a Florida resident, is driving through Georgia on a road trip when a process server hands her a summons in a suit filed in Georgia by a Georgia resident over a contract dispute arising in Florida. Pat has no other connection to Georgia. Under the old rule, did the Georgia court have power over Pat?",
+"Yes; under the old rule, personal service on a defendant physically present in the state gave the court power over her, whatever the claim.",
+["No; under the old rule a court had power only over a defendant domiciled in the state.",
+ "No; the claim arose in Florida, and the old rule required that the claim arise within the forum state.",
+ "Yes, but only if Pat's trip to Georgia was for business and not for personal travel.",
+ "No; the old rule required a defendant's written consent before a court had power over her."],
+"Under Pennoyer, a state had power over persons found within its borders and served there. The claim's location and the defendant's domicile were irrelevant.\n\nWhy not the others: domicile was not required; no relationship between claim and state was required; the purpose of the visit did not matter; consent was an alternative, not a requirement.","Rows 26–27")
+Q("Pell Co. is a Wisconsin company. It signs a contract with Quin, an Iowa citizen, that says: 'Any dispute under this contract must be litigated in the state courts of Iowa, and the parties consent to personal jurisdiction there.' Pell has no other contact with Iowa. Quin sues Pell in an Iowa state court for breach, and Iowa's long-arm statute reaches only a person who 'transacts business in this state or commits a tort in this state.' Pell did neither. Pell moves to dismiss for lack of personal jurisdiction. What is the best answer?",
+"Dismiss; the clause satisfies only the constitutional step, and because Pell did not trigger the limited long-arm statute, the first step fails.",
+["Deny the motion; the consent clause satisfies both the long-arm and constitutional steps, because consent overrides every limit on the court's power.",
+ "Deny the motion; Iowa's long-arm statute is irrelevant when the parties have agreed to a forum in writing.",
+ "Dismiss; a forum-selection clause is never enforceable against a defendant who did not draft it.",
+ "Deny the motion; the contract was signed by Quin, an Iowa citizen, which satisfies the long-arm statute."],
+"A consent or forum clause satisfies the constitutional step only. If the forum state's long-arm statute is limited and the defendant did not do any of the things it lists, the first step fails and there is no jurisdiction.\n\nWhy not the others: consent does not satisfy the statutory step; the long-arm is still relevant; clauses are enforceable between agreeing parties; the plaintiff's residence is not the defendant's act.","Rows 22–23, 40–41")
+Q("Tala, a citizen of Utah, sues Ume Corp., a citizen of Idaho, in federal court on a state-law claim. Her complaint alleges damages of $90,000 in good faith, and the claim is for injuries that could reasonably be worth that amount. After discovery, Ume shows that Tala's medical bills total only $40,000, and a jury awards $38,000. Ume then moves to dismiss for lack of subject matter jurisdiction, arguing that the amount in controversy was never over $75,000. What is the best answer?",
+"Deny the motion; the amount is judged by the plaintiff's good-faith claim at filing, and dismissal is proper only if it appears to a legal certainty that the claim is worth less.",
+["Grant the motion; a case must be dismissed whenever the final judgment is less than $75,000.",
+ "Grant the motion; the court measures the amount in controversy by the amount the jury awards.",
+ "Deny the motion, because the amount in controversy is irrelevant in a diversity case if the parties are diverse.",
+ "Grant the motion; the court should have dismissed the case as soon as Ume showed the medical bills."],
+"The amount in controversy is measured when the complaint is filed, by the plaintiff's good-faith claim, and the case is dismissed only if it appears to a legal certainty that the claim is for less than the minimum.\n\nWhy not the others: a lower judgment does not defeat jurisdiction; the jury award is not the test; the amount is required in diversity cases; the bills alone do not show legal certainty.","Rows 14–16")
+Q("Una sues Vik Co. in federal court on a state-law contract claim. Vik asserts a claim against Wex Co., another defendant that Una also sued, for indemnity if Vik is held liable to Una on the contract. Wex is a citizen of the same state as Vik. Which statement about Vik's claim against Wex is correct?",
+"It is a cross-claim under Rule 13(g), asserted against a co-party, and arises from the same transaction, so supplemental jurisdiction applies.",
+["It is a counterclaim under Rule 13(a), because Vik is a defendant and is asserting a claim against another defendant.",
+ "It is a third-party claim under Rule 14, because Vik is seeking reimbursement from Wex.",
+ "It is a permissive counterclaim, and the court lacks jurisdiction over it because Vik and Wex are citizens of the same state.",
+ "It is an intervention claim under Rule 24, because Wex was not originally a party to Vik's claim."],
+"A claim by one party against a co-party arising out of the same transaction is a cross-claim under Rule 13(g). Because it is part of the same case or controversy, § 1367(a) supplies jurisdiction, even though Vik and Wex share citizenship.\n\nWhy not the others: a counterclaim is against an opposing party; Rule 14 applies to a nonparty, not to someone already sued by the plaintiff; the claim is related, so jurisdiction exists; Wex is already a party.","Rows 14–16, 31–33")
