@@ -602,3 +602,6 @@ Built from Midterm I cases (Joyner, Frigaliment, Alaska Packers, Thompson v. Lib
 
 ## K_R85 (v641): UCC appliance problems
 2 MC: dishwasher 2-714(2) as warranted vs. delivered ($4,800); washing machines 2-708(2) lost volume ($340). Added at the user's request.
+
+## K_R86 (v642): 50 application questions on every listed final-review topic
+All MC, application only (no doctrine recall). Average stem 75 words, so shorter than the longest professor problems (200+).
