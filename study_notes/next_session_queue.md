@@ -584,3 +584,5 @@ Built from Midterm I cases (Joyner, Frigaliment, Alaska Packers, Thompson v. Lib
 - Group stems run about 190-230 words; the damages stems are shorter than the 250-300 standard. Sources: contracts_final_materials/k79_src/. Boot addKR79, createdAt +2156. Backups: bak/*.pre84.
 - K_R79 fix (v633): Northwind CA = 11 x 6,500 = 71,500 (whole remaining term incl. vacancy month), GM 7,600. In-place fixKR79a patches Q8-10.
 - K_R79 v634: Q20 explanation fixed; independent recompute of all K_R78/K_R79 numeric answers passed (27 checks).
+
+- K_R80 (v635): 50 more tough Contracts questions (grouped employment/repudiation/Dibo/lost-volume damages, beneficiaries/assignment, 17 rule questions, 7 numeric singles). Sources in contracts_final_materials/k80_src/. All numeric answers independently recomputed.
