@@ -589,3 +589,5 @@ Built from Midterm I cases (Joyner, Frigaliment, Alaska Packers, Thompson v. Lib
 
 - K_R81 (v636): 50 more Contracts, mostly damages (3 Crabby's land problems, TWEN-style builder/employment/lost-volume/reliance/restitution/UCC 2-706 and 2-712, Barrie School LD) plus Midterm I rules (R226, repudiation, R241, frustration, mistake, modification, Frigaliment, Corbin, Sherrodd), SP, R353, American rule, beneficiary/assignment. Sources in contracts_final_materials/k81_src/. All 27 numeric answers independently recomputed.
 - K_R81 fix (v637): Drako-type question corrected to the extra-salary convention: ($60,000 − $48,000) ÷ 12 × 11 = $11,000 (was wrongly $44,000). Applied in place via fixKR81a, attempts kept.
+
+- K_R82 (v638): 50 at professor length, every topic on the Week 13 final-review list covered at least once (twins of TWEN problems and slides, new names and figures). Mean stem 124 words (max 259). All 29 numeric answers independently recomputed. Sources in contracts_final_materials/k82_src/.
