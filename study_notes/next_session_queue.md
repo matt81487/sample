@@ -605,3 +605,6 @@ Built from Midterm I cases (Joyner, Frigaliment, Alaska Packers, Thompson v. Lib
 
 ## K_R86 (v642): 50 application questions on every listed final-review topic
 All MC, application only (no doctrine recall). Average stem 75 words, so shorter than the longest professor problems (200+).
+
+## K_R87 (v643): 20 more TWEN twins
+Joan, Bob/Sarah (unequivocal variant), Martha, Riva, Bad Employer, Momo employment, Columbia, Ramses, Aranda, Mason County, Sarah, Sasha, AC (offer exceeds LV, answer $0), Northstar, Oak Ridge, Betty, Toyota, Hannibal, Dibo, Kwame. Word and figure counts matched to source.
