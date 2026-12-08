@@ -618,3 +618,4 @@ Joan, Bob/Sarah (unequivocal variant), Martha, Riva, Bad Employer, Momo employme
 - `cp_green_short2`: 60 fresh short Qs (multi-party SMJ, impleader, counterclaims, joinder, removal, Rule 12, PJ, venue, Erie). `cp_green_long3`: 3 long fact patterns (L1 ~529, L2 ~517, L3 ~521 words), 7 Qs each. Letters balanced.
 - Answer-length tell removed by shortening correct choices (tail-padding wrong choices produced redundant clauses; dropped).
 - Casebook-level points: §1367(b) and Rule 24 intervenor, Walden, Burnham, Mallory, Temple v. Synthes, Hanna.
+- CP4: 60 new Civ Pro Qs (set cp_green_new60, K_CP4); letters 12 each; some correct answers still ~30-40 chars longer than longest distractor.
