@@ -613,3 +613,8 @@ Joan, Bob/Sarah (unequivocal variant), Martha, Riva, Bad Employer, Momo employme
 - Set id `cp_green_mashup` (60 Qs, A-E, fixedOrder): Block A (7 Qs, SMJ/joinder/removal, ~590-word facts), Block B (6 Qs, PJ, ~570 words), 47 short 1-2 Q patterns. Letters 12 each.
 - Sources in civ_pro_materials/cp1_src. Casebook-only point (not in outline): stateless U.S. citizen domiciled abroad cannot sue in diversity (Newman-Green).
 - Not yet covered: forum non conveniens, 12(b)(5) service, class actions.
+
+## CP2 + CP3 (v645)
+- `cp_green_short2`: 60 fresh short Qs (multi-party SMJ, impleader, counterclaims, joinder, removal, Rule 12, PJ, venue, Erie). `cp_green_long3`: 3 long fact patterns (L1 ~529, L2 ~517, L3 ~521 words), 7 Qs each. Letters balanced.
+- Answer-length tell removed by shortening correct choices (tail-padding wrong choices produced redundant clauses; dropped).
+- Casebook-level points: §1367(b) and Rule 24 intervenor, Walden, Burnham, Mallory, Temple v. Synthes, Hanna.
