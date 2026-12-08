@@ -608,3 +608,8 @@ All MC, application only (no doctrine recall). Average stem 75 words, so shorter
 
 ## K_R87 (v643): 20 more TWEN twins
 Joan, Bob/Sarah (unequivocal variant), Martha, Riva, Bad Employer, Momo employment, Columbia, Ramses, Aranda, Mason County, Sarah, Sasha, AC (offer exceeds LV, answer $0), Northstar, Oak Ridge, Betty, Toyota, Hannibal, Dibo, Kwame. Word and figure counts matched to source.
+
+## CP1 (Civ Pro Green-style mashup, v644)
+- Set id `cp_green_mashup` (60 Qs, A-E, fixedOrder): Block A (7 Qs, SMJ/joinder/removal, ~590-word facts), Block B (6 Qs, PJ, ~570 words), 47 short 1-2 Q patterns. Letters 12 each.
+- Sources in civ_pro_materials/cp1_src. Casebook-only point (not in outline): stateless U.S. citizen domiciled abroad cannot sue in diversity (Newman-Green).
+- Not yet covered: forum non conveniens, 12(b)(5) service, class actions.
