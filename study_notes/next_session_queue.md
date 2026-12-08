@@ -619,3 +619,4 @@ Joan, Bob/Sarah (unequivocal variant), Martha, Riva, Bad Employer, Momo employme
 - Answer-length tell removed by shortening correct choices (tail-padding wrong choices produced redundant clauses; dropped).
 - Casebook-level points: §1367(b) and Rule 24 intervenor, Walden, Burnham, Mallory, Temple v. Synthes, Hanna.
 - CP4: 60 new Civ Pro Qs (set cp_green_new60, K_CP4); letters 12 each; some correct answers still ~30-40 chars longer than longest distractor.
+- CP5/CP6: 60 full-length finals-style Qs (cp_green_fin60, K_CP5) + 2 long patterns x7 (cp_green_long2, K_CP6). Grounded in Green's 2026 slide decks (Erie via purpose/outcome tests; Hanna; transient = willing presence; consent cannot override long-arm). Some correct answers still 35-65 chars longer than longest distractor.
