@@ -620,3 +620,4 @@ Joan, Bob/Sarah (unequivocal variant), Martha, Riva, Bad Employer, Momo employme
 - Casebook-level points: §1367(b) and Rule 24 intervenor, Walden, Burnham, Mallory, Temple v. Synthes, Hanna.
 - CP4: 60 new Civ Pro Qs (set cp_green_new60, K_CP4); letters 12 each; some correct answers still ~30-40 chars longer than longest distractor.
 - CP5/CP6: 60 full-length finals-style Qs (cp_green_fin60, K_CP5) + 2 long patterns x7 (cp_green_long2, K_CP6). Grounded in Green's 2026 slide decks (Erie via purpose/outcome tests; Hanna; transient = willing presence; consent cannot override long-arm). Some correct answers still 35-65 chars longer than longest distractor.
+- CP7: 60 tough Civ Pro Qs (cp_green_tough60, K_CP7): 46 standard + 2 long patterns (521/516 words) x 7 Qs; grounded in Green's slides; correct answers up to ~60 chars longer than longest distractor on 19 Qs.
