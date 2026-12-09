@@ -621,3 +621,10 @@ Joan, Bob/Sarah (unequivocal variant), Martha, Riva, Bad Employer, Momo employme
 - CP4: 60 new Civ Pro Qs (set cp_green_new60, K_CP4); letters 12 each; some correct answers still ~30-40 chars longer than longest distractor.
 - CP5/CP6: 60 full-length finals-style Qs (cp_green_fin60, K_CP5) + 2 long patterns x7 (cp_green_long2, K_CP6). Grounded in Green's 2026 slide decks (Erie via purpose/outcome tests; Hanna; transient = willing presence; consent cannot override long-arm). Some correct answers still 35-65 chars longer than longest distractor.
 - CP7: 60 tough Civ Pro Qs (cp_green_tough60, K_CP7): 46 standard + 2 long patterns (521/516 words) x 7 Qs; grounded in Green's slides; correct answers up to ~60 chars longer than longest distractor on 19 Qs.
+
+## CP8 (v649): "Civ Pro: 60 hard outline-only questions with wrinkles"
+- 46 standalone + 2 long fact patterns (Okafor/Kestrel 523 words, Q A-G; Odegaard/Brightline 504 words, Q H-N). 12 of each letter.
+- Rules limited to the Attack Outline / Decision Trees / Joinder sheets. Erie: 2 questions only (8-44 Van Dusen, N Guaranty Trust).
+- Casebook-note items in the outline: stateless citizen (8-2), Mallory (8-27).
+- Decision Tree row for 24(b) permissive intervention was avoided (outline says not on the exam).
+- Open: 5-12 (30-day removal clock, not in outline) still in CP5 pending user decision.
