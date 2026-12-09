@@ -1,0 +1,1219 @@
+     Civil Procedure I - Professor Sonia Bychkov Green
+              JD 411-43790 AND JD 411-43791
+                     April 29, 2021, 2PM
+4.5 hours allotted; exam should be doable within 3 hours
+
+
+
+The exam in full is below. Answers and explanations follow each
+question (in red).
+ 1.     When analyzing whether a federal court has subject matter jurisdiction, which of
+        the following is/are relevant?
+
+        A.     The Constitution.
+        B.     Federal Statutes.
+        C.     State long-arm statutes.
+        D.     All of the above.
+        E.     Answers A and B are both correct.
+
+E is the best answer because A and B are correct. The Constitution gives the parameters
+of the power of the federal courts, and the federal statutes (most notably 28 USC §1331
+and 28 USC §1332) refine that.
+
+
+ The following facts are for questions 2 and 3 only.
+ Gob Bluth is a popular magician in California, where he has lived his whole life. He has
+ published several manuals on the secrets of magic. Davey Brassfield is a budding
+ magician who published his own manual years ago, in Nevada, where he lives.
+ Reading Gob’s manual, Davey realizes that some of the ideas are the same as his.
+ Davey sues Gob in a state court in California. In the suit, Davey alleges that Gob
+ violated Federal Copyright Laws when he stole Davey’s ideas.
+
+ Gob would like to remove the case to a federal court. Which of the following is correct?
+
+        A.     Gob can remove it because it raises a federal question.
+        B.     Gob cannot remove it because he is from California.
+        C.     Davey can remove it because he filed suit.
+        D.     Gob can remove it but only if the amount in controversy is met.
+        E.     Answers A, C, and D are all correct.
+
+
+
+A is the best answer because Gob would be the one who wants to remove it, and the
+basis of the suit if federal law. Recall that removal is possible IF defendant can prove one
+of the two original bases of SMJ: federal question or diversity.
+ 3.     Please use the same facts that are in question 2.
+        Regardless of how you answered question 2, consider this: If Gob can remove it,
+        to which court would the case be removed?
+
+        A.     The nearest Federal District Court in Nevada.
+        B.     Another state court in California.
+        C.     The nearest Federal District Court in California.
+        D.     Answers A and C are both correct.
+        E.     None of the above.
+
+C is the best answer because that is what 28 USC §1446 provides.
+
+
+ 4.     What long arm statute will be used by the Southern District of New York (a
+        federal district court located in the state of New York)?
+
+        A.     The New York State Long Arm Statute.
+        B.     The Federal Court Long Arm Statute.
+        C.     The Long Arm Statute of the place that plaintiff is from.
+        D.     The Long Arm Statute of the place where defendant was served with
+               process.
+        E.     Answers C and D are both correct.
+
+A is the best answer. A federal court will borrow the long arm statute of the state where it
+sits. (FRCP 4)
+ 5.       Society10 is a company based in Illinois that sells online various items imprinted
+ with art made by artists all over the world. The artists have contracts with Society10
+ that specify what percentage they get whenever something is purchased from the site.
+ Assume that the US Congress passes legislation that prohibits this kind of contract
+ between websites and artists, called the “Artist Protection Act” (APA): let’s assume that
+ lobbying was done, and Congress was convinced that these kinds of agreements take
+ advantage of artists. Victory is an artist domiciled in Illinois whose work is sold through
+ Society10: her work is known for its representation of modern motherhood. After the
+ legislation is passed, Society10 stop paying her. Victory sues in the Northern District of
+ Illinois (NDIL) (a federal court) arguing that there is a breach of contract: a state law
+ claim. Victory knows that Society10 will almost certainly use the APA as its defense.
+ Society10 files a motion to dismiss for lack of subject matter jurisdiction. Which pf the
+ following is the likeliest result?
+
+          A.     The District Court has subject matter jurisdiction through federal question
+                 because the APA – a federal law- is involved.
+         B.      The District Court will decide whether it has subject matter jurisdiction
+                 after seeing if Society10 in fact raises the APA in its defense.
+         C.      The District Court might have subject matter jurisdiction if the lawsuit ends
+                 up focusing mostly on the APA.
+         D.      The District Court does not have subject matter jurisdiction through
+                 diversity or federal question.
+         E.       The District Court has subject matter jurisdiction through diversity
+                 andfederal question.
+D is the best answer because on these facts there is not enough to prove diversity
+or federal question. Recall that the issue of federal law must arise in the complaint:
+the fact that it will come up in the answer is not relevant in deciding whether there is
+a federal question.
+
+ 6.       Venue is a doctrine that applies in which way within the federal court system?
+
+          A.    If venue is improper, the case can be transferred to state court.
+          B.    If venue is improper, the case can be dismissed under Rule 12.
+          C.    Even if venue is proper, the case can be dismissed for venue problems.
+          D.    Even if venue is proper, the case can still be transferred to another district
+ court.
+          E.    Answers B and D are both correct.
+
+E is the best answer. There are two main ways that venue can be used: one is dismissal
+(FRCP12) and the other is transfer (28 USC §1391).
+ 7.     Corynna is a wine supplier who is suing a local restaurant, The Lathrop, in
+        federal court for not paying the bills she sent. The restaurant is about to close
+        permanently and has very limited funds. Hallwein is a company that also
+        supplied wine to that restaurant, and they learn of the lawsuit. Assume Hallwein
+        would like to intervene in the suit. Assume that there is diversity and the amount
+        for which Corynna is suing is $200,000. Which of the following must Hallwein
+        prove if it wants to intervene as of right?
+
+        A.     That Hallwein has an interest in the suit and the interest is at risk.
+        B.     That Hallwein’s intervention is timely.
+        C.     That Corynna is not adequately representing Hallwein’s interest.
+        D.     All of the above.
+        E.     None of the above: Hallwein can intervene because of diversity.
+
+D is the best answer. Answers A-C list the elements that are required for intervention
+(FRCP 24).
+
+ 8.     Now, let’s give The Lathrop a different problem. Let’s assume that the Lathrop
+        had an exclusive contract with Corynna to be their only provider of wines. After
+        years of working with Corynna, The Lathrop makes a new agreement with
+        Hallwein to be a supplier of all alcohol, including wine. Let’s say that Corynna is
+        able to sue The Lathrop properly, in federal court for breach of contract. Given
+        their predicament, what could the restaurant attempt to do?
+
+        A.     Bring a motion to dismiss under Rule 12 for lack of subject matter
+               jurisdiction, because not all the necessary parties are in the suit.
+        B.     Bring a motion under Rule 19 to require Corynna to add Hallwein.
+        C.     Bring a motion to dismiss under Rule 12, arguing that pursuant to Rule 19
+               not all of the necessary parties are in the suit.
+        D.     Bring a motion to dismiss under Rule 12 for lack of personal jurisdiction
+               arguing that there are no minimum contacts.
+        E.     A and D are both good options.
+
+
+C is the best answer because this creates the exact situation that we discussed as
+“compulsory joinder”. FRCP 12 allows for a motion to dismiss, and FRCP defines what is
+needed.
+ 9.     Which of these statements best captures the old rule for personal jurisdiction
+        (also known as the Pennoyer rule)?
+
+        A.     Personal jurisdiction is proper if defendant was physically present in the
+               state while served with process or his property in the state was seized
+               after the start of the lawsuit.
+        B.     Personal jurisdiction is proper if defendant was physically present in the
+               state while served with process or his property in the state was seized
+               prior to the start of the lawsuit.
+        C.     Personal jurisdiction is proper if defendant has minimum contacts with the
+               forum.
+        D.     Personal jurisdiction is proper if defendant was physically present in the
+               state while served with process or his property in the state was seized
+               after the start of the lawsuit or defendant knew that he could be sued
+               there.
+        E.     Personal jurisdiction is proper if defendant was physically present in the
+               state while served with process or his property in the state was seized
+               prior to the lawsuit or it was reasonably foreseeable that he could be sued
+               there.
+
+B is the best answer because it correctly states the old rule from Pennoyer.
+
+ 10.    Assume that four separate and different lawsuits are brought in the Southern
+        District of Illinois (a federal court). In each one, plaintiffs allege only claim for
+        negligence (a state law claim). The amount in controversy is met in each case for
+        each plaintiff.
+                 Suit 1: One Plaintiff from Illinois, and one defendant from New York.
+                 Suit 2: Four plaintiffs (three from Illinois and one from Nebraska) and two
+        defendants (both from Nebraska)
+                 Suit 3: One plaintiff from Illinois, and one defendant who is a permanent
+        resident of the US, living in Texas.
+                 Suit 4: One plaintiff from Illinois, and three defendants from Canada.
+        In all four suits a motion is filed to dismiss for lack of subject matter jurisdiction. In
+        all four suits, plaintiffs argue that there is subject matter jurisdiction because of
+        diversity. In which of the suits will the motion to dismiss fail, and the court find
+        that there is subject matter jurisdiction through diversity?
+
+        A.     Suit 1 only.
+        B.     Suit 2 only.
+        C.     Suits 1 and 2.
+        D.     Suits 1,2, and 3.
+        E.     Suits 1, 3, and 4.
+
+
+E is the best answer because if we assume that the amount in controversy is met (as
+stated above) then all three of the suits in answer E satisfy diversity of parties. (Note that
+the question asked when the motion to dismiss will fail, and diversity jurisdiction exist.)
+ 11.    Wanesa is a busy working mom in Chicago, where she has lived for the last ten
+        years. She is invited to apply for a dream job in Pittsburgh. Wanesa decides
+        that it would be safer to drive to Pittsburgh for COVID safety reasons, and she
+        sets out on the seven-hour drive. On the drive, she stops very briefly near the
+        Rock and Roll Hall of Fame in Cleveland, Ohio. She has never been to Ohio
+        before. Unbeknownst to her, a former work associate of hers has a suit that she
+        wants to file. She finds out from following Wanessa on Instagram that Wanessa
+        is headed for Ohio. She files her complaint that day in Ohio, and has a process
+        server waiting for Wanessa near the Rock and Roll Hall of Fame. Wanessa is
+        served in Ohio. Does Ohio have personal jurisdiction over Wanesa, and why/why
+        not?
+
+        A.     No. The physical assertion of power through service of process – the
+               “grab the person” rule from Pennoyer -- disappeared when the modern
+               test was created.
+        B.     No. Personal jurisdiction requires minimum contacts, and if she does not
+               have other contacts with the state, then she did not purposefully avail
+               herself of being in the state.
+        C.     Answers A and B are both correct.
+        D.     Yes. Physical presence at time of service is enough of a contact to
+               warrant personal jurisdiction.
+        E.     Maybe. It depends on whether she has other contacts with the state.
+
+
+D is the best answer because it most accurately describes the rule for transient
+jurisdiction. Note that this type of jx does not require any additional contacts: the only
+requirement is that Def was in the forum state when Def was served with process.
+ 12.   The following facts are for questions 12 and 13 only.
+       Joey Bee is a businessman whose company takes over office space in the Sears
+       Tower (it will always be the Sears Tower) in Chicago from the company that had
+       been there before. The older company was called “Presidential Time” and they
+       created top of the line watches that sold for thousands, and sometimes hundreds
+       of thousands of dollars. The owners were also known collectors of historical
+       timepieces. Presidential Time had to leave the space in a hurry, and they did not
+       get to do a final look through all of the offices to make sure that no personal
+       property had been left behind. To protect themselves, they asked Joey’s company
+       to sign an agreement that stated that any personal property found on the premises
+       would be returned to the property owners. Joey moves in the corner office, which
+       he knows had been occupied by Presidential Time’s most recent CEO, Barry, and
+       his predecessor, Billy. Moving the massive desk in the room, he finds a unique
+       pocket watch left behind. Joey knows that it is not his. Joey consults with his friend
+       Peter, an expert appraiser, who estimates its value to be between $90,000 and
+       $100,000. Joey works in Illinois, but is a citizen of Delaware. Barry is a citizen of
+       Illinois. Billy is a citizen of Arkansas.
+       Which of these describes the issue for Joey?
+
+       A.     If Joey returns the watch to Billy, Barry might sue him.
+       B.     If Joey does nothing, and keeps the watch, Barry or Billy might sue him.
+       C.     If Joey returns the watch to Barry, Billy might sue him.
+       D.     All of the above.
+       E.     None of the above.
+
+
+D is the best answer because it best captures all the problems that Joey might face (and
+why, eventually, he may want to bring an interpleader action).
+ 13.   Please use the same facts that are in question 12.
+       If Joey decides that he cannot sit by and do nothing, what would be a legal action
+       he could take in federal court??
+
+       A.     Joey could sue Billy, and implead Barry.
+       B.     Joey could sue Billy, and then wait for Billy to argue that Barry is a
+              necessary party.
+       C.     Joey has no recourse because he has no claim against either Barry or
+              Billy.
+       D.     Joey could bring an interpleader action against Billy and Barry.
+       E.     Joey could sue Billy and hope that Barry can intervene in the suit.
+
+D is the best answer because interpleader gives Joey the easiest procedural solution.
+
+
+ 14.   Ruth (a citizen of Missouri) has a clam that she wants to bring against business
+       partners Marty and Wendy for a storage shed she bought from them. Marty
+       resides in Chicago, which is in the Northern District of Illinois. Wendy resides in
+       East St. Louis, Illinois, which is in the Southern District of Illinois. The shed was
+       designed in California, and parts came from Montana.
+       If Ruth wants to sue in federal court, where should she file suit so that she can
+       certain that the case will not be dismissed for improper venue?
+
+       A.     The Northern District of Illinois.
+       B.     The Southern District of Illinois.
+       C.     Any federal district court in California or Montana.
+       D.     All of the above are correct.
+       E.     Answers A and B are both correct.
+
+
+E is the best answer because under the venue statute (28 USC §1391), venue is proper in
+any district where any defendant lives as long as all defendants live in the same state.
+ 15.    What can a Defendant not assert on a 12B (FRCP) Motion to Dismiss?
+
+        A.     There is no subject matter jurisdiction.
+        B.     Venue is improper.
+        C.     Plaintiff failed to bring all of the necessary parties into the suit.
+        D.     Plaintiff is liable to defendant on a counterclaim.
+        E.     There is no personal jurisdiction.
+
+D is best here because all of the other assertions CAN be made on a Rule 12B Motion to Dismiss.
+
+ 16.    Sheela is a lawyer who represents authors. One of her clients is Bretta, who
+        wrote an inspiring book about cat rescue in the United States. Bretta is planning
+        to sue two defendants in federal court: each of them wrote a book that closely
+        mirrors a book that Bretta had written, and she plans to allege copyright
+        infringement. One of the defendants wrote the book under her real name, and
+        her address can easily be found. The other one wrote the book under a
+        pseudonym, and there is nothing to indicate the real name of the author. Which
+        of the statements below best expresses the rules about the notice that Saarah
+        must provide to each defendant when she bring the lawsuit?
+
+        A.     Sheela needs to provide notice that correlates with how much information
+               she has about each one, which could mean that she has to provide
+               different types of notice to the two defendants.
+        B.     Sheela needs to provide minimal notice to both since one of them is hard
+               to find. Publication in a newspaper will suffice.
+        C.     Sheela must serve each one personally at his home address.
+        D.     Sheela needs to provide notice to the defendant whose address she
+               knows, but does not need to provide notice at all to the other defendant.
+        E.     Sheela needs to comply with whatever the state court rules are about
+               notice.
+
+A is the best answer. For each defendant, plaintiff must give as much notice as practical
+given how much information about the defendant.
+
+ 17.    In analyzing personal jurisdiction, what can be said about the analysis that would
+        be done by a state court in Illinois compared to a federal court in Illinois?
+
+        A. The Illinois state court will only consider the Illinois long arm statute.
+        B. The federal court will only consider the Illinois long arm statute.
+        C. Answers A and B are both correct.
+        D. Both courts will consider the Illinois long arm statute and whether personal
+           jurisdiction is constitutional.
+        E. Both courts will only ask whether there are minimum contacts.
+
+
+D is the best answer. Federal courts do not have their own long arm statutes, and they
+just borrow the long arm of the state where they sit. Both courts need to comply with the
+constitutional limitations.
+ 18.    The following facts are for questions 18 and 19 only.
+
+        Duncan is a college senior who has been in Missouri for his four years of college.
+        When he went there, he planned to come back to Illinois. Duncan left Missouri for
+        a semester to study in London, but then returned. Duncan has plans to work for
+        a film studio in Chicago after graduation. Eli is a friend of Duncan’s who was in
+        London with him: while they were there, Duncan forgot he was supposed to drive
+        on the left side, and accidentally hit Eli’s rental car with his own rental car.
+
+        Why might it matter whether Duncan is domiciled in Missouri or Illinois?
+
+        A.     It might matter for where he is allowed to sue, since he can only sue
+               where he is domiciled.
+        B.     It might matter for diversity jurisdiction, if Eli wants to sue him in a federal
+        court.
+        C.     It might matter for personal jurisdiction, if Eli wants to argue that Duncan
+               can be sued in either state for something that he did not do in that state.
+        D.     All of the above.
+        E.     Answers B and C are both correct.
+
+E is the best answer. Domicile matters for diversity jurisdiction and for general personal
+jurisdiction. However, a plaintiff is not limited by his own jurisdiction for where he can sue.
+
+ 19.    Please use the same facts that are in question 18.
+
+        Which is the best description for what a court would be likely to decide about
+        Duncan’s domicile?
+
+        A.     His domicile is Missouri because he has physical presence there and has
+               lived there for four years.
+        B.     His domicile is both Illinois and Missouri because he has been present in
+               both.
+        C.     His domicile is Illinois because it never changed to Missouri.
+        D.     His domicile is London, which is where he lived most recently.
+        E.     He does not have a domicile.
+
+
+C is the best answer. Domicile is never easy to determine but here, it doesn’t look like
+Duncan achieved intent to remain in Missouri.
+ 20.   How do general (personal) jurisdiction and diversity (subject matter) jurisdiction
+       compare or differ when it comes to corporations?
+
+       A.     A corporation is a citizen of the forum where it has continuous and
+              systematic connections, which can be all fifty states. but is only can be
+              subject to general jurisdiction where it is incorporated and has its principal
+              place of business.
+       B.     A corporation can be subject to general jurisdiction anywhere it has
+              continuous and systematic connections, which could theoretically be all
+              fifty states, but for diversity, is only a citizen of the states where it is
+              incorporated and has its principal place of business, which would be two
+              at most.
+       C.     A corporation can be subject to general jurisdiction anywhere it has
+              continuous and systematic connections, which could theoretically be all
+              fifty states, but for diversity, is only a citizen of the state where it is
+              incorporated, which can only be one state.
+       D.     A corporation, for diversity purposes, is a citizen of the state where it is
+              incorporated, and is subject to general jurisdiction only in that forum.
+       E.     A corporation, for diversity purposes, is a citizen of the forum where it has
+              continuous and systematic contacts, which is only one state at most, and
+              is subject to general jurisdiction in that state as well.
+
+
+B is the best answer. As we discussed in class, it wouldn’t make sense to broaden
+diversity to the point of including any place where a corporation has connections because
+that could really limit how diversity jurisdiction is used.
+ 21.    The following facts are for questions 21, 22, and 23 only.
+        Jacqui’s Bistro is a French bistro in Wisconsin, and they source many of their
+        fresh ingredients from local suppliers. They get fresh tomatoes from two different
+        local farms: Frog Farms and Nate’s Farm. Jacqui’s Bistro has a contract with
+        Frog Farms, where Frog Farms promises to indemnify (cover) them in case of
+        any lawsuits. With Nates’s Farm, Jacqui’s Bistro does not have a written contract
+        that specifies that.
+        Jacqui’s Bistro makes amazing tomato and mozzarella sandwiches on fresh
+        baked bread, and they have never had complaints. One day though, Jacqui’s
+        Bistro sells a number of sandwiches, and some customers have issues.
+        Hughes Jackcat is a customer who eats one of the sandwiches and falls quite ill.
+        He needs to be treated at a hospital, and loses one week of work. Hughes is a
+        prominent businessman who earns so much money that even a week without
+        work costs him well over $100,000. After he recovers, Hughes sues Jacqui’s
+        Bistro in a federal district court in Wisconsin. Which of the following is accurate
+        about what Jacqui Bistro can do once they are sued?
+
+        A.     They can implead Frog Farms and Nate’s Farm without any issues, since
+               one of them must be at fault.
+        B.     They can most likely implead Frog Farms because the contract creates a
+               legal connection, but cannot implead Nate’s Farm under any
+               circumstances.
+        C.     They cannot implead either one because they cannot prove that either
+               supplier did anything wrong.
+        D.     They can most likely implead Frog Farm’s because the contract creates a
+               legal connection, and may be able to implead Nate’s farm if the relevant
+               law includes a theory of implied warranty.
+        E.     They can implead Nate’s farm only because the contract with Frog Farms
+               would prevent impleader.
+
+
+D is the best answer. Don’t forget that impleader itself does not create a legal connection.
+The legal connection has to exist first. It’s easy to see if there is a contract but if there’s
+not there might still be a theory of liability that would allow for impleader.
+ 22.   Please use the same facts that are in question 21.
+
+       Let’s assume that Jacqui’s Bistro settles the suit with Hughes Jackcat without
+       trying to implead Frog Farms or Nate’s Farm. If Jacqui’s Bistro is considering
+       suing either supplier in a later suit, is there any implication to the fact that
+       Jacqui’s Bistro did not implead them in the original suit.?
+
+       A.    Yes, because it was a compulsory counterclaim, they had to implead
+       them.
+       B.    Yes, because now they lose the right to bring suit against them.
+       C.    No, because unlike some counterclaims, impleader is not compulsory.
+       D.    No, because there is no evidence that either supplier was liable.
+       E.    A and B are both correct.
+
+
+C is the best answer. Impleader is never compulsory.
+ 23.    Please use the same facts that are in question 21.
+
+        Let’s assume that Jacqui’s Bistro is convinced that the bad tomatoes came from
+        Frog Farms. Jacqui’s sues Frog Farms in federal court. Frog Farms, however,
+        has better records and knows that they did not supply any tomatoes to Jacqui’s
+        the week that the bad tomatoes were used: Frog Farms is quite sure that the bad
+        tomatoes came from Nate’s Farm and not them. What can Frog Farms do with
+        that information?
+
+        A.     Frog Farms can argue that in their defense.
+        B.     Frog Farms can implead Nate’s farm.
+        C.     Frog Farms can use that to bring a counterclaim against Jacqui’s Bistro.
+        D.     All of the above.
+        E.     Answers A and B are both correct.
+
+A is the best answer. That argument that’s part of the defense but it is not grounds for
+impleader.
+
+ 24.    If a plaintiff has a cause of action that she can bring under a federal statute, what
+        is the minimum “amount in controversy” that she would need to allege to avoid
+        dismissal in federal court for lack of subject matter jurisdiction?
+
+        A.     $75,000.00
+        B.     75,000.01.
+        C.     $75,001.00
+        D.     $100,000.
+        E.     There is no minimum.
+
+
+E is the best answer.   Federal question has no minimum amount.
+ 25.    The following facts are for questions 25 and 26 only.
+        Lizzie Corp. and the JonRe Partnership enter into a contract. Lizzie Corp. is one
+        the nation’s leading designers of home décor used to stage houses for sale, and
+        the JonRe Partnership plans to buy them in an amicable deal that works well for
+        both sides. Lizzie Corp. is an Illinois Corporation, but their products are sold in
+        showrooms all over the country, and online, in each state. The JonRe
+        Partnership is based in Michigan. Lizzie Corp. lawyers draft a contract for the
+        sale. For this question, let’s assume that the lawyers include the following
+        provision: “Any litigation about this contract will be brought in the courts of
+        Illinois”. Why might the lawyers include this provision?
+
+        A.     Since Lizzie Corp. is a national company, its lawyers might be concerned
+               that Lizzie Corp. could be subject to general jurisdiction anywhere and
+               they want to limit that.
+        B.     The lawyers would like Lizzie Corp. to be able to plan for potential lawsuits
+               and so they hope to define where a suit can be brought.
+        C.     It is likely the most convenient for him for Lizzie Corp. and so it is a logical
+               choice.
+        D.     All of the above.
+        E.     None of the above, since these provisions are not enforceable.
+
+D is the best answer. All of those are very good reasons to include a choice of forum
+provision.
+
+ 26.    Please use the same facts that are in question 25.
+
+        For this question, let’s assume that the lawyers also include the following
+        provision: “This contract is to be interpreted under the laws of the state of
+        Wisconsin, regardless of the forum.” If Lizzie Corp is sued in Wisconsin and
+        challenges personal jurisdiction, what effect will clause B have on the court’s
+        analysis?
+
+        A.     It could help establish that Wisconsin is interested in the suit.
+        B.     It could help establish that Lizzie Corp. purposefully availed itself of
+               Wisconsin.
+        C.     It could help establish transient jurisdiction.
+        D.     All of the above are correct.
+        E.     A and B are both correct.
+
+
+E is the best answer. This is a choice of law provision as opposed to a choice of forum
+provision. A choice of law provision could still be important in the test for whether
+jurisdiction is constitutional when it comes to state interest and purposeful availment.
+ 27.    Tess, a plaintiff, sues Dar, a defendant, in state court. Dar would like to remove
+        the case to federal court. Can Dar use supplemental jurisdiction to help her
+        argument that removal is proper?
+        A.     No. For removal, the only options for the defendant are to prove either
+               federal question or diversity.
+        B.     No. For removal, the only option for the defendant is to be able to
+               prove federal question.
+        C.     No. Supplemental jurisdiction can never be raised by a defendant.
+        D.     Yes. Supplemental jurisdiction will apply if the claim arises out of what
+               happened in that state.
+        E.     Yes. If the removal is compulsory, then supplemental jurisdiction will
+               apply.
+
+A is the best answer. Removal requires either federal question or diversity.
+
+ 28.    The following facts are for questions 28, 29, and 30 only.
+        Dani H is a famous DJ in Boulder, Colorado. She creates unique mixes and
+        shares them on her personal website. Scoot the Boot is an aspiring DJ in Illinois,
+        and he impermissibly shares one of Dani’s mixes on his own website, claiming
+        that it is his own. Dani sues Scoot the Boot in federal court, alleging copyright
+        infringement, a Federal law claim.
+
+        Scoot the Boot brings a counterclaim against Dani based on state law, alleging
+        harm to his reputation from Dani’s public statements about the suit. Dani moves
+        to dismiss the counterclaim for lack of subject matter jurisdiction. What is the
+        likeliest result?
+
+        A.     There may be subject matter jurisdiction over the counterclaim if the court
+               finds that the counterclaim arises out of the original claim.
+        B.     There will not be subject matter jurisdiction over the counterclaim because
+               the amount in controversy is not met.
+        C.     There will be subject matter jurisdiction over the counterclaim because the
+               counterclaim alleges an issue of federal law.
+        D.     There will be subject matter jurisdiction over the counterclaim because the
+               original claim alleges an issue of federal law.
+        E.     There may be subject matter jurisdiction over the counterclaim if Dani can
+               implead another defendant.
+
+
+A is the best answer. Here, we would be looking at the possibility of supplemental
+jurisdiction and the first requirement under that is that the new claim arises out of the
+original claim.
+ 29.   Please use the same facts that are in question 28.
+
+       For this question assume that Scoot the Boot does not bring his counterclaim.
+       However, let’s assume he impleads his producer, known only as The Roach, who
+       is based in Denver, Colorado. Scoot the Boot argues that if he is liable for any
+       harm to Dani, it is at least in part because he had a contract with his producer
+       that required him to use Dani’s material. The Roach is impleaded into the suit
+       and is properly a third-party defendant. Once The Roach is in the suit, Dani
+       wants to add her own claim against the Roach: her new claim is a state law
+       claims that she has specifically against The Roach, relating to the use of Dani’s
+       intellectual property. She adds her claim, and The Roach moves to dismiss that
+       claim for lack of subject matter jurisdiction. Will The Roach be successful in her
+       motion to dismiss Dani’s claim?
+
+       A.     Yes. Dani cannot add a claim against someone added to the suit by a
+              defendant who is from her home state.
+       B.     Yes. Dani’s claim against Roach does not arise from Dani’s original claim
+              against Scoot.
+       C.     No. Dani can add the claim, because the original suit is in federal court
+              because of federal question.
+       D.     No. Dani can add the claim because her new claim raises a question of
+              federal law.
+       E.     Answers A and B are both correct.
+
+
+C is the best answer. Roach will NOT be successful because Dani’s new claim is likely to
+arise out of her original claim, which was based on federal law.
+ 30.    Please use the same facts that are in question 28.
+
+        For this question, assume that Scoot the Boot adds his counterclaim. Scoot also
+        impleads The Roach. The Roach, in turn, impleads her lawyer, who gave her
+        bad legal advice. Scoot the Boot then adds a claim against the lawyer. Dani
+        adds claims against both the Roach and her lawyer. Can a case like this be
+        heard in federal court?
+
+        A.     Theoretically, yes. There is no limit to the number of joinders that are
+               allowed, but ultimately, the judge could separate the suit into smaller suits
+               if it is too complex.
+        B.     Theoretically, yes, and the judge has no power over what the litigants
+               choose.
+        C.     No. There cannot be a counterclaim and an impleader in one suit.
+        D.     No. The maximum number of joinders in any suit is 2.
+        E.     Theoretically, yes. Litigants each have one joinder than they can make.
+
+
+A is the best answer. There is no stated limit to the number of claims or parties that can
+be added to a suit. It is within the discretion of the court to allow/not allow, and/or separate
+the claims.
+The following facts are for questions 31-35 only:
+
+Betsy Harmon is a 25-year-old chess prodigy. Betsy was born in Tennessee, but
+moved to Kentucky at a young age. She grew up in Kentucky, and while she has
+attended chess tournaments all around the US, she always returned to Kentucky.
+Benji, Betsy’s now former friend, was born and raised in the state of New York. He has
+traveled around the world, and used to visit Betsy in Kentucky, but his only apartment is
+on the lower East side of Manhattan, in New York City. Harold is a childhood friend of
+Betsy’s who was born, raised, and lived his whole life in Kentucky.
+
+Betsy was becoming a very serious chess player and gained fame when in October
+2019, she published her book, “Queen’s Ambition: a Kentucky Story”, with her insights
+about chess. Betsy was getting invitations to many chess tournaments, and in
+December 2019, she realized that she needed to get even more serious about her
+game. In mid-December, she tweeted, “All I want for Christmas is non-stop chess”,
+
+Benji saw the tweet and reached out. He was a former chess grandmaster, and thought
+he could help Betsy. On December 21, 2019, Benji called Betsy and invited her to come
+live in his New York apartment so that he could teach her how to play even better
+chess. Benji left the offer open ended: Betsy could stay for as long as she wanted.
+Betsy owns a house in Kentucky, but she decided to go on this adventure and headed
+to New York. She fell in love with the city instantly. She let her mortgage payments
+lapse on her Kentucky house, but did not put the house up for sale. Her mailing
+address continued to be her Kentucky house: she had a friend pick up her mail and
+send it to her in New York.
+
+Betsy was happy living at Benji’s house. She was planning for a big chess tournament
+in London, and it was unclear when she would be able to travel there. Betsy wanted to
+focus all of her attention on the upcoming tournament. From January 2020 to
+September 2020, Betsy did not leave New York.
+
+Betsy was taking a break from chess one day in late September and decided to be a
+good guest and clean up Benji’s apartment. Betsy found an old chessboard of hers
+hidden in Benji’s closet. This was an antique and vintage chessboard, worth close to
+$100,000. It is the most valuable thing that Betsy has ever owned, and she was
+shocked when she realized that Benji must have stolen it from her during one of his
+visits.
+
+Betsy moved out of Benji’s apartment that day, to a hotel in Manhattan. Dismayed,
+Betsy reached out to her old friend Harold, a fellow chess player. However, Harold was
+not taking her calls. A week later, Betsy learned that Harold had published a book
+called, “The King’s Ambivalence: a Kentucky Story” and it shared many of the same
+insights that Betsy had stared in her book.
+ Betsy is considering suing Benji for conversion (a state law claim). Separately, Betsy is
+ considering suing Harold for copyright infringement (a federal claim). These would be
+ separate claims and two separate lawsuits.
+
+
+ 31.    If Betsy sues Benji in a state court in New York, would that court have subject
+        matter jurisdiction over the case?
+
+        A.     Likely, yes, since state courts generally have subject matter jurisdiction
+               over most cases.
+        B.     Likely yes, since Benji is domiciled in New York.
+        C.     Likely no. Since Betsy is domiciled in Kentucky, and Benji is domiciled in
+               New York, this is a diversity case and should be in federal court.
+        D.     Likely no, since the suit would be for an item worth over $75,000, and
+               should be in federal court.
+        E.     Answers C and D are both correct.
+
+A is the best answer. Unlike federal courts, state courts are generally not limited in the
+cases that they can hear.
+
+ 32.    Please refer to the facts included in question 31.
+        If Betsy sues Benji in a federal court in New York, would that court have subject
+        matter jurisdiction over the case?
+
+        A.     Likely, no, since this is a suit about a state law issue.
+        B.     Likely no, since Betsy and Benji are currently both located in New York.
+        C.     Likely yes. If it is determined that Betsy is domiciled in Kentucky, and
+               Benji is domiciled in New York, this is a diversity case and should be in
+               federal court.
+        D.     Likely yes, since the suit would be for an item worth over $75,000.
+        E.     Answers C and D are both correct.
+
+
+E is the best answer. This answer best summarizes the requirements for diversity
+jurisdiction.
+ 33.    Please refer to the facts included in question 31.
+        If Betsy sues Harold in a federal court in Kentucky, would that court have subject
+        matter jurisdiction over the case?
+
+        A.     Likely, no, since this is a suit about a state law issue.
+        B.     Likely no, since Betsy is domiciled in Kentucky.
+        C.     Likely yes, since this is a suit about a federal issue.
+        D.     Likely yes. If it is determined that Betsy is domiciled in New York, and
+               Harold is domiciled in Kentucky, this is a diversity case and should be in
+               federal court.
+        E.     Answers A and B are both correct.
+
+C is the best answer. Under the facts provided, Betsy has a federal law claim against
+Harold.
+
+
+ 34.    Please refer to the facts included in question 31.
+        Where is Betsy likely to be found to be domiciled?
+
+        A.     Both New York and Kentucky, since she seems to live in both places.
+        B.     New York or Kentucky: it would turn on where she had the intent to
+ remain.
+        C.     Nowhere. Betsy is in between locations and has no domicile.
+        D.     Tennessee, because that is where she was born.
+        E.     Tennessee, New York, and Kentucky, because she has connections in all
+ of those places.
+
+B is the best answer. Betsy cannot have two domiciles, nor can she be without a
+domicile. NY and KY are both places where she has had a physical presence, so then the
+only question is where she has intent to remain (which is a legal issue).
+
+ 35.    Please refer to the facts included in question 31.
+        If Betsy sues Harold in a state court in Kentucky, could Harold get the case
+        removed to federal court?
+
+        A.     Yes. He can get it removed because it is about a federal claim.
+        B.     Yes. He can get it removed because he would need to implead Benji.
+        C.     No. He cannot get it removed because he is domiciled in Kentucky.
+        D.     No. He cannot get it removed because the venue is proper.
+        E.     Answers C and D are both correct.
+
+
+A is the best answer. Removal is proper if there is a federal claim.
+ 36.    What is necessary to satisfy the “arises out of” requirement?
+
+        A.     If defendant has minimum contacts with the forum and the suit is related to
+               the contacts.
+        B.     If the suit sprang from the contacts that defendant has with the forum.
+        C.     If the suit sprang from the contacts that the plaintiff has with the forum.
+        D.     If the defendant has continuous contacts with the forum and the suit is
+               related to the contacts.
+        E.     A long-arm statute that allows for jurisdiction.
+
+A is the best answer because it summarizes the rule. (I allowed credit for B as well.)
+
+
+ 37.    Does anything still remain of the principles from the old (Pennoyer) rule about
+        personal jurisdiction?
+
+        A.     No. The only way to get jurisdiction is to establish minimum contacts.
+        B.     No. The new types of jurisdiction are general and specific.
+        C.     Yes. Transient jurisdiction allows for jurisdiction over out of state
+               defendants who are served in the state.
+        D.     Yes. Service of process is still the way that a court gets jurisdiction over
+               any defendant, and as long as service is proper, there is jurisdiction.
+        E.     Yes. The later cases just built on the test established there.
+
+C is the best answer. Transient jx goes back to the “grab the person” part of the old rule.
+
+ 38.    What would be enough activity for general personal jurisdiction over a defendant
+        in a forum?
+
+        A.     If the defendant has minimum contacts with the forum.
+        B.     If the defendant has purposefully availed himself of the forum.
+        C.     If the defendant is essentially at home in the forum.
+        D.     If the defendant has negotiated a contract with a plaintiff in the forum.
+        E.     If the defendant has continuous and systematic contacts with his own
+               state.
+C is the best answer since it correctly states the test for general jx.
+ 39.    If a plaintiff is suing an out of state defendant, and the defendant has some
+        contacts with the forum, will it be tougher for the plaintiff to prove purposeful
+        availment or general jurisdiction?
+
+        A.     Purposeful availment is a tougher standard because it requires intent.
+        B.     General jurisdiction has a tougher standard to meet because it requires
+               more consistent intentional contacts.
+        C.     They are equally tough to meet.
+        D.     Purposeful availment is a tougher standard because purposeful availment
+               requires that the suit arise out of the connections with the forum.
+        E.     Answers A and D are both correct.
+
+
+B is the best answer. General jx requires purposeful availment but over a range of areas.
+
+ 40.    Flags for Progress is a business incorporated in Vermont. Their business model
+        is selling various flags and then donating a percentage of the sale of each flag to
+        a charity that supports that cause. They have their manufacturing facility in
+        Dalton, Georgia, and their headquarters are in Atlanta, Georgia.
+
+        Gerry Maets is a customer who lives in Florida, and he purchased one of their
+        flags online. He wants to sue somewhere and get the suit to move quickly, so he
+        does not want the company to be able to argue for dismissal based on lack of
+        personal jurisdiction. Where might his lawyer suggest is the safest place (or
+        places) to sue?
+
+
+        A.     Vermont and Georgia are both places where a personal jurisdiction
+               challenge is not likely to succeed.
+        B.     Vermont is a place where a personal jurisdiction challenge is not likely to
+               succeed.
+        C.     Georgia is a place where a personal jurisdiction challenge is not likely to
+               succeed.
+        D.     Florida, Vermont, and Georgia are all places where a personal jurisdiction
+               challenge is not likely to succeed but only if Maets sues in federal court.
+        E.     Flags can likely get the case dismissed for lack of personal jurisdiction
+               anywhere suit is brought, since they are connected to more than one
+               place.
+
+
+A is the best answer. It looks like general jurisdiction will be possible in Vermont and likely
+Georgia, but even if not the latter, specific jurisdiction is very likely in Georgia.
+The following facts are for questions 41-50 only:
+Conor Roy is a 58-year-old billionaire who lives on a ranch in New Mexico. Conor’s
+father, Langon Roy, is wealthy businessman who runs a media conglomerate, Westar,
+based in New York City.
+
+Conor and his siblings all have shares in the company that they were given when they
+each turned 21. Conor’s three siblings have been actively involved in the company, but
+Conor moved out of New York when he turned 21, and has never been involved in the
+day-to-day Westar business. He holds no title in the Westar company. Conor is
+technically part of the Board of Directors of Westar, and gets emails weekly about the
+company. Conor’s father and siblings all live in New York. They visit him occasionally in
+New Mexico, and Conor comes to New York once or twice a year to visit his family, see
+some plays, and explore museums and galleries.
+
+Westar is an international company, with employees all over the world. In New York
+City, where Westar is based, Westar has its own TV channel, that broadcasts only to
+people in New York City.
+
+Connor was born in New York and has lived all over the United States. About 25 years
+ago he bought a ranch in New Mexico and settled there. He has a New Mexico driver’s
+license and is registered to vote in New Mexico. He has campaigned for politicians in
+New Mexico and has referred to himself as a proud son of the west.
+
+Conor has a girlfriend named Willia. Willia was born in Arizona, where her family still
+resides. When she was 18, Willia moved from Arizona to New York. Seven years later,
+she met Conor at an art gallery, when he was in town to visit his family. Willia had been
+splitting her time between Conor’s ranch in New Mexico and her own studio apartment
+in New York. Conor gives her money for her business.
+
+Conor and Willia often drive to Arizona for getaways. Conor has done some research
+about the beauty of Arizona and loves exploring there. He has said that it’s his second
+favorite place after New Mexico and will always be his first choice to go for vacations.
+
+In March 2020, when COVID-19 hit, Conor asked Willia to shelter in place with him in
+New Mexico, and to stop flying to New York. Willia refused and flew to New York. She
+has not been back to New Mexico since then.
+
+In New York, with theatres shut down, Willia knew that she could not produce her play,
+but she capitalized on the demand for theatre online, and created her own subscription-
+based network which featured recordings of famous shows. She still had close to
+$900,000 of the money Conor had given her, and she invested that in her network,
+without telling Conor. Willia launched her network with a showing of the hit, “Dearest
+Ella Janson”, a show that had been a smash on Broadway.
+Very quickly, Willia’s fame rose, and she became a regular feature in New York papers
+and society. Her reputation was stellar, and everyone wanted to work with her. What
+made her network so prized was that it attempted to mirror the Broadway theater scene
+by makings shows that were exclusive to people in New York. Unlike other streaming
+services, Willia’s company did not offer its services nationwide.
+
+While Willia’s life only got better, Conor’s got worse. He was lonely, and sad, and while
+he considered a run for public office he decided that this was not the year to do that. In
+June 2020, Conor’s brother Romulus, who was in New Mexico for a business trip,
+arrived at the ranch. Romulus had just been appointed the head of the New York
+media division of Westar: a big role in the company. Romulus was eager to do
+something that would impress his dad. So, Romulus decided to ask Conor to record his
+thoughts about Willia, just to see what he would say. It turned out that Conor had a lot to
+say: after Willia left, he found her journals left behind, and read in them what looked like
+an account of Willia’s first seven years in New York, before she met Conor. He read
+that she had sold counterfeit jewelry and art in New York for years. She herself had
+copied jewelry and art from other artists, and she got the idea for her play from
+manuscripts she stole. Conor shared all of that: Romulus recorded Conor on his
+iPhone, capturing rant that went on for over an hour. Conor described Willia as the
+example of why society was collapsing, and said that she does not ever have her own
+ideas.
+
+Romulus asked Conor if he could make the recording public. He did not specify how or
+where it would be shared. Conor did not ask, and just gave the OK. Romulus flew back
+to New York, met with the producers and the New York local news network, and they
+decided to air the story the very next day. As soon as the story broke, Willia’s reputation
+was tarnished. Conor had specific details that sounded accurate, and he even read from
+Willia’s journals: Willia’s contacts became very suspicious, and it quickly meant nobody
+wanted to work with Willia.
+
+Willia was devastated and furious. She claims that the journals were not personal
+memories but ideas for stories and plays, and that none of what Conor said is true. She
+wants to sue Conor for defamation. She has no desire to sue him in New Mexico
+because she doesn’t want to travel there, hire a lawyer there, or really have any
+connections remaining with that state. Her choices are New York and Arizona.
+
+Arizona has a statute that specifies that any defamation claim against a famous person
+must be brought “as soon as practicable”. Arizona also has a statute that provides that
+“jurisdiction over any person is proper to the extent allowed by the U.S. Constitution.”
+
+New York has enacted a statute that notes in relevant part:
+
+“Any person, whether or not a citizen or resident of this State, who in person or through
+an agent does any of the acts hereinafter enumerated, thereby submits said person to
+the jurisdiction of the courts of this State:
+ (a) the transaction of any business within this State;
+ (b) the commission of a wrongful act within this State.”
+
+
+ --
+41.    What is the significance of these facts?: “Conor and his siblings all have shares in
+       the company that they were given when they each turned 21. Conor’s three
+       siblings have been actively involved in the company, but Conor moved out of New
+       York when he turned 21, and has never been involved in the day-to-day Westar
+       business. He holds no title in the Westar company. Conor is technically part of the
+       Board of Directors of Westar, and gets emails weekly about the company.
+       Conor’s father and siblings all live in New York. They visit him occasionally in
+       New Mexico, and Conor comes to New York once or twice a yearto visit his
+       family, see some plays, and explore museums and galleries.”
+
+
+         A.     They could help establish that New York has interest.
+         B.     They could help establish that New York is reasonable.
+         C.     They could help establish that the New York long arm statute applies.
+         D.     All of the above are correct.
+         E.     Answers A and B are both correct.
+
+D is the best answer. These facts are relevant for all of those legal issues.
+
+Please refer to the facts included in question 41.
+
+         In the analysis of personal jurisdiction, what is the significance of the Arizona
+         statute, that specifies that any defamation claim against a famous person must
+         be brought “as soon as practicable”.
+
+         A.     It will help ensure that there is personal jurisdiction over Conor, if Willia
+                does bring the suit as soon as practicable.
+         B.     It will have no impact on personal jurisdiction.
+         C.     It will not help Willia because Conor is not a famous person.
+         D.     It will help ensure that there is personal jurisdiction but only if Willia can
+                prove that Conor is a famous person.
+         E.     Answers A and D are both correct.
+
+
+B is the best answer. That statute is not part of the long arm statute and is not related to
+jurisdiction.
+ 43.    Please refer to the facts included in question 41.
+
+        If Willia sues in Arizona, what relevance, if any, might be given to the facts about
+        Willia being born in Arizona, and the facts about the trips that Willia and Conor
+        have taken there?
+
+        A.     These facts would help establish that Arizona is interested.
+        B.     These facts would give Arizona general jurisdiction.
+        C.     These facts would show that the suit arises out of Arizona.
+        D.     All of the above are correct.
+        E.     Answers A and C are both correct.
+
+A is the best answer. The activities of the plaintiff cannot meet any of the requirements
+that must be met by the defendant, but they can help show state interest.
+
+ 44.    Please refer to the facts included in question 41.
+
+        What is the significance of the facts about how and where Romulus made the
+        recordings public, and the impact that this had on Willia?
+
+        A.     If Willia sues in New York, they could help establish that the suit arises out
+               of New York.
+        B.     They have no significance since they are not about Conor, the defendant.
+        C.     They have no significance since Romulus is not part of the suit.
+        D.     If Willia sues in New York, they could help establish that Conor is
+               domiciled in New York.
+        E.     Answers B and C are both correct.
+
+A is the best answer. This could speak to whether the suit arose out of NY.
+
+ 45.    Please refer to the facts included in question 41.
+
+        Which of these facts could be relevant for the issue of purposeful availment, if
+        Willia sues in Conor in New York?
+
+        A.     Conor is technically part of the Board of Directors of Westar, and gets
+               emails weekly about the company.
+        B.     Willia moved back to New York.
+        C.     Conor comes to New York once or twice a year to visit his family, see
+               some plays, and explore museums and galleries.
+        D.     All of the above.
+        E.     Answers A and C are both correct.
+
+E is the best answer. A and C both involve Conor’s activities in NY.
+ 46.    Please refer to the facts included in question 41.
+
+        Just looking at the long arm statutes of the two states, will it be harder for Willia
+        to get personal jurisdiction in New York or in Arizona?
+
+        A.     Just based on the long-arm statutes, personal jurisdiction in Arizona would
+               be easier because it has a broader long-arm statute.
+        B.     Just based on the long-arm statutes, personal jurisdiction in Arizona would
+               be harder because it has a broader long-arm statute.
+        C.     Just based on the long-arm statutes, it would depend on how quickly Willia
+               brought suit.
+        D.     Just based on the long-arm statutes, personal jurisdiction in Arizona would
+               be harder because the statute is unduly vague.
+        E.     Answers B and D are both correct.
+
+A is the best answer. Arizona’s statute is much broader.
+
+
+ 47.    Please refer to the facts included in question 41.
+
+       For the purpose of this suit, why might it matter where Conor is found to be
+       domiciled?
+
+        A.     It could matter because the place where he is domiciled will have general
+               jurisdiction over him.
+        B.     It could matter because the place where he is domiciled will have specific
+               jurisdiction over him.
+        C.     It could matter because the place where he is domiciled will have transient
+               jurisdiction over him.
+        D.     All of the above are correct.
+        E.     None of the above are correct.
+
+A is the best answer. Domicile is related to general jurisdiction.
+ 48.    Please refer to the facts included in question 41.
+
+        Where is Conor likely to be found to be domiciled?
+
+        A.     He is likely to be found to be domiciled in New York, because that is
+               where he was born, and he still comes to visit, and that is where Westar is
+               located.
+        B.     He is likely to be found to be domiciled in Arizona, because that is the
+               place where he and Willia are most connected.
+        C.     He is likely to be found to be domiciled in New Mexico, because he lives
+               there and seems to have made that his home.
+        D.     He is likely to be found to be domiciled in New York and New Mexico,
+               because he has connections in both places.
+        E.     He is likely to be found to be domiciled in the place where he is served
+               with process.
+
+
+C is the best answer. Conor has physical presence in NM, and there are enough facts to
+show that he likely intends to remain there.
+
+ 49.    Please refer to the facts included in question 41.
+
+        If Willia wants to sue in Arizona, but her lawyer advises her that she is unlikely to
+        be able to prove that Conor is essentially at home in Arizona, or that the suit
+        arises out of what Conor did in Arizona, is there any chance that Willia could still
+        get personal jurisdiction in Arizona?
+
+        A.     Yes, but only if she sues in a state court.
+        B.     Yes, but only if she waits till Conor is in Arizona, and then serves him with
+               process while he is there.
+        C.     No, since Conor would not have minimum contacts with Arizona.
+        D.     No, since Willia is not domiciled in Arizona and cannot use its courts.
+        E.     Answers C and D are both correct.
+
+B is the best answer. Transient jurisdiction creates that third option.
+ 50.    Please refer to the facts included in question 41.
+
+        Is it possible that Willia might be able to argue that New York has general
+        jurisdiction over Connor?
+
+        A.     No. Conor is most likely domiciled in New Mexico, and that is the only
+               place that could have general jurisdiction over him.
+        B.     Yes, if Willia can prove that Conor’s connections are enough to make
+               Conor essentially at home in New York.
+        C.     No. Conor cannot be served in New York, so New York has no general
+               jurisdiction over him.
+        D.     Yes. Conor is subject to general jurisdiction in New York only because
+               that is where he was born.
+        E.     Yes, but only if she can prove that he is domiciled in New York.
+
+
+B is the best answer. E is not wrong, but B more accurately states the test for general jx.
+
+ 51.    Which of the following is the best summary of specific and general jurisdiction?
+
+        A.     A defendant is subject to general personal jurisdiction in only one place,
+               but can be subject to specific personal jurisdiction in many places.
+        B.     A defendant is subject to specific personal jurisdiction in only one place,
+               but can be subject to general personal jurisdiction in many places.
+        C.     A defendant can be subject to general personal jurisdiction in only one
+               place, and specific personal jurisdiction in only one place, but it can be the
+               same place.
+        D.     A defendant can be subject to general personal jurisdiction in multiple
+               places, and specific personal jurisdiction in multiple places.
+        E.     A defendant can be subject to general personal jurisdiction in only one
+               place, and specific personal jurisdiction in only one place, and it cannot be
+               the same place.
+
+D is the best answer. There is no limit for either type of jx.
+ 52.    Mick and Russ live in Illinois. They drove to Kentucky (just across the border) for
+        the sole purpose of buying Fourth of July fireworks from Silly Sam’s Fireworks
+        (“SSF”). They knew that SSF sold fireworks because SSF advertises in Illinois
+        newspapers and has giant banners that are visible across the border. They were
+        injured, and plan to sue SSF in Illinois. Will it be possible to show that SSF
+        purposefully availed itself of the benefits of doing business in Illinois?
+
+        A.     It might be possible to show that SSF purposefully availed itself of the
+               benefits of doing business in Illinois by pointing to their advertisements in
+               Illinois papers.
+        B.     It won’t be possible at all to show the SSF purposefully availed itself
+               because it did not have knowledge that Mick and Russ would buy the
+               fireworks.
+        C.     It might be possible to show to show that SSF purposefully availed itself of
+               the benefits of doing business in Illinois by pointing to their banner in
+               Kentucky, which is meant to attract Illinois residents.
+        D.     Answers A and C are both correct.
+        E.     It might be possible to show that SSF purposefully availed itself of the
+               benefits of Illinois by showing that it was reasonably foreseeable that their
+               fireworks would end up in Illinois.
+
+D is the best answer. A and C both accurately state how purposeful availment could be
+met.
+
+ 53.    What is enough to give a state “interest” in a case for the purpose of specific
+        personal jurisdiction?
+
+        A.     If that state is the forum.
+        B.     If the plaintiff is from that state.
+        C.     If the tort over which the defendant is suing occurred in that state.
+        D.     All of the above.
+        E.     Answers B and C are both correct.
+
+
+E is the best answer. We don’t consider whether the state is the forum state; if we did,
+then there would always be state interest.
+ 54.    Assuming the necessary requirements are met, how can a case move from a
+        state court to a federal court?
+
+        A.     It can be appealed from a state trial court to a federal appellate court.
+        B.     It can be removed from a state trial court to a federal trial court.
+        C.     It can be appealed from a state supreme court to the U.S. Supreme Court.
+        D.     Answers A and C are both correct.
+        E.     Answers B and C are both correct.
+
+E is the best answer. B and C are both possible ways that a case can move.
+
+ 55.    What would be considered in deciding whether jurisdiction was proper under the
+        (old) Pennoyer rule?
+
+         A.    Where the defendant was at the time he was served.
+         B.    Where the plaintiff was at the time defendant was served.
+         C.    Where the plaintiff was at the time the critical events occurred.
+         D.    Where the defendant was at the time the critical events occurred.
+         E.    Answers A and D are both correct.
+         F.
+A is the best answer. Of these options, this is the only thing that would be relevant.
+
+ 56.    The following facts are for questions 56 and 57 only:
+
+        TourEdge is a company that manufactures and sells golf equipment. Arman Cam
+        buys a set of clubs and takes them to play golf at Indian Boundary Park. While
+        he’s golfing, Arman swings one of the clubs and the end breaks off, and flies over
+        and hits his golfing partner, Chrissy Royco on the head. Chrissy is in a lot of
+        pain, and suffers a concussion. She ends up missing several weeks of work,
+        loses some big business deals, and can allege damages in excess of $100,000.
+        Chrissy sues TourEdge, alleging that the clubs were defective.
+
+        TourEdge wants to allege that if there was a problem with the clubs, it was due to
+        Arman misusing them. What can TourEdge do with that argument?
+
+        A.     TourEdge could use that to argue they should be dismissed because there
+               is no personal jurisdiction over them, since they were not at fault.
+        B.     TourEdge could use that to try to implead Arman under Rule 14.
+        C.     TourEdge could use that to bring a counterclaim against Arman under
+               Rule 13.
+        D.     TourEdge could use that to argue that there is no subject matter
+               jurisdiction.
+        E.     Answers A and D are both correct.
+
+B is the best answer. This type of argument could be used for impleader.
+ 57.    Please refer to the facts included in question 56.
+        Assume that TourEdge has no argument about Arman misusing the clubs, but
+        they want to rely on the insurance they have: they have a policy they bought from
+        Allcity that policy protects them if they are alleged to be negligent. How can
+        TourEdge use their possible insurance coverage as part of their litigation
+        strategy?
+
+        A.     TourEdge could argue that the suit should be dismissed under Rule 12
+               and Rule 19 because Allcity is a necessary party to the suit.
+        B.     TourEdge could use that to try to implead Allcity under Rule 14.
+        C.     TourEdge could use that to bring a counterclaim against Allcity.
+        D.     TourEdge could use that to argue that there is no subject matter
+               jurisdiction.
+        E.     Answers A and B are both correct.
+
+B is the best answer. Here, like in the question above, impleader is the best option.
+
+ 58.    Which of these is the most accurate description of general jurisdiction?
+
+        A.     There can be general jurisdiction over an individual but not a corporation.
+        B.     There can be general jurisdiction over a corporation but not an individual.
+        C.     There can be general jurisdiction over both an individual and a
+               corporation.
+        D.     There can be general jurisdiction over an individual and most
+               corporations, but not internet companies.
+        E.     There cannot be general jurisdiction over a natural person; however, there
+               can be over most corporations, but not internet companies.
+
+C is the best answer. This is the best statement of how general jurisdiction can apply.
+
+ 59.    Which is the best description of the change in approach from the (old) Pennoyer
+        test for personal jurisdiction to the modern test?
+
+        A.     The old test was more focused on the defendant’s connections and
+               fairness.
+        B.     The modern test is more focused on the defendant’s connections and
+               fairness.
+        C.     The tests are almost identical now that transient jurisdiction is part of the
+               modern test.
+        D.     The modern test no longer requires looking at a long arm statute.
+        E.     Answers B and D are both correct.
+
+B is the best answer. This is the best statement of the modern test.
+ 60.    Tam and Kes are both passengers in a car being driven by Ollie. Ollie is
+        domiciled in Illinois, as is Tam. Kes is domiciled in Michigan. Ollie looks away
+        for a moment and the car spins out of control and hits a tree. Tam and Kes are
+        both seriously injured, each with injuries well over $100,000. Which of the
+        following is true about their ability, individually, to sue Ollie in federal court?
+        A.     Kes can sue Ollie in federal court, but Tam cannot.
+        B.     Tam can sue Ollie in federal court.
+        C.     Tam can sue Ollie in state court.
+        D.     Answers B and C are both correct.
+        E.     Neither Kes nor Tam can sue Ollie in federal court.
+
+A is the best answer. Kes has diversity and amount in controversy; Tam does not have
+diversity. C is not incorrect but it’s not the best answer because the question specifically
+asked about federal court.
+

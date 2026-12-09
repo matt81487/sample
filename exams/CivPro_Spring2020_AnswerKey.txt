@@ -1,0 +1,160 @@
+                      Civ Pro I Exam : Answers and Explanations
+
+           Answer that
+Question   counted as
+   #         correct       Explanation
+   1           B           Plaintiff needs to provide as much notice as is reasonable.
+                           Supplemental jx only applies when a joinder is happening.
+                           Ar the point of removal, we are just looking at the original
+   2           C           case, without anything added.
+                           Federal courts borrow the long arm statute of the state in
+   3           A           which they sit.
+                           These are the requirements ofr interventin as of right. (Typo
+   4           D           in C had no effect on the answer.)
+   5           B           B is the best statement of the old rule.
+                           A is the answer that I was looking for when I write the
+                           question: assumng suit is brought under diversity jx, Erie
+                           applies. However, there may have been some confusion
+                           about answer B: Erie WILL apply when there is a JOINDER
+                           that is done, where there is subject matter jx over the
+                           joinder claim through diversity. That will be viewed
+                           separately, and it's possible that there will be an Erie issue
+                           there. So, I allowed D as an alternative answer. A had to be
+   6         A or D        the answer or part of the answer.
+                           The facts here were meant to be as clear as possible to show
+                           that while Petia may have had physical presence in IL, she
+   7           B           never manifested an intent to remain in IL.
+                           Both statements on B (Rule 12/ S 1391) and D (transfer -
+   8           E           1404) are correct.
+   9           D           This is the principle of transient jurisdiction.
+                           These are the problems that a person may face, and this sets
+  10           D           up the situation for the next question.
+  11           B           This is the type of situation where impleader can be useful.
+                           This is what we discussed as the "well pleaded complaint"
+                           rule, and where we read the Mottley case. To have federal
+                           question subject matter jx, the court must see the issue of
+  12           E           federal law raised in the complaint.
+         For general (personal) jurisdiction, the test is continuous and
+         systematic contacts so that the defendant is essentially "at
+         home" in the forum. Both place of incorporation and place
+         of headquarters and main manufacturing facility will satisfy
+         that test, so a plaintiff could feel confident suing in either
+13   C   state.
+         For diversity, there must be a US citizen on at least one side
+         of the v, and there can't be any overlap betweem anyone on
+         plaintiff's side and anyone on defendant's side. B has that
+14   B   overlap because a p and d are from Maine.
+         For removal, a defendant cannot remove if he's sued in his
+         home state ONLY if the reason for removal is diversity jx.
+         Here, it is federal question, so that restriction does not
+         apply. Marcus can remove because Jonathan's complaint
+15   B   alleges a violation of federal law.
+         Here, it was important to note that the call of the question
+         was which statement was INCORRECT. Here, A is incorrect
+         because Def has a counterclaim over which the court has
+         subject matter jurisdiction through federal question. For this,
+         it doesn't matter if P and D are from the same state. All of
+16   A   the other statements in B, C, and D are correct.
+         This is something we reviewed a few times. A is the best
+         statement of the rule for subject matter jx and also personal
+17   A   (general) jx.
+         This required a close reading of the question. The answer
+         here was C because this asked about federal question, and
+18   C   not diversity.
+         This required an analysis of the rules for venue (1391). IF
+         both defendants are residents of the same state (here, true,
+         they are both residents of NY), then venue is proper where
+19   B   any of the defendants resides.
+         A is correct because the motion to dismiss will be brought
+20   A   under Rule 12 (12 b 7).
+         This points to the connection between the two, and the
+21   C   reason why interpleader may be useful.
+         C is the best description of the two critical factors to be
+22   C   evaluated under specific (personal) jurisdiction.
+                      The California statute of limitations is not the long arm
+                      statute and has no effect at all on personal jurisdiction,
+                      regardless of where suit is brought. (A and B were
+                      unintentionally identical, but neither stated the correct
+23          C         answer.)
+                      B and C provide good arguments that could be used to
+                      argue for specific jx. A is not a good possibility because
+                      minimum contacts is much less than what is required for
+24          E         general jx.
+                      Rememer that for purposeful availment, we are looking at
+                      everything that D did in the forum state, with intent: we look
+                      at all connections like this. Arising out of will test whether
+                      the suit springs from what connects D to the forum, but
+                      purposeful availment does not screen for related vs
+25          E         unrelated connections.
+26          B         B gives the correct standard for purposeful availment.
+                      Note that PLAINTIFF's connections with the forum state
+27          B         could be relevant for whether the state has an interest.
+28          A         Transient (personal) jurisdiction allows this.
+                      The way that the long arm is worded, Conan's connection
+29          E         with Massachusetts overall are what can be relevant.
+                      B and C give us the two tests used for Erie. A is for personal
+30          E         jurisdiction and not Erie.
+31          A         A is the best decsription of what impleader requires.
+                     Recall that a choice of forum clause cannot override what
+      (allowed every the long arm statute of the forum requires. I was looking for
+     answer to count answer D, but realized there was an error in the question, so
+32       as correct) I counted every answer as correct.
+                      For subject matter jurisdiction here, we need to consider
+                      supplemental jurisdiction. For this, we need to make sure
+33          C         that the new claim is related to the original claim (1367a)
+34          A         Plaintiff consents to personal jurisdiction when suit is filed.
+                      Diversity (subject matter) jurisdiction requires that there be a
+35          C         US citizen as Pl or Def.
+                      A foreign defendant can use the doctrine of forum non
+36          D         conveniens: it would be used to try to dismiss the suit.
+                      Recall that a plaintff cannot add a claim against a non-
+                      diverse defendant if plaintiff is relying on supplemental
+37          C         (subject matter) jurisdiction.
+38   B   This is the constitutional analysis that we discussed.
+         Answer A correctly states the two possible ways that Jim
+39   A   could get subject matter jurisdiction over the claim.
+         Recall that impleader cannot be used to make the argument
+         that it was someone other than defendant who is completely
+40   C   liable to plaintiff.
+         Domicile is not a fact: it is a legal conclusion. Here, Ori's
+41   E   domicile could be NY or Michigan.
+42   C   Against DAH, all Ori has is a state law complaint.
+         Here, the call of the question is whether diversity jrisdiction
+         would be met. Here, again, it depends on the legal finding
+43   B   about domicile.
+         For this question, we note that Ori's complaint would be
+44   B   based on a federal statute.
+         Subject matter jurisdiction just depends on the suit being
+         brought in a federal court, regardless of where the court is
+45   C   located.
+         State courts can usually hear most cases, so there is unlikely
+46   A   to be an issue.
+         Here, since the anchor claim is federal question, Ori can
+         use supplemental jurisdiction for his claim against DAH, but
+         has to prove for supplemental jx that the new claim arises
+47   B   from the same set of facts as the original claim.
+48   C   This is the best statement of the test.
+         Recall that general jurisdiction requires much more than
+49   C   purposeful availment.
+         The test for personal jurisdiction is the same in a state court
+50   C   and federal court of any given state.
+         Subject matter jurisdiction exists here under federal
+51   C   question.
+         Here, while the long arm may apply, there is nothing to
+         show that specific, general, or transient jurisdiction would
+52   B   be met.
+         Here, the long arm applies and transient jurisdiction applies
+53   A   as well.
+54   E   Rule 12 allows for all of these defenses.
+55   D   All of these are examples of purposeful availment.
+         Note that this asks for a defense that is NOT available to
+         Moe. Here, he cannot argue lack of personal jurisdiction
+56   B   over Berryl because she is the plaintiff.
+57   A   Answer A is the only correct statement.
+         This is the correct statement about subject matter
+         jurisdiction in this case: supplemental jurisdiction may be
+58   B   possible here.
+59   E   A and C state the two ways that domicile could be relevant.
+         All four of the other answers are elements of specific
+60   E   (personal) jurisdiction.
+

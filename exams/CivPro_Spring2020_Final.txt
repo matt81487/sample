@@ -1,0 +1,1058 @@
+                          THE JOHN MARSHALL LAW SCHOOL
+                CIVIL PROCEDURE I EXAM - Professor Sonia Bychkov Green
+                                  JD-070-02-2020SP
+                                  JD-070-03-2020SP
+                                     Spring 2020
+
+
+Instructions:
+
+Students have 4.5 hours to take this exam. This exam is completely open book and open note.
+   • Each student must complete the exam by themselves, without consulting any other
+       students.
+   • Students may NOT discuss the exam or share any questions or answers with anyone after
+       taking the exam.
+
+There are 25 pages of the exam, including this page. Please make sure you have all the pages
+and be sure to read all of the instructions and questions carefully. This exam contains 60
+multiple-choice questions. Each question has five choices (A-E) following it.
+
+Please use your own Excel spreadsheet or Word document (with a table) to answer the questions.
+You may create this ahead of time so that it’s ready to be used for the exam. You should
+have numbers 1-60 going down the page, and next to each number you need to type in (or write
+in) your letter answer.
+
+On your answer sheet:
+   • You must put your exam number at the top.
+   • You must answer A, B, C, D or E next to each question.
+   • You will get 3 points for every correct answer. No points are deducted for wrong
+      answers.
+   • You may not write in anything else next to your answer. I will not look at any additions
+      or explanations.
+   • If you are having trouble with Excel or Word, you may use a handwritten sheet that
+      follows that same format, and submit a photo of it. Make sure that all letters are super
+      clear if you do that.
+   • Please follow all instructions on submitting answer sheets that have been provided
+      to you by the Academic Services Office.
+   • DO NOT SUBMIT YOUR ANSWER SHEET TO PROF. GREEN.
+
+Please be sure to preserve anonymity and do not include your name anywhere on the exam. To
+ensure anonymity, please do NOT contact Prof. Green with any exam related questions until
+grades have been submitted.
+
+                                 Good luck and do your best!
+
+                  Civ Pro Final, Spring 2020, GREEN – Page Page 1 of 25
+                                      Multiple Choice Questions
+     •   “FRCP” stands for Federal Rule of Civil Procedure.
+     •   Note that some questions are freestanding questions, and some questions are tied to a fact
+         pattern. If you see a “This is the fact pattern for questions x-y only, please use that fact
+         patter just for those questions.
+     •   Be sure to choose the BEST answer from the options provided. In some questions, more
+         than one answer may be correct or partially correct, but in each question, only one option
+         is the BEST answer.
+
+1.       A plaintiff is suing two defendants in federal court, in two different cases. He knows that
+         home address of one of them. For the other, he knows the general area where the person
+         lives, but does not know his address. Which of the statements below best expressed the
+         rules about the notice that the plaintiff is required to give both defendants?
+
+         A.     He needs to provide minimal notice to both. Publication in a newspaper will
+                suffice.
+         B.     He needs to provide notice that correlates with how much information he has
+                about each one, which could mean that he has to provide different types of notice
+                to the two defendants.
+         C.     He needs to serve each one personally at his home address.
+         D.     He needs to provide notice to the defendant whose address he knows, but does not
+                need to provide notice to the other defendant.
+         E.     He needs to comply with whatever the state court rules are about notice.
+
+2.       Can supplemental jurisdiction be used to help a defendant argue that removal is proper?
+
+         A.     No. Supplemental jurisdiction cannot be used by a defendant.
+         B.     Yes. Supplemental jurisdiction will apply if the claim arises out of what
+                happened in that state.
+         C.     No. For removal, the defendant must be able to prove either federal question or
+                diversity.
+         D.     No. For removal, the defendant must be able to prove federal question.
+         E.     Yes. If the removal is compulsory, then supplemental jurisdiction will apply.
+
+
+3.       What long arm statute will the Federal District Court for the Southern District of Illinois
+         use?
+
+         A.     The Illinois Long Arm Statute (because the court is located in Illinois).
+         B.     The District Court Long Arm Statute.
+         C.     The Long Arm Statute of the place that defendant is from.
+         D.     The Long Arm Statute of the place where defendant was served with process.
+         E.     A or B.
+
+
+                    Civ Pro Final, Spring 2020, GREEN – Page Page 2 of 25
+4.   Karev, a hospital supplier, sues Sloan Grey Hospital for failing to pay for some medical
+     tools he sent. Assume that there is diversity and the amount for which he is suing is
+     $200,000. Bailey, another supplier, seeks to intervene in the suit. Which of the
+     following must she prove if she wants to intervene as of right?
+
+     A.     That her intervention is timely.
+     B.     That she has an interest in the suit and the interest is at risk.
+     C.     That Henry is not adequately representing her interest.
+     D.     All of the above.
+     E.     B and C, but not A.
+
+
+5.   The old rule for personal jurisdiction under Pennoyer was:
+
+     A.     Personal jurisdiction is proper if defendant was physically present in the state
+            while served with process or his property in the state was seized after the start of
+            the lawsuit.
+     B.     Personal jurisdiction is proper if defendant was physically present in the state
+            while served with process or his property in the state was seized prior to the start
+            of the lawsuit.
+     C.     Personal jurisdiction is proper if defendant was physically present in the state
+            while served with process or his property in the state was seized prior to the
+            lawsuit or it was reasonably foreseeable that he could be sued there.
+     D.     Personal jurisdiction is proper if defendant was physically present in the state
+            while served with process or his property in the state was seized after the start of
+            the lawsuit or defendant knew that he could be sued there.
+     E.     B, C and D are all correct statements of the rule.
+
+
+
+6.   The Erie Doctrine applies to which of these scenarios:
+
+     A.     A federal court that has subject matter jurisdiction through diversity.
+     B.     A federal court that has subject matter jurisdiction through federal question.
+     C.     A state court that has subject matter jurisdiction through diversity.
+     D.     Both A and B are correct.
+     E.     Both A and C are correct.
+
+
+
+
+               Civ Pro Final, Spring 2020, GREEN – Page Page 3 of 25
+7.   Petia is a college senior who has been in Illinois just for her four years of college. She
+     was born and raised in Wisconsin, has a Wisconsin driver’s license, goes home to
+     Wisconsin for summers, and already has a job lined up in Wisconsin for after she
+     graduates. Petia is sued in Illinois, by a plaintiff from Illinois. The suit is to recover in
+     tort for injuries caused by an auto accident in which Petia was involved. The accident
+     was in Wisconsin. Petia files a motion to dismiss the suit, arguing, among other things,
+     that there is no general jurisdiction over her in Illinois because she is not domiciled in
+     Illinois. How is the court likely to rule?
+
+     A.      Her domicile is Illinois because she has physical presence and has lived there for
+             four years.
+     B.      Her domicile is Wisconsin because it never changed to Illinois.
+     C.      Her domicile is both Illinois and Wisconsin because she has been present in both.
+     D.      Her domicile is Illinois because while she used to have domicile Wisconsin, she
+             left there, so no longer has a physical presence there.
+     E.      She does not have a domicile.
+
+
+8.   Which of the following best expresses the rules about venue, assuming a case is brought
+     in federal court?
+
+     A.      If venue is improper, the case can be transferred to state court.
+     B.      If venue is improper, the case can be dismissed for venue problems.
+     C.      Even if venue is proper, the case can be dismissed for venue problems.
+     D.      Even if venue is proper, the case can be transferred to another district court.
+     E.      B and D are both correct.
+
+
+9.   If a defendant is passing through a state with which she has no other contacts, and is
+     served with process while she is going through, does that state have personal jurisdiction
+     over her (assuming the lawsuit for which she was served is filed in that state) and why or
+     why not?
+
+     A.      No. The physical assertion of power through service of process (old Pennoyer
+             rule) was eliminated with the use of the minimum contacts test.
+     B.      No. Personal jurisdiction requires minimum contacts, and if she does not have
+             other contacts with the state, then she did not purposefully avail herself of being
+             in the state.
+     C.      Both A and B are correct.
+     D.      Yes. Physical presence at time of service is enough of a contact to warrant
+             personal jurisdiction.
+     E.      Maybe. It depends on whether she has other contacts with the state.
+
+
+
+                Civ Pro Final, Spring 2020, GREEN – Page Page 4 of 25
+This is the fact pattern for questions 10 and 11 only.
+
+Billie (a Washington citizen) finds a gorgeous, antique upright bass left behind on a stage after a
+performance that featured several artists. She knows that Drake (a Louisiana citizen) and Ellis (a
+California citizen) both performed there, both play the bass, and both collect antique basses. The
+value of this bass is likely to be well over $100,000. There are no inscriptions on it to indicate
+who the owner may be.
+
+10.    Which of these is the best description of the problem Billie faces?
+
+       A.      If she returns it to Drake, Ellis might sue her.
+       B.      If she returns it to Ellis, Drake might sue her.
+       C.      If she keeps it, Drake and/or Ellis might sue her.
+       D.      All of the above.
+       E.      None of the above.
+
+
+11.    What can Billie do if she seeks assistance from federal court in solving her problem?
+
+       A.      Bring an action against Drake and implead Ellis.
+       B.      Bring an interpleader action against Drake and Ellis.
+       C.      Bring an action against Drake and seek to have Ellis intervene.
+       D.      Bring an action against Drake knowing that he will implead Ellis.
+       E.      None of the above.
+
+
+
+
+12.    Haley sues a coffee house for spilling coffee on her. The coffee house offers her a free
+       lifetime supply of coffee in settlement; she accepts. Five years later, Congress enacts the
+       Federal Starbucks Law (“FSL”) aimed at all national coffee house chains, which
+       prohibits the giving away of free coffee. The coffee house stops giving Haley coffee and
+       she sues in federal district court in Delaware arguing that subject matter jurisdiction is
+       proper under federal question jurisdiction. In her complaint, she alleges the facts for her
+       state law breach of contract claim and alleges that the coffee house will use the FSL as a
+       defense. Does the court have federal subject matter jurisdiction through federal question?
+
+       A.      Yes, but only if the coffee house does in fact raise that defense it its answer.
+       B.      No, because the FSL is not applicable in this case.
+       C.      No, because this is a state law issue.
+       D.      Yes, because the FSL will come up and it is a federal law.
+       E.      No, because it is not enough for Haley to plead the anticipated defense in her
+               complaint.
+
+
+                  Civ Pro Final, Spring 2020, GREEN – Page Page 5 of 25
+13.   Bicycle Tigers (BT) is a company that sells bicycles with designs that include various
+      cats and kittens. BT is incorporated in Florida. They have their headquarters and their
+      main manufacturing facility in Georgia.
+
+      Where can BT be sued so that personal jurisdiction will likely not be an issue?
+
+      A.     Only Florida, because that is where they are incorporated.
+      B.     Only Florida, because that is where they are domiciled.
+      C.     Florida or Georgia, since they are incorporated in Florida and have a significant
+             presence in Georgia.
+      D.     Florida or Georgia, but only if the plaintiff is from one of those states.
+      E.     A and B are both correct.
+
+
+
+14.   In a lawsuit brought in federal court, which of the following will NOT satisfy the
+      diversity requirement:
+
+      A.     One plaintiff from Mexico, and one defendant from California.
+      B.     Three plaintiffs - two from Illinois and one from Maine - and two defendants,
+             each from Maine.
+      C.     Two plaintiffs, each from Illinois, and two defendants, each from Maine.
+      D.     A and B.
+      E.     A, B and C.
+
+
+15.   Jonathan Waxman, from New York, sues Marcus Samuelsson, from New York, in state
+      court in New York. His claim is that Marcus violated Federal Copyright Laws in stealing
+      ideas from his cookbook and publishing them as his own. Marcus would like to remove
+      the case to federal court in New York. Which of these is correct?
+
+      A.     Marcus cannot remove it because he is from New York.
+      B.     Marcus can remove it.
+      C.     Marcus cannot remove it because Jonathan is from New York.
+      D.     Marcus cannot remove it because there is no diversity.
+      E.     A, C and D are all correct.
+
+
+
+
+                Civ Pro Final, Spring 2020, GREEN – Page Page 6 of 25
+16.   Assume that there is a claim brought by Plaintiff in federal court for patent infringement
+      (federal law). Defendant denies infringement, and also contends that Plaintiff brought
+      this frivolous claim as a way of squashing competition—in violation of federal antitrust
+      laws—and seeks compensatory and punitive damages. He seeks to bring a counterclaim
+      against Plaintiff. Which of the following is incorrect?
+
+      A.     If Defendant and Plaintiff are from the same state, it will destroy all subject
+             matter jurisdiction over the counterclaim.
+      B.     Defendant can assert a counterclaim against Plaintiff whether the claim is related
+             to the original claim or not.
+      C.     If a counterclaim is brought, Plaintiff may be able to implead a third party who
+             might have caused him to bring the original claim.
+      D.     Plaintiff may be able to add a related state law claim to the suit.
+      E.     All of these are incorrect.
+
+
+17.   Which of the following best expresses the rules for corporations regarding general
+      jurisdiction and diversity?
+
+      A.     A corporation can be subject to general jurisdiction anywhere it has continuous
+             and systematic connections, but is only a citizen of the state where it is
+             incorporated and also, if other than the state of incorporation, the state where it
+             has its “nerve center”.
+      B.     A corporation can be subject to general jurisdiction only in the state where it is
+             incorporated and, if other than the state of incorporation, the state where it has its
+             “nerve center”, and is a citizen of anywhere it has continuous and systematic
+             connections.
+      C.     A corporation is a citizen of the forum where it is incorporated, and is subject to
+             general jurisdiction only in that forum.
+      D.     A corporation is a citizen of the forum where it has continuous and systematic
+             contacts, and is subject to general jurisdiction in that forum and the forum where
+             it has its principal place of business.
+      E.     None of the above.
+
+
+
+18.   What is the minimum “amount in controversy” needed for subject matter jurisdiction in
+      federal court through federal question type jurisdiction?
+
+      A.     $75,000.
+      B.     $75,001.
+      C.     There is no minimum.
+      D.     $100,000.
+      E.     $75,000.01.
+
+                 Civ Pro Final, Spring 2020, GREEN – Page Page 7 of 25
+19.   Assume that there is a federal diversity action over breach of a contract for the assembly
+      and sale of a machine: the design was in New Mexico, the assembly in Illinois, and parts
+      for the machine were made in Ohio, California, and Pennsylvania. Plaintiff sues two
+      defendants; both defendants are US citizens, and both live in the Southern District of
+      New York. One of the defendant works in the Eastern District of NY. Venue will
+      certainly be proper in the federal court located in--
+
+      A.     District Court of New Mexico.
+      B.     Southern District of NY.
+      C.     Any federal district in Ohio.
+      D.     Eastern District of NY.
+      E.     All of the above.
+
+
+
+20.   Assume that there is a lawsuit, properly filed in federal court under diversity jurisdiction.
+      The defendant in the suit notices that another person is indispensable and should have
+      been named in the suit as a defendant as well, but was not. The plaintiff’s claim is
+      properly against each of them; the second defendant does not owe anything to the original
+      defendant. What can the original defendant do?
+
+      A.     Bring a motion to dismiss under FRCP 12.
+      B.     Bring a motion to dismiss under FRCP 19.
+      C.     Bring a motion to bring in the other defendant under FRCP 14.
+      D.     A and C only.
+      E.     B and C only.
+
+
+21.   What is the relationship between the rule about dismissal for lack of compulsory parties
+      and the rules about interpleader?
+
+
+      A.     They are connected because a plaintiff who has brought an interpleader action
+             could move to dismiss the action for failure to add compulsory parties.
+      B.     They are not connected because dismissal for lack of compulsory parties can only
+             occur when the court lacks subject matter jurisdiction.
+      C.     They are connected because a plaintiff who is concerned about bringing a suit
+             where he might face a dismissal for lack of compulsory parties could bring an
+             interpleader action with all those parties instead.
+      D.     They are not connected because one can only be done if there is federal subject
+             matter jurisdiction, and the other requires diversity.
+      E.     A and C are both correct.
+
+
+                 Civ Pro Final, Spring 2020, GREEN – Page Page 8 of 25
+This is the fact pattern for questions 22-29 only.
+Conan Kimmel studied computer science at and graduated from Harvard University
+(Massachusetts) in 2018. Conan was born and raised in Chicago but lived in the Harvard dorms
+during the academic year. He came home every summer. After graduation, Conan and three
+friends shared an apartment in Chicago and worked on programs for some new video games.
+During that summer, they sketched out some ideas for a music-related video game that they
+planned to call IdolMagic. They shook hands on the deal. Conan is looking for permanent
+works, but now works as a barista at his local Starbucks, and sometimes makes extra money
+doing singing gigs in various spots over the country, including Massachusetts.
+
+In late 2018, Conan’ three friends formed a music production/video game company in
+Massachusetts called MASSmagic, and focused on developing IdolMagic much more fully. It
+was going to be a singing competition game, where users could create online characters that
+would compete in a reality type singing show. IdolMagic will be released for computers (Mac
+and PC, and for xBox and PlayStation 3) in the summer of 2020; it will cost $50.
+
+In February 2019, Conan decided to give IdolMagic a go on his own. He knew he had enough of
+the source code to create an unauthorized version of the game, which he made. Conan decided to
+allow people to download his version of the game, which he called, “IdolMagicSong” for $80.
+Conan bought server space to store his game from a company in California called Iovine-Serve.
+This company has servers (actual computers) that are physically located in California, and sells
+space on the servers for individuals and companies to use as storage and/or to run their websites.
+Conan had seen an ad in a gaming magazine that advertised Iovine-Serve’s website. The website
+does not say on its page that where Iovine-Serve is located, but a user who clicks on an “About
+Us” button located at the bottom of the page would see Iovine-Serve’s California address.
+Conan did not do that. The website does not state where the servers are actually located.
+
+In mid-March, Conan also sent an email to people he knew within the video game community,
+located all over the United States, including one friend in California, but none to Massachusetts.
+However, he did ask all of the email recipients to forward his email to others. MASSmagic
+quickly found out about Conan’ email and his activities and is considering suing him. They are
+looking at breach of contract and tort claims, and possible injunctive relief. All their claims
+would be based on state law.
+
+California has a statute that provides that “recovery for internet software piracy must be sought
+within one year from when the software was released.” California also has a statute that
+provides that “jurisdiction over any person is proper to the extent allowed by the U.S.
+Constitution.” Illinois also has a statute that allows jurisdiction up to those limits.
+Massachusetts has enacted a statute that notes in relevant part:
+       “Any person, whether or not a citizen or resident of this State, who in person or through
+       an agent does any of the acts hereinafter enumerated, thereby submits said person to the
+       jurisdiction of the courts of this State:
+               (a) the transaction of any business within this State;
+               (b) the commission of a wrongful act within this State.”
+
+                  Civ Pro Final, Spring 2020, GREEN – Page Page 9 of 25
+22.   Assume MASSmagic sues Conan in a state court in Massachusetts, and properly serves
+      him at his home in Illinois. Conan moves to dismiss for lack of personal jurisdiction.
+      Which of these is the likeliest outcome?
+
+      A.     There would be personal jurisdiction because Conan was properly served in his
+             home state.
+      B.     There may be personal jurisdiction if MASSmagic can prove that Conan
+             purposefully availed himself of Illinois and that the suit arises out of his activities
+             in Illinois.
+      C.     There may be personal jurisdiction if MASSmagic can prove that Conan
+             purposefully availed himself of Massachusetts and that the suit arises out of his
+             activities in Massachusetts.
+      D.     There may be personal jurisdiction if MASSmagic can prove that Conan
+             purposefully availed himself of Illinois and that the suit arises out of his activities
+             in Massachusetts.
+      E.     There would not be personal jurisdiction because Conan was not served in
+             Massachusetts.
+
+
+23.   What relevance does the California statute about how much time a plaintiff has to bring
+      suit have just on whether there is personal jurisdiction?
+
+      A.     It affects whether these is personal jurisdiction in California, but not in
+             Massachusetts, unless suit is brought there.
+      B.     It affects whether these is personal jurisdiction in California, but not in
+             Massachusetts, unless suit is brought there.
+      C.     It has no effect, because it is not the long-arm statute.
+      D.     It has no effect, because it does not apply to this case.
+      E.     It may have an impact but only if Conan was served in California.
+
+
+
+
+                Civ Pro Final, Spring 2020, GREEN – Page Page 10 of 25
+24.   Assume MASSmagic sues Conan in a Federal District Court in California, and properly
+      serves him at his home in Illinois. Conan moves to dismiss for lack of personal
+      jurisdiction. What would be the strongest argument that MASSmagic has about why
+      personal jurisdiction is constitutional?
+
+      A.     California has general jurisdiction over Conan because he maintains some
+             minimum contacts in California.
+      B.     California has specific jurisdiction over Conan because he purposefully availed
+             himself of doing business in California by buying server space from a California
+             company.
+      C.     California has specific jurisdiction over Conan because the suit, over the game
+             hosted on California servers, arises out of Conan’ contacts with California.
+      D.     All of the above are strong arguments.
+      E.     B and C are both strong arguments.
+
+
+25.   Assume MASSmagic sues Conan in a Federal District Court in Massachusetts, and
+      Conan moves to dismiss for lack of personal jurisdiction. If you are the lawyer for
+      MASSmagic, how would you argue the contacts that Conan has with Massachusetts?
+
+      A.     The fact that Conan attended college in Massachusetts, could show purposeful
+             availment.
+      B.     The fact that Conan still performs gigs in Massachusetts could show purposeful
+             availment.
+      C.     The facts that Conan still performs gigs in Massachusetts could be used to prove
+             arising out of.
+      D.     All of the above are correct.
+      E.     A and B are correct.
+
+
+26.   If MASSmagic chooses to sue Conan in a state court in California, what would be the
+      argument MASSmagic would need to try to make about why purposeful availment is
+      met?
+
+      A.     MASSmagic would argue that Conan knew he was buying space from a
+             California company.
+      B.     MASSmagic would argue that Conan intended to reach into California by buying
+             server space from a California company.
+      C.     MASSmagic would argue that it should have been reasonably foreseeable that
+             Conan would be subject to suit in California.
+      D.     MASSmagic would argue that Conan put his product into the stream of commerce
+             and that it ended up in California.
+      E.     MASSmagic would argue that MASSmagic put a product into the stream of
+             commerce and that it ended up in California.
+
+               Civ Pro Final, Spring 2020, GREEN – Page Page 11 of 25
+27.   Assume MASSmagic sues Conan in a Federal District Court in Massachusetts. How do
+      MASSmagic’s contacts with Massachusetts factor into whether personal jurisdiction is
+      constitutional through specific personal jurisdiction?
+
+      A.     MASSmagic’s contacts have no impact on that decision because MASSmagic is
+             the plaintiff.
+      B.     MASSmagic’s contacts could give Massachusetts an interest in the case.
+      C.     MASSmagic’s contacts could make Massachusetts a reasonable forum.
+      D.     MASSmagic’s contacts are continuous and systematic which could prove specific
+             jurisdiction.
+      E.     B and C are both correct.
+
+
+28.   Assume MASSmagic sues Conan in a state court in Massachusetts, and properly serves
+      him while he happens to be in Massachusetts for a singing gig. Conan moves to dismiss
+      for lack of personal jurisdiction. Which of these is the likeliest outcome?
+
+      A.     There would be personal jurisdiction because Conan was properly served in the
+             forum state.
+      B.     There would be personal jurisdiction because MASSmagic is subject to personal
+             jurisdiction in Massachusetts.
+      C.     There would not be personal jurisdiction because Conan was not served in his
+             home state.
+      D.     There would not be personal jurisdiction because Conan is no longer domiciled in
+             Massachusetts.
+      E.     C and D are both correct.
+
+
+29.   Assume MASSmagic sues Conan in a Federal District Court in Massachusetts. How do
+      Conan’ contacts with Massachusetts factor into an analysis of whether the Massachusetts
+      long arm statute applies?
+
+      A.     Conan’ contacts have no impact on that decision because MASSmagic is the
+             plaintiff and it’s those contacts that should be considered.
+      B.     Conan’ singing gigs could satisfy the long arm statute.
+      C.     Conan’ game’s impact on MASSmagic could satisfy the long arm statute.
+      D.     Conan’ work in Illinois would need to be analyzed along with Conan’ contacts
+             with Massachusetts.
+      E.     B and C are both correct.
+
+
+
+
+               Civ Pro Final, Spring 2020, GREEN – Page Page 12 of 25
+30.   Which of these are test that the federal courts have used when making a choice about
+      whether federal law or state law under the Erie Doctrine?
+
+      A.     The minimum contacts test.
+      B.     The purpose test.
+      C.     The outcome determinative test.
+      D.     All of the above are correct.
+      E.     B and C are correct.
+
+
+31.   Raya owns a store where she sells olive oils. She gets the olive oils from local producers.
+      She has a contract with Olive’s production company which spells out that Olive’s will
+      indemnify her up to 100% if she is sued by someone who buys her olive oil and gets food
+      poisoning from it. She also gets olive oil from Oils and Oils, but she does not have a
+      contract with them. Two different customers buy oil from her store: one buys Olive’s
+      and one buys Oils and Oils. Both customers get sick. Each customer files a lawsuit
+      against Raya. Raya now has two lawsuits pending and she would like to bring in the oil
+      producer into each suit. Which of these best states the likely outcome?
+
+      A.     Rule 14 will allow Raya to implead Olive’s, and possibly Oils and Oils. She can
+             use Rule 14 to implead Olive’s because her contract with them creates a legal
+             relationship, and if she can prove some reason why Oils & Oils is liable to her,
+             she can use Rule 14 to implead that company.
+      B.     Rule 14 will allow Raya to implead Oils and Oils, but not Olive’s. Rule 14 will
+             allow her to implead Oils and Oils because they sold her defective olive oil, but
+             her contract with Olive’s means that she cannot implead them and would instead
+             have to sue them to recover on the contract.
+      C.     Rule 14 will not allow Raya to implead either producer. She would be passing on
+             liability to them and Rule 14 does not allow that.
+      D.     Rule 14 will not allow Raya to implead either producer because it would destroy
+             diversity.
+      E.     C and D are both correct.
+
+
+
+
+                Civ Pro Final, Spring 2020, GREEN – Page Page 13 of 25
+32.   Shane (from Louisiana) and Rick (from Georgia) have a contract to go into business
+      together selling zombie repellant. The contract has a clause that states, “any action on
+      this contract must be brought in a court in the state of Louisiana.” What effect will that
+      clause have if Shane sues Rick in Louisiana, and Rick moves to dismiss for lack of
+      personal jurisdiction. Assume that Rick has no connection with Louisiana other than this
+      clause, that the suit is for breach of their contract, and that Rick is served at his home in
+      Georgia.
+
+      A.     Shane will win because it will mean that Rick has waived personal jurisdiction.
+      B.     Rick will win because the clause just limits subject matter jurisdiction, but not
+             personal jurisdiction.
+      C.     Shane will win because he has properly served Rick,
+      D.     Rick will win if the Georgia long-arm statute is limited and requires more of a
+             connection to that state than what he has.
+      E.     A and C.
+
+
+33.   Nihilist Porcupine (NP) is a New York company that sells musicians supplies for
+      recording studios. Annihilist Porcupine (AP) is a newer company based in Michigan that
+      sells similar products. Nihilist Porcupine sues Annihilist Porcupine in federal court in
+      New York, alleging federal trademark infringement over the use of its name. The
+      defendant, AP, impleads its insurance company, Minor Fort (MF). Minor Fort is based in,
+      and has its headquarters in New York. After Minor Fort is successfully added to the suit,
+      NP, who is also insured through Minor Fort, seeks to add a claim against Minor Fort. NP
+      wants to argue that MF misrepresented the scope of their insurance, which would be a
+      tort under New York state law. Assuming Minor Fort argues that NP’s claim against it
+      should be dismissed for lack of subject matter jurisdiction, what is the court likely to
+      rule?
+
+      A.     The court has proper subject matter jurisdiction because MF, the third-party
+             defendant, was brought in by defendant, who can add a third party.
+      B.     The court lacks subject matter jurisdiction because NP is from New York, and
+             would be destroying diversity by adding a claim against MF, which is also from
+             New York.
+      C.     The court has proper subject matter jurisdiction as long as the new claim is found
+             to be sufficiently related to the original claim.
+      D.     The court lacks subject matter jurisdiction because NP did not bring in FM to start
+             and thus lost the chance to add this compulsory claim.
+      E.     B and D are both correct.
+
+
+
+
+                Civ Pro Final, Spring 2020, GREEN – Page Page 14 of 25
+34.    When would the court evaluate personal jurisdiction over a plaintiff?
+
+       A.      Never. Plaintiff consents to personal jurisdiction.
+       B.      If Defendant argues it.
+       C.      If Defendant moves to dismiss.
+       D.      In cases where Plaintiff sues outside his forum state.
+       E.      B and C are both correct.
+
+
+These facts are for questions 35 and 36 only.
+Assume that plaintiff (a US citizen domiciled in NY) sues defendant (a non-US citizen domiciled
+in France) in federal court for a state law claim in the amount of $100,000. Defendant is
+properly served in her home country.
+
+35.    Is there diversity jurisdiction?
+
+       A.      No, because there must be complete diversity of citizenship on both sides, and
+               there is no state of which defendant is a citizen because she is not a US citizen.
+       B.      No, because there would be no personal jurisdiction over defendant, a non-US
+               citizen.
+       C.      Yes, because there is diversity of citizenship.
+       D.      Yes, because there will be personal jurisdiction if defendant was properly served.
+       E.      C and D.
+
+
+36.    Under those facts, consider this: if the defendant has a decent argument that the case on
+       which she is sued would be better litigated in a non-US court, because the facts are
+       centered there, and she is from there, which of these is the best procedural way to achieve
+       that result?
+
+       A.      Move to dismiss for improper venue, because the case cannot be heard in federal
+               court.
+       B.      Move for transfer of venue from federal court to the foreign country court.
+       C.      Move to transfer for forum non conveniens.
+       D.      Move to dismiss for forum non conveniens.
+       E.      C or D would achieve the result.
+
+
+
+
+                 Civ Pro Final, Spring 2020, GREEN – Page Page 15 of 25
+37.   Artis, a music producer from Louisiana, brings a suit against Cedrice, who is from
+      Georgia and a seller of recording equipment, arguing that she sold him faulty recording
+      equipment. He brings the claim in federal court in Louisiana. The suit alleges damages
+      of $200,000. Cedrice motions to, and is allowed to implead Arei, from Louisiana,
+      arguing that Arei sold her components for the equipment. Artis would now like to assert
+      a claim that he has against Arei, arguing that her faulty components caused him to lose a
+      recording contract. All of these potential claims are based on state law. Which of these
+      is Arei’s best defense against the claim by Artis?
+
+      A.     The court has no personal jurisdiction over her since she was not party to the
+             original suit.
+      B.     Artis cannot add a claim against her since he did not bring her into the lawsuit.
+      C.     The court has no supplemental jurisdiction over that claim since Artis cannot
+             bring a claim against a non-diverse defendant, even if it arises from the same suit.
+      D.     A and B are both good defenses.
+      E.     B and C are both good defenses.
+
+
+38.   The constitutional aspect of personal jurisdiction analysis is most focused on which of
+      these?
+
+      A.     The Due Process rights of the Plaintiff.
+      B.     The Due Process rights of the Defendant.
+      C.     State sovereignty.
+      D.     Full Faith and Credit.
+      E.     A and B are both correct.
+
+
+
+
+                Civ Pro Final, Spring 2020, GREEN – Page Page 16 of 25
+The following facts are for questions 39-40 only:
+Jim Halpert, an employee of Dunder-Mifflin Paper Company (DMPC) is injured. He has a deep
+cut on his right hand, which has pierced and infected the skin, rendering his hand almost
+unusable, perhaps for his lifetime: his damages exceed $400,000. Jim files suit against DMPC,
+in a federal district court in Pennsylvania: he alleges that a letter opener that he was given by
+DMPC was defective, and that even though he was using it properly, it sliced his hand open.
+DMPC has its headquarters in Florida and is incorporated in Delaware. Jim is a US citizen and
+is domiciled in Pennsylvania.
+
+39.    Assume that DMPC wants to bring a claim against Stan’s Letter Opener Company,
+       alleging that Stan’s supplied them with defective letter openers. Stan’s is incorporated
+       and headquartered in California. IF DMPC in fact properly adds Stan’s to the lawsuit,
+       can Jim add a claim against Stan’s?
+
+       A.      Yes, as long as his claim exceeds the amount needed for diversity or his claim
+               arises from his original claim.
+       B.      No, because he cannot add a claim.
+       C.      No, because he did not add them to the suit.
+       D.      Yes, but only if it’s after Stan’s brings a claim against him.
+       E.      No, because there is no personal jurisdiction over them.
+
+
+40.    The company does some initial discovery and finds out that Dwight Schrute, a co-worker
+       of Jim’s, might have been the one who hurt him, and that Dwight may have done this
+       after work one evening, while Jim and Dwight were out for dinner to talk about Dwight’s
+       family. Dwight is also a lifelong citizen of Pennsylvania. Can DMPC join Dwight to the
+       lawsuit?
+
+       A.      Yes, because Dwight has a legal relationship to the company.
+       B.      Yes, as long as Dwight is diverse from Jim.
+       C.      No, because DMPC would have to allege that Dwight was liable instead of the
+               company.
+       D.      No, because Dwight is not diverse from Jim.
+       E.      C and D.
+
+
+
+
+                 Civ Pro Final, Spring 2020, GREEN – Page Page 17 of 25
+This is the fact pattern for questions 41-47 only.
+Ori is a nurse who works for the Detroit Area Hospitals (DAH). One day last summer, Ori was
+working in the supply room, when a heavy shelf stocked with surgical equipment fell down on
+him. He had done nothing to cause this injury: the shelf was poorly secured to the wall, and other
+hospital staff had loaded it unevenly. Ori was knocked to the ground, and suffered a concussion,
+and severe injuries to both his feet, where the shelf pinned him down. Ori has had to have several
+reconstructive surgeries on both of his feet, which has cost him over $65,000. Ori has also
+needed physical therapy, and neurological assessments for his concussion. Those have cost in
+excess of $20,000. Ori would like to sue DAH, alleging negligence (state law). DAH plans to
+use as its defense a recently passed federal law that protects all hospitals from negligence claims
+brought by employees by required those claims to be brought to arbitration before a lawsuit can
+occur.
+
+Ori filed a claim with his insurance company, Avalon, to cover some of the costs. Avalon has
+stated that he was responsible for his own injury and has refused to pay. When he tried to argue
+this, Avalon threatened to sue him for making a false claim. A new federal law has been passed
+that allows insureds who are threatened by insurance companies to sue the insurance company.
+Under this new law, the Anti-Insurance Harassment Bill (AIHB), an insured who has been
+harassed can recover $25,000 in punitive damages on top of any actual remedy received. Ori
+would like to sue Avalon under this new law.
+
+DAH is based in Detroit, Michigan. Avalon is a New York based insurance provider. Ori was
+born and raised in New York, but moved to Detroit one year ago to work for DAH. Ori’s
+girlfriend still lives in New York, and he visits her frequently. Ori does not drive, so has no
+driver’s license; he still has a New York state ID. Ori is renting an apartment in Detroit.
+
+
+
+41.    Assume that Ori sues DAH in federal court in Michigan. Are the conditions for diversity
+       subject matter jurisdiction met?
+
+       A.      Yes, because Ori’s domicile will be found to be NY as a factual matter, and DAH
+               is domiciled in Michigan.
+       B.      No, because Ori cannot combine his two claims to exceed the amount in
+               controversy.
+       C.      No, because Ori’s domicile will be found to be Michigan as a factual matter, and
+               DAH is also domiciled in Michigan.
+       D.      B and C are both correct.
+       E.      Maybe, if Ori’s domicile is found to be NY as a legal matter, and DAH is
+               domiciled in Michigan.
+
+
+
+
+                 Civ Pro Final, Spring 2020, GREEN – Page Page 18 of 25
+42.   Assume that Ori sues DAH in federal court in Michigan. Are the conditions for federal
+      question subject matter jurisdiction met?
+
+      A.     Yes, because Ori and DAH are from different states, and that elevates the case to
+             a federal matter.
+      B.     No, because Ori cannot combine his two claims to exceed the amount in
+             controversy.
+      C.     No, because Ori’s complaint will allege only a violation of state law.
+      D.     B and C are both correct.
+      E.     Yes, because the court will use federal law when it considers DAH’s defense and
+             the case overall.
+
+
+
+43.   Assume that Ori sues Avalon in federal court in Michigan. Are the conditions for
+      diversity subject matter jurisdiction met?
+
+      A.     Yes, because Ori’s domicile will be found to be Michigan as a factual matter, and
+             Avalon is domiciled in NY.
+      B.     Maybe, if Ori’s domicile is found to be Michigan as a legal matter, and Avalon is
+             domiciled in NY.
+      C.     No, because Ori cannot combine his two claims to exceed the amount in
+             controversy.
+      D.     No, because Ori’s domicile will be found to be NY as a factual matter, and
+             Avalon is also domiciled in NY.
+      E.     C and D are both correct.
+
+
+
+44.   Assume that Ori sues Avalon in federal court in Michigan. Are the conditions for federal
+      question subject matter jurisdiction met?
+
+      A.     Yes, because Ori and DAH are from different states, and that elevates the case to
+             a federal matter.
+      B.     Yes, because Ori can file suit under federal law.
+      C.     A and B are both correct.
+      D.     No, because Ori’s complaint will allege only a violation of state law.
+      E.     Maybe, if Avalon also has a federal defense that it can use.
+
+
+
+
+                Civ Pro Final, Spring 2020, GREEN – Page Page 19 of 25
+45.   Are the requirements for federal question subject matter jurisdiction different in a federal
+      court in Michigan versus a federal court in New York? In other words, would Ori decide
+      which federal court to sue in based on where he is likelier to get federal question subject
+      matter jurisdiction over the defendants?
+
+      A.     Yes, because the defendants are from different states.
+      B.     Yes, because the defendants have different minimum contacts with the states.
+      C.     No, because he would be suing in federal court either way, and the requirements
+             are the same.
+      D.     No, because he meets the amount in controversy in both states.
+      E.     C and D are both correct.
+
+
+46.   If Ori is able to sue Avalon in a state court in Michigan, would there be an issue of
+      subject matter jurisdiction?
+
+      A.     Probably not, as long as the federal statute under which Ori is suing does not
+             require that cases be brought only in federal court. State courts generally have
+             subject matter jurisdiction over most cases.
+      B.     Probably not, as long as there is diversity of citizenship.
+      C.     Probably not, since Ori could be found to be domiciled in Michigan, and that is
+             determined to be his home state.
+      D.     All of the above.
+      E.     B and C are both correct.
+
+
+47.   If Ori is found to be domiciled in Michigan, and is able to sue Avalon, a New York
+      company, in federal district court in Michigan because subject matter jurisdiction is
+      found to be proper under federal question, and Ori wants to add DAH, a Michigan
+      company, to the lawsuit, would there be subject matter jurisdiction over that added
+      claim?
+
+      A.     Yes, as long as Ori can prove that DAH is a necessary party.
+      B.     Yes, as long as Ori can prove that the new claim arises out of the same set of facts
+             as the original claim.
+      C.     No, because Ori cannot add a non-diverse defendant.
+      D.     No, because Paola cannot add another defendant.
+      E.     C and D are both correct.
+
+
+
+
+                Civ Pro Final, Spring 2020, GREEN – Page Page 20 of 25
+48.   What is the best statement of the test for personal jurisdiction?
+
+      A.     Plaintiff must prove that the long-arm statute of Defendant’s home state is met,
+             and that it is constitutional to exert jurisdiction over the Defendant.
+      B.     Plaintiff must prove that the long-arm statute of Plaintff’s home state is met, and
+             that it is constitutional to exert jurisdiction over the Defendant.
+      C.     Plaintiff must prove that the long-arm statute of the forum where he is suing is
+             met, and that it is constitutional to exert jurisdiction over the Defendant.
+      D.     All of the above.
+      E.     A and B are both correct.
+
+
+
+49.   If we know that the standard for purposeful availment was not met in a challenge to
+      specific personal jurisdiction in a federal court, what could we predict about whether
+      plaintiff would be successful in trying to argue that there is general personal jurisdiction?
+
+      A.     Nothing, because they are completely different standards.
+      B.     We can predict that general jurisdiction would be met because a court can only
+             have one or the other, and if there is no specific, there must be general.
+      C.     We can predict that there would not be general jurisdiction because it an even
+             higher standard than purposeful availment.
+      D.     We can predict that the long arm would be met.
+      E.     B and D are both correct.
+
+
+50.   If personal jurisdiction is found to be met in a federal district court in Michigan, what can
+      we predict about whether there would be personal jurisdiction in a Michigan state court,
+      if the same case had been brought there instead?
+
+      A.     Nothing, because federal and state courts have different standards.
+      B.     We can predict that the state court probably would not have personal jurisdiction
+             because the standards are higher.
+      C.     We can predict that the state court probably would have personal jurisdiction
+             because the standards are the same.
+      D.     We can predict that the state court would have personal jurisdiction if it is the
+             home state of the plaintiff.
+      E.     Nothing, because state courts follow state due process and not federal due
+             process.
+
+
+
+
+                Civ Pro Final, Spring 2020, GREEN – Page Page 21 of 25
+This is the fact pattern for questions 51-53 only.
+Tan sues Antoni in federal court alleging that Antoni, who published a cookbook, stole Tan’s
+copyrighted recipes. Tan decides to sue in a federal court located in California because that is
+most convenient for him. His suit alleges a violation of federal copyright law. Tan is a citizen of
+the UK, and Antoni is a citizen of New York state. Antoni has never been to California
+
+51.    If Antoni raises a defense under Rule 12 that there is no subject matter jurisdiction, is he
+       likely to prevail?
+
+       A.      Yes, because there cannot be a citizen of another country suing in federal court.
+       B.      Yes, because copyright is a state issue.
+       C.      No, because Tan alleges an issue of federal law in his lawsuit.
+       D.      Maybe, if the amount in controversy is met.
+       E.      A and B are both correct.
+
+
+52.    Assume that Antoni has never been to California and has no connections there. Antoni is
+       served with process in New York. The lawsuit is still in a federal court located in
+       California. The long-arm statute of California allows jurisdiction up to constitutional
+       limits. If Antoni raises a defense under Rule 12 that there is no personal jurisdiction, is he
+       likely to prevail?
+
+       A.      No, because he was properly served in his home state.
+       B.      Yes, because it does not look like there is anything to make the exertion of
+               jurisdiction constitutional.
+       C.      No, because the long arm applies to him, so personal jurisdiction will be met.
+       D.      Yes, because a defendant can only be sued in his home state.
+       E.      B and D are both correct.
+
+
+53.    Assume that Antoni has never been to California and has no connections there. The
+       lawsuit is still in a federal court located in California. Antoni travels to California for a
+       vacation, and is served with process for Tan’s lawsuit while he is on that trip. The long-
+       arm statute of California allows jurisdiction up to constitutional limits. If Antoni raises a
+       defense under Rule 12 that there is no personal jurisdiction, is he likely to prevail?
+
+       A.      No, because he was properly served in the forum state.
+       B.      Yes, because it does not look like there is anything to make the exertion of
+               jurisdiction constitutional.
+       C.      No, because the long arm applies to him, so personal jurisdiction will be met.
+       D.      Yes, because a defendant can only be sued in his home state.
+       E.      B and D are both correct.
+
+
+
+                  Civ Pro Final, Spring 2020, GREEN – Page Page 22 of 25
+54.   Which of these can be brought on a Rule 12 (FRCP) motion to dismiss?
+
+      A.     An argument that venue is improper.
+      B.     An argument that there is no subject matter jurisdiction.
+      C.     An argument that there is no personal jurisdiction.
+      D.     B and C only.
+      E.     A, B and C.
+
+
+
+55.   Which of these are examples of a defendant who is “purposefully availing” of a state?
+
+      A.     Defendant lives in that state.
+      B.     Defendant entered into a contract in that state.
+      C.     Defendant drove on the roads in the state.
+      D.     All of the above.
+      E.     A and B are correct.
+
+
+
+56.   Berryl Daskin has sued Moe Quixotic for defamation. Moe published a story in Berryl’s
+      home-town newspaper in Florida which included allegations that Berryl was a cheat and
+      had committed a crime; Berryl alleges that none of this is true. Berryl is domiciled in
+      Florida. Moe is domiciled in Georgia and has never been to North Carolina, nor has he
+      transacted any business there. Berryl has a state law claim against Moe, and she claims
+      that her reputation was harmed in the amount of $40,000. Berryl sued Moe in a federal
+      district court in North Carolina because she thought she might get a favorable hearing
+      there. Which of the following is NOT a defense that Moe could use to get the case
+      dismissed?
+
+      A.     The court does not have personal jurisdiction over him because he has no
+             minimum contacts with the forum.
+      B.     The court does not have personal jurisdiction over Berryl because she is not
+             domiciled in the forum.
+      C.     The court does not have subject matter jurisdiction.
+      D.     All of the above defenses are not available to Moe.
+      E.     All of the above defenses ARE available to Moe.
+
+
+
+
+                Civ Pro Final, Spring 2020, GREEN – Page Page 23 of 25
+57.   Which of the following is true (assume a lawsuit in federal court)?
+
+      A.     If a counterclaim is compulsory, there will be supplemental jurisdiction over it.
+      B.     If a counterclaim is permissive, there may be supplemental jurisdiction over it.
+      C.     If a counterclaim is compulsory and is not asserted in the lawsuit, it can be
+             asserted in a later lawsuit as long as diversity jurisdiction is met.
+      D.     A and B are both true.
+      E.     A, B and C are all true.
+
+
+
+58.   Liz Lemon, a citizen of New York, buys a Ford from the 30R Auto Shop, a citizen of
+      Michigan. Liz later sues the 30R Auto Shop in federal court, in a diversity action,
+      alleging that she was injured in accident caused by problems with the steering wheel.
+      30R, asserting that the regional Ford dealer, MetroFord, is bound to indemnify it, invokes
+      Rule 14 and serves MetroFord with a third-party complaint. MetroFord is a citizen of
+      Michigan, and 30R’s claim alleges a violation of state law. Assuming that Rule 14 is met,
+      what can we conclude about whether there would be subject matter jurisdiction over
+      30R’s claim against MetroFord?
+
+      A.     We can conclude that there would definitely be subject matter jurisdiction
+             because of diversity.
+      B.     We can conclude that there may be subject matter jurisdiction through
+             supplemental jurisdiction as long as 30R’s claim arises from Liz’s original claim,
+             and none of the exceptions apply.
+      C.     We can conclude that there may be subject matter jurisdiction through
+             supplemental jurisdiction as long as 30R’s claim arises out of Michigan.
+      D.     B and C are both correct.
+      E.     We can conclude that there would not be supplemental jurisdiction because
+             MetroFord cannot add a non-diverse defendant.
+
+
+
+
+                Civ Pro Final, Spring 2020, GREEN – Page Page 24 of 25
+This is the fact pattern for questions 59-60 only.
+Marty Byrde is an accountant who grew up in Chicago. He is a US citizen. Three years ago, in
+2017, he moved to Missouri. He still has his house in Chicago, and he and his wife travel there
+occasionally. He has a somewhat tenuous business in Missouri, and is constantly looking for
+ways to leave the state.
+
+59.    How might the legal question of Marty’s domicile come up in a lawsuit?
+
+       A.      If Marty is sued in Illinois for something that he did in Missouri, the plaintiff
+               could try to prove that Marty is actually domiciled in Illinois and therefore subject
+               to personal jurisdiction there.
+       B.      If Marty is sued in Illinois for something that he did in Illinois, the plaintiff will
+               need to prove that Marty is domiciled in Illinois.
+       C.      If Marty wants to sue in federal court and the person he wants to sue is a US
+               citizen and is domiciled in Missouri, Marty may need to prove that he himself is
+               domiciled in Illinois so that he can argue that there is subject matter jurisdiction
+               over the case.
+       D.      It will not come up in a lawsuit because it is clear where he is domiciled.
+       E.      A and C are both correct.
+
+
+
+60.     If Marty is found not to be domiciled in Missouri, but is sued in Missouri for something
+that he did in that state, which of these would need to be proven?
+
+       A.      That he purposefully availed himself of Missouri.
+       B.      That Missouri is interested in the case.
+       C.      That Missouri is a reasonable forum to hear the case.
+       D.      That the suit arises out of whatever he did in Missouri.
+       E.      All of the above.
+
+
+
+
+                                        End of Exam
+                  Thanks to each of you for all your hard work this semester!
+
+
+
+                 Civ Pro Final, Spring 2020, GREEN – Page Page 25 of 25
+
