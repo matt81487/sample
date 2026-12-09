@@ -1,0 +1,28 @@
+R={
+2:"Calloway's national ads and Maine boat shows, its regular Maine sales, and its delivery of this boat to Maine.",
+3:"General jurisdiction is unlikely: Calloway is at home in Delaware and Maryland, not in Maine.",
+4:"Denied. The indemnity claim is derivative of Nadia's claim, so §1367(a) covers it and §1367(b) does not apply.",
+5:"Granted. §1367(b) bars a plaintiff's claim against a Rule 14 party that destroys diversity.",
+6:"Allowed under Rule 20 (same accident, common questions), and Gwen has her own diversity against Calloway and over $75,000.",
+7:"Granted. The counterclaim is permissive, so it needs its own basis, and $30,000 does not meet the diversity amount.",
+8:"No. The case could have been filed in federal court on diversity and no defendant is from New Mexico.",
+11:"Denied. Pruett was personally served in New Mexico, which gives transient jurisdiction over her.",
+12:"Waived, because the defense was available and left out of Desert Wire's first Rule 12 motion.",
+13:"It may grant it, because proper venue in New Mexico does not bar a §1404(a) transfer.",
+14:"New Mexico's, because a §1404 transfer keeps the original state's choice-of-law rules.",
+15:"Denied. The claim arises under federal law, so no diversity or minimum amount is needed.",
+16:"Denied. The state claim is part of the same case or controversy, so §1367(a) supplies jurisdiction.",
+17:"Granted. The counterclaim is permissive and unrelated, so it needs its own basis, which it lacks.",
+19:"Denied. §1367(a) covers it, and §1367(b) does not block it because the case rests on a federal question.",
+20:"Allowed under Rule 20 (same practice, common questions), and Marcus's FLSA claim has federal question jurisdiction.",
+}
+W={
+2:["Nadia is a Maine citizen who found the listing online and then chose to buy from Calloway.","Calloway is incorporated in Delaware and has its headquarters and boatyard in Maryland.","Maine's long-arm statute reaches to the limits of the U.S. Constitution.","Calloway has no Maine office, employees, or property, and Nadia freely chose a Maryland seller."],
+5:["Denied, because Calloway, not Nadia, was the party that brought Fulcrum into the case.","Denied, because the claim arises from the same accident, so §1367(a) alone settles the question.","Granted, but only because the claim is smaller than $75,000.","Denied, because Fulcrum was impleaded and therefore consented to the court's jurisdiction."],
+6:["Not allowed, because Rule 20 does not permit another plaintiff to join after the suit has been filed.","Allowed under Rule 20, but the court lacks jurisdiction because Gwen's claim is unrelated to Nadia's.","Not allowed, because Gwen and Nadia are not citizens of the same state as each other.","Allowed only if Gwen's claim is added to Nadia's claim to reach the $75,000 amount."],
+7:["Denied, because Rule 13(b) lets a defendant bring any counterclaim and so supplies jurisdiction.","Denied, because Nadia sued first and so consented to every claim between the parties.","Granted, because a defendant may never file a counterclaim in a diversity case.","Denied, because every counterclaim is compulsory when the parties are diverse."],
+8:["Yes, because a plaintiff's choice of a state court can never be overcome by removal.","Yes, because removal is available only when the claim arises under federal law.","Yes, because Carla Pruett was personally served with the summons in New Mexico.","No, but only if Orrin first consents to litigating the case in federal court."],
+13:["It must deny the transfer, because transfer is available only when venue is improper.","It must dismiss the case under Rule 12(b)(3) instead of transferring it.","It may transfer the case, but only to a Nevada state court.","It must deny the transfer, because Orrin chose to file in New Mexico."],
+16:["Granted, because Ines and Lakeshore are both Illinois citizens, so there is no diversity.","Granted, because the state claim is for less than $75,000.","Denied, but only if the court first finds the state claim is worth more than the federal claim.","Granted, because a state claim can never be joined with a federal claim."],
+20:["Granted, because Marcus and Lakeshore are both Illinois citizens, so there is no diversity.","Granted, because his $40,000 claim cannot be added to Ines's claim to reach $75,000.","Denied, but only if Marcus's claim is treated as a counterclaim against Lakeshore.","Granted, because Rule 20 does not let a plaintiff join after the suit has started."],
+}
